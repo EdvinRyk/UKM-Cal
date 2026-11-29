@@ -718,6 +718,27 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10022@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10071@ukm-kalendere
+DTSTAMP:20261129T133024Z
+CREATED:20261129T133024Z
+LAST-MODIFIED:20261129T133024Z
+SEQUENCE:0
+DTSTART:20270301T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Leka
+DESCRIPTION:Frist for å melde seg på bak scenen til Leka.\nPåmeldingsfri
+ st: 01.03.2027 kl. 23:59 (norsk tid).\n\nLeka\n\nfredag 12. mars kl. 18:00
+  - 22:00\n\nhttps://delta.ukm.no/ukmid/pamelding/5052-10071/\n\nKontaktper
+ soner\nTom Antonsen\nTelefon: 40099110\nE-post: Tom.antonsen@leka.kommune.
+ no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist 
+ – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.
+ ukm.no/arrangement/2027-leka-leka
+LOCATION:\, Leka
+URL:https://www.ukm.no/arrangement/2027-leka-leka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10071@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9971@ukm-kalendere
 DTSTAMP:20261107T050755Z
 CREATED:20261026T045449Z
@@ -956,6 +977,26 @@ DESCRIPTION:Trondheim - Tråante\n\ntorsdag 11. mars kl. 18:00 - lørdag 13
  ement/2027-trondheim-traante-trondheim-traante
 LOCATION:Kultursenteret ISAK\, Trondheim - Tråante
 URL:https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10071@ukm-kalendere
+DTSTAMP:20261129T133024Z
+CREATED:20261129T133024Z
+LAST-MODIFIED:20261129T133024Z
+SEQUENCE:0
+DTSTART:20270312T170000Z
+DTEND:20270312T210000Z
+SUMMARY:Leka
+DESCRIPTION:Leka\n\nfredag 12. mars kl. 18:00 - 22:00\n\nhttps://delta.ukm.
+ no/ukmid/pamelding/5052-10071/\n\nKontaktpersoner\nTom Antonsen\nTelefon: 
+ 40099110\nE-post: Tom.antonsen@leka.kommune.no\n\nPåmeldingsfrist – del
+ ta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.202
+ 7 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-leka-le
+ ka
+LOCATION:\, Leka
+URL:https://www.ukm.no/arrangement/2027-leka-leka
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

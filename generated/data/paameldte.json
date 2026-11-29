@@ -1,157 +1,8 @@
 {
-  "antall_arrangementer": 156,
+  "antall_arrangementer": 155,
   "antall_deltakernavn_i_innslag": 170,
-  "antall_innslag": 467,
+  "antall_innslag": 450,
   "arrangementer": [
-    {
-      "antall_innslag": 0,
-      "arrangement_id": "10063",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-lindesnes-informasjonomaretskunstutstillingogworks",
-      "innslag": [],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10063",
-      "navn": "Informasjon om årets kunstutstilling og workshop"
-    },
-    {
-      "antall_innslag": 22,
-      "arrangement_id": "9949",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-lindesnes-workshopmaskeileire",
-      "innslag": [
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262326",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262327",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262400",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262422",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262454",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262501",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262563",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262596",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262667",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262668",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262669",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262670",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262672",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262673",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262674",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262675",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262712",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262713",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262714",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262715",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262716",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262717",
-          "navn": "Person innslag"
-        }
-      ],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9949",
-      "navn": "Workshop; maske i leire"
-    },
     {
       "antall_innslag": 8,
       "arrangement_id": "9813",
@@ -333,7 +184,7 @@
       "navn": "Åpen dansesal med Lise"
     },
     {
-      "antall_innslag": 10,
+      "antall_innslag": 11,
       "arrangement_id": "9995",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-harstad-hrsttk-ukmkick-offiharstad",
       "innslag": [
@@ -395,6 +246,12 @@
           "beskrivelse": "",
           "deltakernavn": [],
           "id": "262770",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262775",
           "navn": "Person innslag"
         }
       ],
@@ -891,7 +748,7 @@
       "navn": "Oppdal 2027"
     },
     {
-      "antall_innslag": 36,
+      "antall_innslag": 37,
       "arrangement_id": "9868",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-asker-asker",
       "innslag": [
@@ -1109,6 +966,12 @@
           "beskrivelse": "Jon, kunserisk",
           "deltakernavn": [],
           "id": "262294",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Jeg er Wilma og har vært på UKM i flere år. Jeg er kunster og liker alt som har med kreativitet å gjøre. Jeg elsker bøker, tegning og drager. Og ikke minst Høner. I år er jeg 18 år og gleder meg til å delta.",
+          "deltakernavn": [],
+          "id": "262774",
           "navn": "Utstilling innslag"
         }
       ],
@@ -1984,7 +1847,7 @@
       "navn": "Askøy og Øygarden"
     },
     {
-      "antall_innslag": 4,
+      "antall_innslag": 6,
       "arrangement_id": "9953",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-surnadal-surnadal",
       "innslag": [
@@ -2010,6 +1873,18 @@
           "beskrivelse": "16 år. Spiller musikk.",
           "deltakernavn": [],
           "id": "262741",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Spiller piano for meg selv",
+          "deltakernavn": [],
+          "id": "262778",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Spiller piano for meg selv",
+          "deltakernavn": [],
+          "id": "262779",
           "navn": "Musikk innslag"
         }
       ],
@@ -3448,6 +3323,14 @@
     },
     {
       "antall_innslag": 0,
+      "arrangement_id": "10071",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-leka-leka",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10071",
+      "navn": "Leka"
+    },
+    {
+      "antall_innslag": 0,
       "arrangement_id": "9879",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-drammen-ukmdrammen2027",
       "innslag": [],
@@ -3915,10 +3798,17 @@
       "navn": "UKM Søndre Nordstrand"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "9821",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trysil-trysil",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Jeg er en gutt som er interessert i musikk. Jeg har tidligere deltatt med rockebandet The Crocodiles / Kvilsten, men skal nå delta alene. Jeg har sunget hele livet, og melder meg på litt smått spontant!",
+          "deltakernavn": [],
+          "id": "262773",
+          "navn": "Musikk innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9821",
       "navn": "UKM 2027 TRYSIL"
     },
@@ -4423,5 +4313,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-11-28T13:12:30.913857+00:00"
+  "oppdatert": "2026-11-29T13:30:24.460697+00:00"
 }

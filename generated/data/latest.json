@@ -1577,6 +1577,24 @@
     {
       "all_day": false,
       "calendars": [
+        "trondelag"
+      ],
+      "description": "Frist for å melde seg på bak scenen til Leka.\nPåmeldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nLeka\n\nfredag 12. mars kl. 18:00 - 22:00\n\nhttps://delta.ukm.no/ukmid/pamelding/5052-10071/\n\nKontaktpersoner\nTom Antonsen\nTelefon: 40099110\nE-post: Tom.antonsen@leka.kommune.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-leka-leka",
+      "end": null,
+      "expires": "2027-03-12T22:00:00+01:00",
+      "id": "10071-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Leka",
+      "parent_uid": "ukm-arrangement-10071@ukm-kalendere",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Leka",
+      "uid": "ukm-bak-scenen-frist-10071@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-leka-leka"
+    },
+    {
+      "all_day": false,
+      "calendars": [
         "buskerud"
       ],
       "description": "Frist for å melde seg på bak scenen til UKM Drammen 2027.\nPåmeldingsfrist: 08.03.2027 kl. 23:59 (norsk tid).\n\nUKM Drammen 2027\n\nfredag 12. mars kl. 18:00 - 22:00\n\nDrammen\n\nVelkommen til UKM Drammen!\n\nPåmelding for 2027 er ikke åpnet enda.\n\nUKM Drammen er et samarbeid mellom Drammen Kulturskole, Ung Kultur og Attic danseskole. Du kan delta med kunst, film, band, musikk, stand-up, litteratur, teater og mye mer. Alle mellom 13 – 20 år kan delta (er du yngre en 13 kan du fremdeles delta på lokalmønstring, men du må helst være fylt 15 år for å kunne bli videresendt til fylkesfestivalen i Buskerud).\n\nHos UKM handler det ikke om å være “best”, men om å bli sett, møtes og teste nye ting sammen. Du kan stille alene eller med venner, på scenen, bak kamera, i kulissene eller i kunstutstillingen.\n\nPRAKTISK INFORMASJON\nUKM i Drammen går over to dager. På fredag ettermiddag er det lyd- og sceneprøver. Selve forestillingen er lørdag 13.mars.\n\nMer detaljert informasjon finner du på:\n\nhttp://ungidrammen.no/ukm\n\nPÅ UKM HEIER ALLE PÅ ALLE!\nNår du er med på UKM så er du med på hele arrangementet. Du må være med på begge akter i forestillingen. Da er du publikum i den akten du ikke skal opptre på scenen.\n\nOFTE STILTE SPØRSMÅL\nKan jeg melde meg på med mer enn ett innslag?\n\nJa, det kan du.\nHvis du både vil synge, stille ut kunst og være med i en film – kjør på. UKM elsker folk som har mange sider.\n\nKan jeg melde meg på hvis jeg er 10 år?\nJa, det kan du også.\nUKM er åpent for deg som er litt yngre og klar for å vise fram det du lager. Vi passer på at det blir trygt, gøy og tilrettelagt for alle. Men vær oppmerksom på at du ikke kan bli videresendt til fylkesfestival før du er 15 år.\n\nUKM Drammen 2027: https://sys.ukm.no/2027-drammen-ukmdrammen2027/files/2026/09/Gutt-spiller-trommer-800x1200.jpg\n\nKontaktpersoner\nHåkon Windsland\nTelefon: 91757255\nE-post: Hakon.Windsland@drammen.kommune.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 08.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-drammen-ukmdrammen2027",
@@ -2513,176 +2531,6 @@
     }
   ],
   "events": [
-    {
-      "event": {
-        "all_day": false,
-        "calendars": [
-          "agder"
-        ],
-        "description": "Informasjon om årets kunstutstilling og workshop\n\nlørdag 28. november kl. 13:00 - 17:30\n\nLindesnes\n\nInformasjon til crew, utstillere og deltaker på workshopen.\n\nCrew\nFredag 27. november møtes vi på Kulturtorvet, Vigeland, klokka 17.00. Vi skal rigge og klargjøre til lørdagen. Dere får pizza. Vi holder på til klokka 20.00.\nLørdag 28. november møtes vi klokka 11 for de siste forberedelsene. Fra 13- 14 er det åpning av kunstustillinga. Da hjelper dere til. Etter det er det workshop, dere kan velge om dere vil være deltakere på denne, eller om dere vil jobbe som crew. Fra klokka 17.30 - 18.30 er det rydding.\n\nKunstutstillere\nKunsten leveres på bibliotekene i kommunen (Mandal, Vigeland eller Øyslebø) senest tirsdag 24. november. Hvis dere har en annen avtale med Hanne eller Kolbrun kan dere se bort fra dette. Åpningen av utstillinga er 28. november 13.00-14.00 på Kulturtorvet, Vigeland. Her blir det godterikanapeer, brus og god stemning. Hvis ikke du har meldt deg på, gjør du det her: https://www.ukm.no/?steder=Agder_Lindesnes (finn fanen som heterkunstuststilling). Påmeldingsfrist tirsdag 24. november.\n\nWorkshop\nWorkshopen varer fra klokka 14.00 - 17.30. Ta med tøy som tåler å bli skittent. Det blir taco og snacks. Viktig at dere melder dere på her: https://www.ukm.no/?steder=Agder_Lindesnes (finn fanen som heter workshop; maske i leire). Dette for at vi kan beregne mat som skal kjøpes og kunne ta mathensyn. Påmeldingsfrist tirsdag 24. november\n\nInformasjon om årets kunstutstilling og workshop: https://sys.ukm.no/2026-lindesnes-informasjonomaretskunstutstillingogworks/files/2026/11/arrangement_utstilling-1200x675.jpg\n\nKontaktpersoner\nHanne Thyholdt\nTelefon: 99441160\nE-post: hanne.thyholdt@lindesnes.kommune.no\n\nKeth Andersen\nTelefon: 95307893\nE-post: keth.andersen@lindesnes.kommune.no\n\nMona Harbak\nTelefon: 90243405\nE-post: mona.harbak@lindesnes.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2026-lindesnes-informasjonomaretskunstutstillingogworks",
-        "end": "2026-11-28T17:30:00+01:00",
-        "expires": "2026-11-28T17:30:00+01:00",
-        "id": "10063",
-        "location": ", Lindesnes",
-        "start": "2026-11-28T13:00:00+01:00",
-        "status": "CONFIRMED",
-        "title": "Informasjon om årets kunstutstilling og workshop",
-        "uid": "ukm-arrangement-10063@ukm-kalendere",
-        "url": "https://www.ukm.no/arrangement/2026-lindesnes-informasjonomaretskunstutstillingogworks"
-      },
-      "page": {
-        "displayed_times": [
-          "13:00",
-          "17:30"
-        ],
-        "text": "Informasjon om årets kunstutstilling og workshop\n\nlørdag 28. november kl. 13:00 - 17:30\n\nLindesnes\n\nInformasjon til crew, utstillere og deltaker på workshopen.\n\nCrew\nFredag 27. november møtes vi på Kulturtorvet, Vigeland, klokka 17.00. Vi skal rigge og klargjøre til lørdagen. Dere får pizza. Vi holder på til klokka 20.00.\nLørdag 28. november møtes vi klokka 11 for de siste forberedelsene. Fra 13- 14 er det åpning av kunstustillinga. Da hjelper dere til. Etter det er det workshop, dere kan velge om dere vil være deltakere på denne, eller om dere vil jobbe som crew. Fra klokka 17.30 - 18.30 er det rydding.\n\nKunstutstillere\nKunsten leveres på bibliotekene i kommunen (Mandal, Vigeland eller Øyslebø) senest tirsdag 24. november. Hvis dere har en annen avtale med Hanne eller Kolbrun kan dere se bort fra dette. Åpningen av utstillinga er 28. november 13.00-14.00 på Kulturtorvet, Vigeland. Her blir det godterikanapeer, brus og god stemning. Hvis ikke du har meldt deg på, gjør du det her: https://www.ukm.no/?steder=Agder_Lindesnes (finn fanen som heterkunstuststilling). Påmeldingsfrist tirsdag 24. november.\n\nWorkshop\nWorkshopen varer fra klokka 14.00 - 17.30. Ta med tøy som tåler å bli skittent. Det blir taco og snacks. Viktig at dere melder dere på her: https://www.ukm.no/?steder=Agder_Lindesnes (finn fanen som heter workshop; maske i leire). Dette for at vi kan beregne mat som skal kjøpes og kunne ta mathensyn. Påmeldingsfrist tirsdag 24. november\n\nInformasjon om årets kunstutstilling og workshop: https://sys.ukm.no/2026-lindesnes-informasjonomaretskunstutstillingogworks/files/2026/11/arrangement_utstilling-1200x675.jpg\n\nKontaktpersoner\nHanne Thyholdt\nTelefon: 99441160\nE-post: hanne.thyholdt@lindesnes.kommune.no\n\nKeth Andersen\nTelefon: 95307893\nE-post: keth.andersen@lindesnes.kommune.no\n\nMona Harbak\nTelefon: 90243405\nE-post: mona.harbak@lindesnes.kommune.no",
-        "title": "Informasjon om årets kunstutstilling og workshop"
-      },
-      "raw": {
-        "beskrivelse": "Informasjon til crew, utstillere og deltaker på workshopen.\r\n\r\nCrew\r\nFredag 27. november møtes vi på Kulturtorvet, Vigeland, klokka 17.00. Vi skal rigge og klargjøre til lørdagen. Dere får pizza. Vi holder på til klokka 20.00.\r\nLørdag 28. november møtes vi klokka 11 for de siste forberedelsene. Fra 13- 14 er det åpning av kunstustillinga. Da hjelper dere til. Etter det er det workshop, dere kan velge om dere vil være deltakere på denne, eller om dere vil jobbe som crew. Fra klokka 17.30 - 18.30 er det rydding.\r\n\r\nKunstutstillere\r\nKunsten leveres på bibliotekene i kommunen (Mandal, Vigeland eller Øyslebø) senest tirsdag 24. november. Hvis dere har en annen avtale med Hanne eller Kolbrun kan dere se bort fra dette. Åpningen av utstillinga er 28. november 13.00-14.00 på Kulturtorvet, Vigeland. Her blir det godterikanapeer, brus og god stemning. Hvis ikke du har meldt deg på, gjør du det her: https://www.ukm.no/?steder=Agder_Lindesnes (finn fanen som heterkunstuststilling). Påmeldingsfrist tirsdag 24. november.\r\n\r\nWorkshop\r\nWorkshopen varer fra klokka 14.00 - 17.30. Ta med tøy som tåler å bli skittent. Det blir taco og snacks. Viktig at dere melder dere på her: https://www.ukm.no/?steder=Agder_Lindesnes (finn fanen som heter workshop; maske i leire). Dette for at vi kan beregne mat som skal kjøpes og kunne ta mathensyn. Påmeldingsfrist tirsdag 24. november",
-        "fylke": {
-          "active": true,
-          "attributes": null,
-          "fake": false,
-          "id": 42,
-          "kommuner": {
-            "id": null
-          },
-          "link": "agder",
-          "navn": "Agder",
-          "nettverk_omrade": null
-        },
-        "id": 10063,
-        "kommuner": [
-          {
-            "fylke_id": 42,
-            "fylke_navn": "Agder",
-            "id": 4205,
-            "navn": "Lindesnes",
-            "path": "/lindesnes/"
-          }
-        ],
-        "navn": "Informasjon om årets kunstutstilling og workshop",
-        "paamelding_lenker": [],
-        "paameldingsfrist_1": 1795910340,
-        "paameldingsfrist_1_date": {
-          "date": "2026-11-28 23:59:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "paameldingsfrist_2": 1803207644,
-        "paameldingsfrist_2_date": {
-          "date": "2027-02-21 11:00:44.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "path": "2026-lindesnes-informasjonomaretskunstutstillingogworks",
-        "start": 1795870800,
-        "start_date": {
-          "date": "2026-11-28 13:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "sted": "",
-        "stop": 1795887000,
-        "stop_date": {
-          "date": "2026-11-28 17:30:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "type": "kommune",
-        "url": "https://sys.ukm.no/2026-lindesnes-informasjonomaretskunstutstillingogworks/",
-        "utvidet_gui": false
-      }
-    },
-    {
-      "event": {
-        "all_day": false,
-        "calendars": [
-          "agder"
-        ],
-        "description": "Workshop; maske i leire\n\nlørdag 28. november kl. 14:00 - 17:30\n\nLindesnes\n\nLørdag 28. november skjer det mye på kulturtorvet, Vigeland. Klokken 13 - 14 er det åpning av årets UKM kunstutstilling.\nFra klokken 14 er det workshop for alle mellom 9 og 19 år. Hanne Thyholdt og Trond Skog guider dere i hvordan man lager masker og utsmykninger i leire.\nDet blir taco og snacks og alt er gratis.\nDet eneste du trenger å gjøre er å melde deg på her, og å ta med deg tøy som tåler å vaskes på selve dagen.\nVi gleder oss til å se nettopp deg :)\n\nhttps://delta.ukm.no/ukmid/pamelding/4205-9949/\n\nKontaktpersoner\nHanne Thyholdt\nTelefon: 99441160\nE-post: hanne.thyholdt@lindesnes.kommune.no\n\nKeth Andersen\nTelefon: 95307893\nE-post: keth.andersen@lindesnes.kommune.no\n\nMona Harbak\nTelefon: 90243405\nE-post: mona.harbak@lindesnes.kommune.no\n\nPåmeldingsfrist – delta: 24.11.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-lindesnes-workshopmaskeileire",
-        "end": "2026-11-28T17:30:00+01:00",
-        "expires": "2026-11-28T17:30:00+01:00",
-        "id": "9949",
-        "location": ", Lindesnes",
-        "start": "2026-11-28T14:00:00+01:00",
-        "status": "CONFIRMED",
-        "title": "Workshop; maske i leire",
-        "uid": "ukm-arrangement-9949@ukm-kalendere",
-        "url": "https://www.ukm.no/arrangement/2026-lindesnes-workshopmaskeileire"
-      },
-      "page": {
-        "displayed_times": [
-          "14:00",
-          "17:30"
-        ],
-        "text": "Workshop; maske i leire\n\nlørdag 28. november kl. 14:00 - 17:30\n\nLindesnes\n\nLørdag 28. november skjer det mye på kulturtorvet, Vigeland. Klokken 13 - 14 er det åpning av årets UKM kunstutstilling.\nFra klokken 14 er det workshop for alle mellom 9 og 19 år. Hanne Thyholdt og Trond Skog guider dere i hvordan man lager masker og utsmykninger i leire.\nDet blir taco og snacks og alt er gratis.\nDet eneste du trenger å gjøre er å melde deg på her, og å ta med deg tøy som tåler å vaskes på selve dagen.\nVi gleder oss til å se nettopp deg :)\n\nhttps://delta.ukm.no/ukmid/pamelding/4205-9949/\n\nKontaktpersoner\nHanne Thyholdt\nTelefon: 99441160\nE-post: hanne.thyholdt@lindesnes.kommune.no\n\nKeth Andersen\nTelefon: 95307893\nE-post: keth.andersen@lindesnes.kommune.no\n\nMona Harbak\nTelefon: 90243405\nE-post: mona.harbak@lindesnes.kommune.no",
-        "title": "Workshop; maske i leire"
-      },
-      "raw": {
-        "beskrivelse": "Lørdag 28. november skjer det mye på kulturtorvet, Vigeland. Klokken 13 - 14 er det åpning av årets UKM kunstutstilling.\r\nFra klokken 14 er det workshop for alle mellom 9 og 19 år. Hanne Thyholdt og Trond Skog guider dere i hvordan man lager masker og utsmykninger i leire.\r\nDet blir taco og snacks og alt er gratis.\r\nDet eneste du trenger å gjøre er å melde deg på her, og å ta med deg tøy som tåler å vaskes på selve dagen.\r\nVi gleder oss til å se nettopp deg :)",
-        "fylke": {
-          "active": true,
-          "attributes": null,
-          "fake": false,
-          "id": 42,
-          "kommuner": {
-            "id": null
-          },
-          "link": "agder",
-          "navn": "Agder",
-          "nettverk_omrade": null
-        },
-        "id": 9949,
-        "kommuner": [
-          {
-            "fylke_id": 42,
-            "fylke_navn": "Agder",
-            "id": 4205,
-            "navn": "Lindesnes",
-            "path": "/lindesnes/"
-          }
-        ],
-        "navn": "Workshop; maske i leire",
-        "paamelding_lenker": [
-          {
-            "id": 4205,
-            "lenke": "https://delta.ukm.no/ukmid/pamelding/4205-9949/",
-            "type": "kommune"
-          }
-        ],
-        "paameldingsfrist_1": 1795564740,
-        "paameldingsfrist_1_date": {
-          "date": "2026-11-24 23:59:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "paameldingsfrist_2": 1800448565,
-        "paameldingsfrist_2_date": {
-          "date": "2027-01-20 12:36:05.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "path": "2026-lindesnes-workshopmaskeileire",
-        "start": 1795874400,
-        "start_date": {
-          "date": "2026-11-28 14:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "sted": "",
-        "stop": 1795887000,
-        "stop_date": {
-          "date": "2026-11-28 17:30:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "type": "kommune",
-        "url": "https://sys.ukm.no/2026-lindesnes-workshopmaskeileire/",
-        "utvidet_gui": false
-      }
-    },
     {
       "event": {
         "all_day": false,
@@ -11912,6 +11760,94 @@
       "event": {
         "all_day": false,
         "calendars": [
+          "trondelag"
+        ],
+        "description": "Leka\n\nfredag 12. mars kl. 18:00 - 22:00\n\nhttps://delta.ukm.no/ukmid/pamelding/5052-10071/\n\nKontaktpersoner\nTom Antonsen\nTelefon: 40099110\nE-post: Tom.antonsen@leka.kommune.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-leka-leka",
+        "end": "2027-03-12T22:00:00+01:00",
+        "expires": "2027-03-12T22:00:00+01:00",
+        "id": "10071",
+        "location": ", Leka",
+        "start": "2027-03-12T18:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "Leka",
+        "uid": "ukm-arrangement-10071@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-leka-leka"
+      },
+      "page": {
+        "displayed_times": [
+          "18:00",
+          "22:00"
+        ],
+        "text": "Leka\n\nfredag 12. mars kl. 18:00 - 22:00\n\nhttps://delta.ukm.no/ukmid/pamelding/5052-10071/\n\nKontaktpersoner\nTom Antonsen\nTelefon: 40099110\nE-post: Tom.antonsen@leka.kommune.no",
+        "title": "Leka"
+      },
+      "raw": {
+        "beskrivelse": "",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 50,
+          "kommuner": {
+            "id": null
+          },
+          "link": "trondelag",
+          "navn": "Trøndelag - Trööndelage",
+          "nettverk_omrade": null
+        },
+        "id": 10071,
+        "kommuner": [
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5052,
+            "navn": "Leka",
+            "path": "/leka/"
+          }
+        ],
+        "navn": "Leka",
+        "paamelding_lenker": [
+          {
+            "id": 5052,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5052-10071/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1803945540,
+        "paameldingsfrist_1_date": {
+          "date": "2027-03-01 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1803945540,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-01 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-leka-leka",
+        "start": 1804874400,
+        "start_date": {
+          "date": "2027-03-12 18:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "",
+        "stop": 1804888800,
+        "stop_date": {
+          "date": "2027-03-12 22:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-leka-leka/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
           "buskerud"
         ],
         "description": "UKM Drammen 2027\n\nfredag 12. mars kl. 18:00 - 22:00\n\nDrammen\n\nVelkommen til UKM Drammen!\n\nPåmelding for 2027 er ikke åpnet enda.\n\nUKM Drammen er et samarbeid mellom Drammen Kulturskole, Ung Kultur og Attic danseskole. Du kan delta med kunst, film, band, musikk, stand-up, litteratur, teater og mye mer. Alle mellom 13 – 20 år kan delta (er du yngre en 13 kan du fremdeles delta på lokalmønstring, men du må helst være fylt 15 år for å kunne bli videresendt til fylkesfestivalen i Buskerud).\n\nHos UKM handler det ikke om å være “best”, men om å bli sett, møtes og teste nye ting sammen. Du kan stille alene eller med venner, på scenen, bak kamera, i kulissene eller i kunstutstillingen.\n\nPRAKTISK INFORMASJON\nUKM i Drammen går over to dager. På fredag ettermiddag er det lyd- og sceneprøver. Selve forestillingen er lørdag 13.mars.\n\nMer detaljert informasjon finner du på:\n\nhttp://ungidrammen.no/ukm\n\nPÅ UKM HEIER ALLE PÅ ALLE!\nNår du er med på UKM så er du med på hele arrangementet. Du må være med på begge akter i forestillingen. Da er du publikum i den akten du ikke skal opptre på scenen.\n\nOFTE STILTE SPØRSMÅL\nKan jeg melde meg på med mer enn ett innslag?\n\nJa, det kan du.\nHvis du både vil synge, stille ut kunst og være med i en film – kjør på. UKM elsker folk som har mange sider.\n\nKan jeg melde meg på hvis jeg er 10 år?\nJa, det kan du også.\nUKM er åpent for deg som er litt yngre og klar for å vise fram det du lager. Vi passer på at det blir trygt, gøy og tilrettelagt for alle. Men vær oppmerksom på at du ikke kan bli videresendt til fylkesfestival før du er 15 år.\n\nUKM Drammen 2027: https://sys.ukm.no/2027-drammen-ukmdrammen2027/files/2026/09/Gutt-spiller-trommer-800x1200.jpg\n\nKontaktpersoner\nHåkon Windsland\nTelefon: 91757255\nE-post: Hakon.Windsland@drammen.kommune.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 08.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-drammen-ukmdrammen2027",
@@ -16340,5 +16276,5 @@
       }
     }
   ],
-  "generated_at": "2026-11-28T13:12:30.913857+00:00"
+  "generated_at": "2026-11-29T13:30:24.460697+00:00"
 }
