@@ -1,7 +1,7 @@
 {
-  "antall_arrangementer": 155,
-  "antall_deltakernavn_i_innslag": 170,
-  "antall_innslag": 450,
+  "antall_arrangementer": 158,
+  "antall_deltakernavn_i_innslag": 173,
+  "antall_innslag": 488,
   "arrangementer": [
     {
       "antall_innslag": 8,
@@ -184,7 +184,7 @@
       "navn": "Åpen dansesal med Lise"
     },
     {
-      "antall_innslag": 11,
+      "antall_innslag": 12,
       "arrangement_id": "9995",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-harstad-hrsttk-ukmkick-offiharstad",
       "innslag": [
@@ -253,6 +253,12 @@
           "deltakernavn": [],
           "id": "262775",
           "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262784",
+          "navn": "Person innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9995",
@@ -283,7 +289,7 @@
       "navn": "Åpen scene"
     },
     {
-      "antall_innslag": 3,
+      "antall_innslag": 5,
       "arrangement_id": "10039",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-kongsberg-kongsberg",
       "innslag": [
@@ -304,6 +310,18 @@
           "deltakernavn": [],
           "id": "262734",
           "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262795",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262796",
+          "navn": "Person innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10039",
@@ -323,6 +341,14 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9917",
       "navn": "Torsdagsscenen 17. desember 2026"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10072",
+      "arrangement_url": "https://www.ukm.no/arrangement/2026-oppdal-juleverkstedmedukmoppdal",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10072",
+      "navn": "Juleverksted med UKM Oppdal"
     },
     {
       "antall_innslag": 3,
@@ -406,10 +432,28 @@
       "navn": "Luster og Sogndal - UngArrangør, Media og Konferansier - Oppstart"
     },
     {
-      "antall_innslag": 13,
+      "antall_innslag": 36,
       "arrangement_id": "10019",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold",
       "innslag": [
+        {
+          "beskrivelse": "Jeg er 19 år og har vært med på UKM i flere år. Jeg var arrangør og CREW i Telemark i fjor og har litt erfaring som frivillig scenearbeider på et teaterstykke i Porsgrunn.",
+          "deltakernavn": [],
+          "id": "261449",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Jeg har vært med på UKM som arrangør på lokal x2, fylke x2 og lands nå som var. Har vært UKM kontakt i Larvik sin høyre hånd.",
+          "deltakernavn": [],
+          "id": "261496",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Jeg heter Matheo er 14 år og jeg har vært involvert i scene siden jeg var liten, da jeg begynte å være med faren min på ulike produksjoner. Siden den gang har interessen utviklet seg til at jeg selv jobber med lyd og lys på konserter, teater og andre arrangementer.\n\nJeg har blant annet kjørt lys på «Imagine Music Experience» og hatt ansvar for lyd på «Ta Sjansen» i Sandefjord. Jeg har også erfaring med rigging, scenearbeid, lydsystemer, lysutstyr og lysstyring.\n\nJeg spiller også i band og får spille rundt på forskjellige scener rundt om i Vestfold og blir kjent med scener!",
+          "deltakernavn": [],
+          "id": "261685",
+          "navn": "Arrangør innslag"
+        },
         {
           "beskrivelse": "",
           "deltakernavn": [],
@@ -433,6 +477,90 @@
           "deltakernavn": [],
           "id": "262270",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Jeg var med som arrangør i fjor via ungdomspannelet. Jeg kan gjøre alt fra filme til SoMe til og hjelpe til back stage.",
+          "deltakernavn": [],
+          "id": "262338",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262489",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Vi er en gruppe unge film skapere som liker å kødde rundt og ha det gøy med mediumet",
+          "deltakernavn": [],
+          "id": "262399",
+          "navn": "Film innslag"
+        },
+        {
+          "beskrivelse": "Jeg er 19 år og har mange års erfaring med flerkamera i både klipp, regi, kamera og grafikk. Jeg har også vært med på landsfestivalen som flerkamera de to siste årene.",
+          "deltakernavn": [],
+          "id": "261448",
+          "navn": "Media innslag"
+        },
+        {
+          "beskrivelse": "Jeg har vært fotograf og flerkamera, kamera på både UKM og Amandus festivalen.",
+          "deltakernavn": [],
+          "id": "261855",
+          "navn": "Media innslag"
+        },
+        {
+          "beskrivelse": "Jeg jobber med SoMe i ungdomspanelet og har medier og kommunikasjon i valgfag på skolen! Syntes det er veldig gøy!☺️",
+          "deltakernavn": [],
+          "id": "261873",
+          "navn": "Media innslag"
+        },
+        {
+          "beskrivelse": "Avgudsdyrkelse er et black metal band som stammer fra Larvik, vi er opptatt av å lage så creepy og onde riff som mulige med inspirasjon fra blant annet “Dissection” og “Windir“",
+          "deltakernavn": [],
+          "id": "261420",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "15år fra Stokke. Går på Sandefjord Videregående skole. Startet å synge fra 2års alder. Begynte i Stella Polaris som 5åring å drevet med gjøglerteater og luftakrobatikk der. Fortsatte med luftakrobatikk og sirkus i Tønsberg kulturskole på 4året. Har holdt samtidig på med sang hos Sandefjord kultuskole på 9året.\nOpptred på flere steder rundt i vestfold. Elsker å synge å stå på scenen. Å ønsker at alle skal følge hjerte sitt og være trygg i eget utrykk.",
+          "deltakernavn": [],
+          "id": "261425",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Executor er et ungt Thrash metal band, fra Larvik, som er inspirert av gamle band, som Sodom, Metallica, og motorhead. Vi startet å spille i april 2025 og holder på å spille inn vår debut ep.",
+          "deltakernavn": [],
+          "id": "261593",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg har holdt på med sang i syv år. Jeg er med i ett kor og to band. Jeg elsker å fremføre og høre på musikk. Jeg er spesielt glad i alternativ drømmende musikk som denne sangen og prøver også å lage min egen musikk",
+          "deltakernavn": [],
+          "id": "261697",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Hallucination er et band fra Larvik som spiller i variert blanding av sjangre med hovedfokus på Pop-Punk og Alternativ Rock! Hallucination startet i 2025. Musikken de spiller er forklart som \"Hva de liker å spille\" imotsetning til andre band som holder seg til en fast sjanger. Bandet består av Nebel på Lead-Gitar, Ludvig på Trommer, Liam på Bass og Oscar på Rytme-gitar og vokal. Hallucination spiller egene låter, med kanskje en eller to coverlåter i løpet av en konsert.\n\nhttps://hallucination.no/",
+          "deltakernavn": [],
+          "id": "261857",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Går vg2 musikk linja og er 17 år",
+          "deltakernavn": [],
+          "id": "261932",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Hei!\nJeg er en jente som er 12 år gammel.\nJeg er glad i å synge, synger alene på scene.\nJeg kommer fra Ramnes.",
+          "deltakernavn": [],
+          "id": "262060",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg elsker å spille gitar, og vil gjerne vise frem. Jeg har gått på teater i 3 år, så jeg er vant til å være på scene. Jeg har også stått på gata og spilt.",
+          "deltakernavn": [],
+          "id": "262085",
+          "navn": "Musikk innslag"
         },
         {
           "beskrivelse": "",
@@ -487,6 +615,42 @@
           "deltakernavn": [],
           "id": "262266",
           "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg har sunget siden jeg var 7 år gammel. Opptrer i år for første gang på UKM.",
+          "deltakernavn": [],
+          "id": "262405",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262600",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg har drevet med luftakrobatikk hos Stella polaris da det var mulig, og har egen hoop og aerial silk som jeg får brukt noe, når jeg har tilgang på treningsrom med riktig høyde under taket. Jeg var med i ett nummer på Stella polaris sitt arrangement i Vikingparken i juni 2026. Jeg deltok også på Ukm i 2025.",
+          "deltakernavn": [],
+          "id": "261417",
+          "navn": "Noe annet på scene innslag"
+        },
+        {
+          "beskrivelse": "Jeg er 19 år og har laget to digitale tegninger som jeg vil vise frem på UKM.",
+          "deltakernavn": [],
+          "id": "261450",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "17 år gammel kunstner fra andebu",
+          "deltakernavn": [],
+          "id": "261483",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262594",
+          "navn": "Utstilling innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10019",
@@ -637,7 +801,7 @@
       "navn": "Kick-off"
     },
     {
-      "antall_innslag": 17,
+      "antall_innslag": 18,
       "arrangement_id": "9960",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027",
       "innslag": [
@@ -738,6 +902,12 @@
           "navn": "Musikk innslag"
         },
         {
+          "beskrivelse": "Liker å synge, er ekstremt kreativ",
+          "deltakernavn": [],
+          "id": "262788",
+          "navn": "Musikk innslag"
+        },
+        {
           "beskrivelse": "E heter Shwe er 15år og er veldig glad i å male og være kreativ!",
           "deltakernavn": [],
           "id": "262504",
@@ -745,10 +915,10 @@
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9960",
-      "navn": "Oppdal 2027"
+      "navn": "UKM Oppdal 2027"
     },
     {
-      "antall_innslag": 37,
+      "antall_innslag": 36,
       "arrangement_id": "9868",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-asker-asker",
       "innslag": [
@@ -843,12 +1013,6 @@
           "navn": "Arrangør innslag"
         },
         {
-          "beskrivelse": "Jeg jobber på UKM som UA men jeg vil også opptre med dans. Jeg tenkte å danse til sangen Running to the sea med røyksopp og susanne sundfør",
-          "deltakernavn": [],
-          "id": "261835",
-          "navn": "Dans innslag"
-        },
-        {
           "beskrivelse": "Hei!\nJeg har veldig lyst til å være konferansier på UKM! I fjor var jeg med som deltaker i band, og syntes det var utrolig gøy. Bandet mitt har dessverre blitt oppløst, men jeg hadde fortsatt veldig lyst til å være med på UKM i år. Derfor tenkte jeg at konferansier kunne være en spennende mulighet! Jeg går musikklinjen på Rud og har flere års erfaring med musikal og sceneopptreden. Jeg er veldig glad i skuespill, komedie og formidling, og synes det er gøy å underholde og engasjere andre. Jeg tror derfor konferansierrollen hadde passet meg veldig godt, og hadde syntes det var utrolig gøy å få prøve meg!",
           "deltakernavn": [],
           "id": "262397",
@@ -879,12 +1043,6 @@
           "navn": "Musikk innslag"
         },
         {
-          "beskrivelse": "Ei jente som ønsker å prøve å synge en solo sang!",
-          "deltakernavn": [],
-          "id": "261838",
-          "navn": "Musikk innslag"
-        },
-        {
           "beskrivelse": "Vi er ett nytt Brutal death metal band med relativt erfarte metal musikere fra asker område, vi tar mye inspo fra band som Cannibal Corpse, Dying Fetus, Cryptopsy, Men prøver og ha vår egen vreng på det. Vi består av 3 medlemmer. mange av sangene har mye tema om gore og psykiske lidelser.",
           "deltakernavn": [],
           "id": "261915",
@@ -894,12 +1052,6 @@
           "beskrivelse": "Tre lidenskapelige musikere som startet Mars i fjor, og siden har jobbet med en EP. Vi er veldig glade i å spille konserter og lignende, og har litt erfaring rundt dette.",
           "deltakernavn": [],
           "id": "261991",
-          "navn": "Musikk innslag"
-        },
-        {
-          "beskrivelse": "Liker å synge og har gjort det siden 2 klasse, jeg er egentlig med i en sanggruppe som heter LAT men alle ville også synge en sang hver for seg",
-          "deltakernavn": [],
-          "id": "262140",
           "navn": "Musikk innslag"
         },
         {
@@ -930,6 +1082,18 @@
           "beskrivelse": "Jeg skal synge hopelessly devoted to you",
           "deltakernavn": [],
           "id": "262718",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Fra Slemmestad/Nærsnes som har sunget i over 5 år, og prøver seg for første gang som solist.",
+          "deltakernavn": [],
+          "id": "262799",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Er fra Nærsnes, har sunget i kor i rundt 5 år. Prøver seg som solist på UKM for første gang.",
+          "deltakernavn": [],
+          "id": "262801",
           "navn": "Musikk innslag"
         },
         {
@@ -1284,7 +1448,7 @@
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gjesdal-ha-kleppukmjaren2027",
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9940",
-      "navn": "Jæren 2027"
+      "navn": "UKM Jæren 2027"
     },
     {
       "antall_innslag": 0,
@@ -1376,7 +1540,7 @@
       "navn": "Ullensvang"
     },
     {
-      "antall_innslag": 14,
+      "antall_innslag": 18,
       "arrangement_id": "9973",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sola-ukmsola2027",
       "innslag": [
@@ -1429,10 +1593,22 @@
           "navn": "Media innslag"
         },
         {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262139",
+          "navn": "Media innslag"
+        },
+        {
           "beskrivelse": "Ønsker opplæring på foto",
           "deltakernavn": [],
           "id": "262236",
           "navn": "Media innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262237",
+          "navn": "Musikk innslag"
         },
         {
           "beskrivelse": "Synge med playback",
@@ -1453,6 +1629,12 @@
           "navn": "Musikk innslag"
         },
         {
+          "beskrivelse": "Morsom person som spiller forskjellige instrumenter",
+          "deltakernavn": [],
+          "id": "262803",
+          "navn": "Musikk innslag"
+        },
+        {
           "beskrivelse": "Liker kunst, kreativitet og ønsker å jobbe på arrangementet",
           "deltakernavn": [],
           "id": "262235",
@@ -1462,6 +1644,12 @@
           "beskrivelse": "Oline",
           "deltakernavn": [],
           "id": "262238",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Jeg er 14 år, og er interressert i å være kreativ male og tegne, danse, synge og lage musikal. Mange av maleriene mine handler om følelser.",
+          "deltakernavn": [],
+          "id": "262802",
           "navn": "Utstilling innslag"
         }
       ],
@@ -1548,7 +1736,7 @@
       "navn": "UKM Samnanger 2027"
     },
     {
-      "antall_innslag": 24,
+      "antall_innslag": 25,
       "arrangement_id": "9706",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027",
       "innslag": [
@@ -1671,6 +1859,12 @@
           "deltakernavn": [],
           "id": "261465",
           "navn": "Media innslag"
+        },
+        {
+          "beskrivelse": "Musikere som vill spille en kul låt på konsert, vi er ikke et offisielt band",
+          "deltakernavn": [],
+          "id": "262787",
+          "navn": "Musikk innslag"
         },
         {
           "beskrivelse": "",
@@ -1824,10 +2018,16 @@
       "navn": "Jazzimpro for blåsere med Petter Anton Næss"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10000",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-hol-ukmhol2027",
       "innslag": [
+        {
+          "beskrivelse": "Jeg heter Mathias Eikrehagen. 13 år og går i 8kl. Jeg har en del erfaring med kamera siden jeg har vært med på UKM tidligere og jeg har vært med på noen andre greier med Ducktape",
+          "deltakernavn": [],
+          "id": "262794",
+          "navn": "Media innslag"
+        },
         {
           "beskrivelse": "Sprudlende, morsom og glad solstråle som sprer glede til de rundt seg.",
           "deltakernavn": [],
@@ -1908,7 +2108,7 @@
       "navn": "UKM Midt-Telemark"
     },
     {
-      "antall_innslag": 5,
+      "antall_innslag": 6,
       "arrangement_id": "9943",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-levanger-lokalmonstringlevanger",
       "innslag": [
@@ -1919,6 +2119,14 @@
           ],
           "id": "262548",
           "navn": "Emilie Ingersol Zakariassen"
+        },
+        {
+          "beskrivelse": "Dette blir mitt fjerde år som konferansier, og mitt femte innenfor UKM. Har vært på regionfestivaler alle disse årene.",
+          "deltakernavn": [
+            "Linnea-Margrete Trana"
+          ],
+          "id": "262786",
+          "navn": "Linnea-Margrete Trana"
         },
         {
           "beskrivelse": "Gutt som liker dansing og g pop",
@@ -1981,7 +2189,7 @@
       "navn": "Askøy og Øygarden 2027"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 3,
       "arrangement_id": "9919",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-nittedal-ukmnittedal2027",
       "innslag": [
@@ -1992,6 +2200,14 @@
           ],
           "id": "262398",
           "navn": "Greta Kancieriute"
+        },
+        {
+          "beskrivelse": "En jente på 13 som elsker å synge",
+          "deltakernavn": [
+            "Lykke Yndestad"
+          ],
+          "id": "262798",
+          "navn": "Lykke"
         },
         {
           "beskrivelse": "Jeg har lyst til å prøve meg som scenearbeider fordi jeg liker å holde orden og ha oversikt. Jeg er glad i å jobbe 💪🏻",
@@ -2006,7 +2222,7 @@
       "navn": "UKM Nittedal 2027"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "9885",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-eidfjord-ulvik-vvosseidfjordulvik",
       "innslag": [
@@ -2014,6 +2230,12 @@
           "beskrivelse": "Botulism returnerer til UKM for andre år, nå med tre nye medlemmer. Vi i bandet skriver egne låter som har en helt unik blanding av forskjellige sjangre som for eksempel death metal, black metal, hardcore punk osv.",
           "deltakernavn": [],
           "id": "261701",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Eg har dreve med sang i fire år og eg skal stå aleine på scenen å synge. Eg har stått på en scene flere ganger, men ikkje så mye de siste årene.",
+          "deltakernavn": [],
+          "id": "262737",
           "navn": "Musikk innslag"
         }
       ],
@@ -2044,7 +2266,7 @@
       "navn": "Midtre Gauldal"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 3,
       "arrangement_id": "9815",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerike",
       "innslag": [
@@ -2052,6 +2274,12 @@
           "beskrivelse": "Jeg har fulgt litt med på lyd og lys, men jeg har vært med å jobbe på scenen under ukm for ringerike og hole tidligere og vært med i Rebus (ung resurs buskerud) i et år og hvært med som inkalig et annet år",
           "deltakernavn": [],
           "id": "262661",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Jeg har vært med på UKM siden 2024, elsker det hver gang, og gleder meg til å bli med å hjelpe i år igjen :)",
+          "deltakernavn": [],
+          "id": "262781",
           "navn": "Arrangør innslag"
         },
         {
@@ -2893,6 +3121,14 @@
       "navn": "Namsos Lokalfestival 2027"
     },
     {
+      "antall_innslag": 0,
+      "arrangement_id": "10073",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-hurdal-hurdal",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10073",
+      "navn": "Hurdal"
+    },
+    {
       "antall_innslag": 5,
       "arrangement_id": "9891",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027",
@@ -3063,7 +3299,7 @@
       "navn": "UKM BAMBLE JUNIOR"
     },
     {
-      "antall_innslag": 16,
+      "antall_innslag": 17,
       "arrangement_id": "9910",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante",
       "innslag": [
@@ -3161,6 +3397,12 @@
           "beskrivelse": "Ngoy Amuri er en norsk musikkartist fra Sarpsborg. Han lager musikk med inspirasjon fra blant annet afrobeats, hiphop og moderne urban musikk",
           "deltakernavn": [],
           "id": "262627",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg er en 20 år gammel rapper, som skriver hip hop rap sanger og har lyst til å jobbe mot å få ut musikken min og lage enda mere. Elsker old school rap! Artistnavnet mitt er Margo! Har laget flere sanger, men på UKM har jeg lyst til å synge en av mine favoritter. Jeg har brukt beaten til \"you got me\" av The Roots, og laget flere stemmer og effekter oppå den. Sjangren er Neo soul på den sangen.",
+          "deltakernavn": [],
+          "id": "262785",
           "navn": "Musikk innslag"
         }
       ],
@@ -3442,7 +3684,7 @@
       "navn": "Ullern og Vestre Aker"
     },
     {
-      "antall_innslag": 5,
+      "antall_innslag": 6,
       "arrangement_id": "9804",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-balsfjord-ukmbalsfjord2027",
       "innslag": [
@@ -3477,6 +3719,14 @@
           ],
           "id": "261356",
           "navn": "Nathalie Edvardsen"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [
+            "Trym Heim"
+          ],
+          "id": "262790",
+          "navn": "Trym Heim"
         },
         {
           "beskrivelse": "",
@@ -3851,6 +4101,14 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10052",
       "navn": "UKM Sagene og Nordre Aker"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10074",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-stovner-warmup-stovner2027",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10074",
+      "navn": "Warm up - Stovner 2027"
     },
     {
       "antall_innslag": 0,
@@ -4313,5 +4571,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-11-29T13:30:24.460697+00:00"
+  "oppdatert": "2026-11-30T15:40:22.578455+00:00"
 }

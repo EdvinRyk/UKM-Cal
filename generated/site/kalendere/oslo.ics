@@ -401,6 +401,30 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10054@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10074@ukm-kalendere
+DTSTAMP:20261130T154022Z
+CREATED:20261130T154022Z
+LAST-MODIFIED:20261130T154022Z
+SEQUENCE:0
+DTSTART:20270302T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Warm up - Stovner 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til Warm up - Stovner 202
+ 7.\nPåmeldingsfrist: 02.03.2027 kl. 23:59 (norsk tid).\n\nWarm up - Stovn
+ er 2027\n\nonsdag 17. mars kl. 17:00 - 21:00\n\nRommen Scene\n\nStovner\n\
+ nWarm up til UKM med lydprøver og matservering. Kun for deltakere påmeld
+ t til UKM. Mer info kommer :)\n\nhttps://delta.ukm.no/ukmid/pamelding/317-
+ 10074/\n\nKontaktpersoner\nAtle Borgeteien\nTelefon: 93286658\nE-post: atl
+ e.borgeteien@bsr.oslo.kommune.no\n\nPåmeldingsfrist – delta: 02.03.2027
+  kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 02.03.2027 kl. 23:59\nA
+ rrangementsside: https://www.ukm.no/arrangement/2027-stovner-warmup-stovne
+ r2027
+LOCATION:Rommen Scene\, Stovner
+URL:https://www.ukm.no/arrangement/2027-stovner-warmup-stovner2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10074@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10052@ukm-kalendere
 DTSTAMP:20261119T052353Z
 CREATED:20261119T052353Z
@@ -568,6 +592,28 @@ DESCRIPTION:UKM Sagene og Nordre Aker\n\ntirsdag 16. mars kl. 18:00 - 21:00
  nordreaker-sagennordreakerogsagene
 LOCATION:Cosmopolite Scene\, Sagene\, Nordre Aker
 URL:https://www.ukm.no/arrangement/2027-nordreaker-sagennordreakerogsagene
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10074@ukm-kalendere
+DTSTAMP:20261130T154022Z
+CREATED:20261130T154022Z
+LAST-MODIFIED:20261130T154022Z
+SEQUENCE:0
+DTSTART:20270317T160000Z
+DTEND:20270317T200000Z
+SUMMARY:Warm up - Stovner 2027
+DESCRIPTION:Warm up - Stovner 2027\n\nonsdag 17. mars kl. 17:00 - 21:00\n\n
+ Rommen Scene\n\nStovner\n\nWarm up til UKM med lydprøver og matservering.
+  Kun for deltakere påmeldt til UKM. Mer info kommer :)\n\nhttps://delta.u
+ km.no/ukmid/pamelding/317-10074/\n\nKontaktpersoner\nAtle Borgeteien\nTele
+ fon: 93286658\nE-post: atle.borgeteien@bsr.oslo.kommune.no\n\nPåmeldingsf
+ rist – delta: 02.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scene
+ n: 02.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/
+ 2027-stovner-warmup-stovner2027
+LOCATION:Rommen Scene\, Stovner
+URL:https://www.ukm.no/arrangement/2027-stovner-warmup-stovner2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

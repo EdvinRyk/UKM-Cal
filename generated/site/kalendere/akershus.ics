@@ -201,6 +201,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10073@ukm-kalendere
+DTSTAMP:20261130T154022Z
+CREATED:20261130T154022Z
+LAST-MODIFIED:20261130T154022Z
+SEQUENCE:0
+DTSTART:20270131T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Hurdal
+DESCRIPTION:Frist for å melde seg på bak scenen til Hurdal.\nPåmeldingsf
+ rist: 31.01.2027 kl. 23:59 (norsk tid).\n\nHurdal\n\nlørdag 6. mars kl. 1
+ 6:00 - 22:00\n\nØstsidevegen 11\n\nHurdal: https://sys.ukm.no/2027-hurdal
+ -hurdal/files/2026/11/20260307-171142-2-1.png\n\nhttps://delta.ukm.no/ukmi
+ d/pamelding/3242-10073/\n\nKontaktpersoner\nAlexander Finstad\nTelefon: 45
+ 459538\nE-post: alexander.finstad@hurdal.kommune.no\n\nBenjamin Warin\nTel
+ efon: 48137456\nE-post: benjamin.warin@hurdal.kommune.no\n\nLise Lotte Sol
+ berg\nTelefon: 95056595\nE-post: lise.lotte.solberg@hurdal.kommune.no\n\nP
+ åmeldingsfrist – delta: 28.02.2027 kl. 23:59\nPåmeldingsfrist – bidr
+ a bak scenen: 31.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/a
+ rrangement/2027-hurdal-hurdal
+LOCATION:Østsidevegen 11\, Hurdal
+URL:https://www.ukm.no/arrangement/2027-hurdal-hurdal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10073@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10014@ukm-kalendere
 DTSTAMP:20261106T051654Z
 CREATED:20261106T051654Z
@@ -497,6 +522,29 @@ DESCRIPTION:UKM ÅS\n\nlørdag 6. mars kl. 09:00 - 15:30\n\nÅs\n\nhttps://
  o/arrangement/2027-as-ukmas
 LOCATION:\, Ås
 URL:https://www.ukm.no/arrangement/2027-as-ukmas
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10073@ukm-kalendere
+DTSTAMP:20261130T154022Z
+CREATED:20261130T154022Z
+LAST-MODIFIED:20261130T154022Z
+SEQUENCE:0
+DTSTART:20270306T150000Z
+DTEND:20270306T210000Z
+SUMMARY:Hurdal
+DESCRIPTION:Hurdal\n\nlørdag 6. mars kl. 16:00 - 22:00\n\nØstsidevegen 11
+ \n\nHurdal: https://sys.ukm.no/2027-hurdal-hurdal/files/2026/11/20260307-1
+ 71142-2-1.png\n\nhttps://delta.ukm.no/ukmid/pamelding/3242-10073/\n\nKonta
+ ktpersoner\nAlexander Finstad\nTelefon: 45459538\nE-post: alexander.finsta
+ d@hurdal.kommune.no\n\nBenjamin Warin\nTelefon: 48137456\nE-post: benjamin
+ .warin@hurdal.kommune.no\n\nLise Lotte Solberg\nTelefon: 95056595\nE-post:
+  lise.lotte.solberg@hurdal.kommune.no\n\nPåmeldingsfrist – delta: 28.02
+ .2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 31.01.2027 kl. 23:
+ 59\nArrangementsside: https://www.ukm.no/arrangement/2027-hurdal-hurdal
+LOCATION:Østsidevegen 11\, Hurdal
+URL:https://www.ukm.no/arrangement/2027-hurdal-hurdal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

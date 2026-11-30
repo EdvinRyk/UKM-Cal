@@ -565,9 +565,9 @@
   },
   "10068": {
     "created": "20261126T135909Z",
-    "fingerprint": "64565b9bdc2531d94afe70966544799822223ac84b86d02181a735d86e98f408",
-    "modified": "20261126T135909Z",
-    "sequence": 0
+    "fingerprint": "7398f57053635c01ac68097694bf6dc3545c2a1bcaa508c7097dd53bb5480864",
+    "modified": "20261130T154022Z",
+    "sequence": 1
   },
   "10069": {
     "created": "20261127T135817Z",
@@ -603,6 +603,36 @@
     "created": "20261129T133024Z",
     "fingerprint": "27ec4cd55dd75c6467415cde7143dffddbe03158aedc19409b6da983f2372065",
     "modified": "20261129T133024Z",
+    "sequence": 0
+  },
+  "10072": {
+    "created": "20261130T154022Z",
+    "fingerprint": "91ca55fd8539ecf0b61f03bd04fb7fc02a8c789d74f4231eb840a025f31af9b4",
+    "modified": "20261130T154022Z",
+    "sequence": 0
+  },
+  "10073": {
+    "created": "20261130T154022Z",
+    "fingerprint": "750ec4e44ee61825689bccc2841ee4cb4998139b7ff2a6045af7b39bcdf3c595",
+    "modified": "20261130T154022Z",
+    "sequence": 0
+  },
+  "10073-bak-scenen-frist": {
+    "created": "20261130T154022Z",
+    "fingerprint": "93cbde57e8d0f1661b10436ac2e8721447b3de1bbb72bb6250a4206d8988fada",
+    "modified": "20261130T154022Z",
+    "sequence": 0
+  },
+  "10074": {
+    "created": "20261130T154022Z",
+    "fingerprint": "ff5f7583419727a8fe21748cdaf9b516249726bd25be9e6203b489082b9aff59",
+    "modified": "20261130T154022Z",
+    "sequence": 0
+  },
+  "10074-bak-scenen-frist": {
+    "created": "20261130T154022Z",
+    "fingerprint": "41345ff54d96a3c0136e88142369713cf98ce26bdb9198aa73d75ecf6813a9e1",
+    "modified": "20261130T154022Z",
     "sequence": 0
   },
   "9706": {
@@ -1495,15 +1525,15 @@
   },
   "9940": {
     "created": "20261025T111128Z",
-    "fingerprint": "efec0c27e952ec1d5a5ee27cb7cf8c5d7deff35b22c83648bef25ad9e7438e61",
-    "modified": "20261107T050755Z",
-    "sequence": 2
+    "fingerprint": "2d40d38bdf2eaed4ea96c19fa75860103179530b9de0ce3617c59f9202a5941d",
+    "modified": "20261130T154022Z",
+    "sequence": 3
   },
   "9940-bak-scenen-frist": {
     "created": "20261025T121149Z",
-    "fingerprint": "30174515637eb12ea0aaf6179db3ee26a00e680575085fed214d1b24c660667f",
-    "modified": "20261107T050755Z",
-    "sequence": 1
+    "fingerprint": "784fec2d4b0b960732582d0b53cb52fa1a879ca79ce106cefe063564340bcabe",
+    "modified": "20261130T154022Z",
+    "sequence": 2
   },
   "9941": {
     "created": "20261025T111128Z",
@@ -1681,15 +1711,15 @@
   },
   "9960": {
     "created": "20261025T111128Z",
-    "fingerprint": "c91d3ed6943339c53c158511fb1c9ad47a72ba72b2bc2b66377a014a0bd07d75",
-    "modified": "20261025T111629Z",
-    "sequence": 1
+    "fingerprint": "fda4465f185f794377cd81f54860ad8bf92807a5a9aa25690e61a3d7c836f290",
+    "modified": "20261130T154022Z",
+    "sequence": 2
   },
   "9960-bak-scenen-frist": {
     "created": "20261025T121149Z",
-    "fingerprint": "ca8b421f708add0590074d7bacd0815188abcd67d03344594b8f4e3d255846f8",
-    "modified": "20261025T121149Z",
-    "sequence": 0
+    "fingerprint": "0796d202cc6d905d2ca9942d26a9420e9d9cbcc00efdd0a589234b77e4f6f7b7",
+    "modified": "20261130T154022Z",
+    "sequence": 1
   },
   "9961": {
     "created": "20261117T051659Z",

@@ -9,26 +9,28 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ukm-arrangement-10068@ukm-kalendere
-DTSTAMP:20261126T135909Z
+DTSTAMP:20261130T154022Z
 CREATED:20261126T135909Z
-LAST-MODIFIED:20261126T135909Z
-SEQUENCE:0
+LAST-MODIFIED:20261130T154022Z
+SEQUENCE:1
 DTSTART:20261211T170000Z
 DTEND:20261211T210000Z
 SUMMARY:Åpen scene
 DESCRIPTION:Åpen scene\n\nfredag 11. desember kl. 18:00 - 22:00\n\nSarpsbo
  rg\n\nPåmelding: https://forms.cloud.microsoft/e/6L6LVRWMnP\n\nVis det du
   kan på åpen scene fredag 11. desember!\n\nEnten du synger\, danser\, sp
- iller et instrument\, spiller i band eller vil vise frem noe annet - alle 
- kan bli med!\nHar du ikke lyst til å stå på scenen kan du også bare ko
- mme og se på og bli med.\nVi serverer gratis kake og pizza\, og det er se
- lvfølgelig gratis å være med.\n\nUKM Sarpsborg arrangerer åpen scene i
-  forbindelse med Ungdommens kulturhus sitt 10 års jubileum.\n\nTa kontakt
-  ved spørsmål :)\n\nFølg oss på sosiale medier!\nFacebook: UKM Sarpsbo
- rg\nInstagram: @ukmsarp\n\nKontaktpersoner\nMaiken Gunnerød\nE-post: maik
- en.gunnerod@sarpsborg.com\n\nMartin Halvorsen\nTelefon: 48061690\nE-post: 
- martin.halvorsen@sarpsborg.com\n\nArrangementsside: https://www.ukm.no/arr
- angement/2026-sarpsborg-apenscene
+ iller et instrument\, spiller i band eller vil vise frem noe annet - scene
+ n er din!\nHar du ikke lyst til å stå på scenen er du velkommen til å 
+ se på.\nVi serverer gratis kake og pizza\, og det er selvfølgelig gratis
+  å være med.\n\nDørene åpner kl. 18:00 og det er åpent til kl. 22:00.
+  Åpen scene starter ca. 19:00.\n\nUKM Sarpsborg arrangerer åpen scene i 
+ forbindelse med Ungdommens kulturhus sitt 10 års jubileum.\n\nTa kontakt 
+ ved spørsmål :)\n\nFølg oss på sosiale medier!\nFacebook: UKM Sarpsbor
+ g\nInstagram: @ukmsarp\n\nÅpen scene: https://sys.ukm.no/2026-sarpsborg-a
+ penscene/files/2026/11/UKM-Apen-scene-bilde-1-1200x1200.png\n\nKontaktpers
+ oner\nMaiken Gunnerød\nE-post: maiken.gunnerod@sarpsborg.com\n\nMartin Ha
+ lvorsen\nTelefon: 48061690\nE-post: martin.halvorsen@sarpsborg.com\n\nArra
+ ngementsside: https://www.ukm.no/arrangement/2026-sarpsborg-apenscene
 LOCATION:\, Sarpsborg
 URL:https://www.ukm.no/arrangement/2026-sarpsborg-apenscene
 STATUS:CONFIRMED

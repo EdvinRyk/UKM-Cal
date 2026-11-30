@@ -107,6 +107,34 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10072@ukm-kalendere
+DTSTAMP:20261130T154022Z
+CREATED:20261130T154022Z
+LAST-MODIFIED:20261130T154022Z
+SEQUENCE:0
+DTSTART:20261218T180000Z
+DTEND:20261218T213000Z
+SUMMARY:Juleverksted med UKM Oppdal
+DESCRIPTION:Juleverksted med UKM Oppdal\n\nfredag 18. desember kl. 19:00 - 
+ 22:30\n\nOppdal kulturhus\n\nOppdal\n\nVi inviterer til en hyggelig og kre
+ ativ kveld på ungdomsklubben\, med verksted\, pepperkaker og brus\nHELT G
+ RATIS!\nTa med dine venner på ungdomsklubben\, og ta med dine kunstverk h
+ jem!\nKlubben er åpen for alle ungdommer mellom 13-18 år\,\nfra klokken 
+ 19-23.\n\nJuleverksted med UKM Oppdal: https://sys.ukm.no/2026-oppdal-jule
+ verkstedmedukmoppdal/files/2026/11/IMG_0371-1800x838.jpeg\n\nKontaktperson
+ er\nJørn Hoel\nTelefon: 99151503\nE-post: jorn.hoel@oppdal.kommune.no\n\n
+ Sigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune.
+ no\n\nTone Norbeck\nTelefon: 95776519\nE-post: tone.norbeck@oppdal.kommune
+ .no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@oppd
+ al.kommune.no\n\nArrangementsbilde: https://sys.ukm.no/2026-oppdal-julever
+ kstedmedukmoppdal/files/2026/11/IMG_0371-1200x559.jpeg\nArrangementsside: 
+ https://www.ukm.no/arrangement/2026-oppdal-juleverkstedmedukmoppdal
+LOCATION:Oppdal kulturhus
+URL:https://www.ukm.no/arrangement/2026-oppdal-juleverkstedmedukmoppdal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9889@ukm-kalendere
 DTSTAMP:20261125T052713Z
 CREATED:20261025T121149Z
@@ -175,33 +203,32 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9910@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9960@ukm-kalendere
-DTSTAMP:20261025T121149Z
+DTSTAMP:20261130T154022Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261025T121149Z
-SEQUENCE:0
+LAST-MODIFIED:20261130T154022Z
+SEQUENCE:1
 DTSTART:20270115T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – Oppdal 2027
-DESCRIPTION:Frist for å melde seg på bak scenen til Oppdal 2027.\nPåmeld
- ingsfrist: 15.01.2027 kl. 23:59 (norsk tid).\n\nOppdal 2027\n\ntorsdag 28.
-  januar kl. 15:00 - søndag 31. januar kl. 12:00\n\nOppdal kulturhus\n\nOp
- pdal\n\nDa er datoen satt for vår lokalfestival på Oppdal 2027! Spenn de
- re fast for vi kickstarter året med kultur og musikk med festival 28.-30.
-  januar. Påmelding åpner samme dag som vårt kickoff-arrangement på Opp
- dal Ungdomsklubb den 06. November. Ses der!\nKlikk inn på påmeldingsskje
- maet og meld deg på! Man kan enten vise frem noe\, enten det er teater\, 
- musikk\, kunst eller dans. Eller melde seg på og bidra til festivalen som
-  arrangør\, media\, konferansierer osv. Og svaret er JA\, man kan gjøre 
- begge deler!\n\nOppdal 2027: https://sys.ukm.no/2027-oppdal-ukmoppdal2027/
- files/2026/10/IMG_0370-1800x992.jpeg\n\nhttps://delta.ukm.no/ukmid/pameldi
- ng/5021-9960/\n\nKontaktpersoner\nJørn Hoel\nTelefon: 99151503\nE-post: j
- orn.hoel@oppdal.kommune.no\n\nSigurd Rønning\nTelefon: 94410913\nE-post: 
- Sigurd.ronning@oppdal.kommune.no\n\nTone Norbeck\nTelefon: 95776519\nE-pos
- t: tone.norbeck@oppdal.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251
- 419\nE-post: ugne.furunes@oppdal.kommune.no\n\nPåmeldingsfrist – delta:
-  15.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.01.2027 k
- l. 23:59\nArrangementsbilde: https://sys.ukm.no/2027-oppdal-ukmoppdal2027/
- files/2026/10/IMG_0370-1200x661.jpeg\nArrangementsside: https://www.ukm.no
- /arrangement/2027-oppdal-ukmoppdal2027
+SUMMARY:Påmeldingsfrist bak scenen – UKM Oppdal 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Oppdal 2027.\nPå
+ meldingsfrist: 15.01.2027 kl. 23:59 (norsk tid).\n\nUKM Oppdal 2027\n\ntor
+ sdag 28. januar kl. 15:00 - lørdag 30. januar kl. 20:00\n\nOppdal kulturh
+ us\n\nOppdal\n\nDa er datoen satt for vår lokalfestival på Oppdal 2027! 
+ Spenn dere fast for vi kickstarter året med kultur og musikk med festival
+  28.-30. januar. Påmelding åpner samme dag som vårt kickoff-arrangement
+  på Oppdal Ungdomsklubb den 06. November. Ses der!\nKlikk inn på påmeld
+ ingsskjemaet og meld deg på! Man kan enten vise frem noe\, enten det er t
+ eater\, musikk\, kunst eller dans. Eller melde seg på og bidra til festiv
+ alen som arrangør\, media\, konferansierer osv. Og svaret er JA\, man kan
+  gjøre begge deler!\n\nUKM Oppdal 2027: https://sys.ukm.no/2027-oppdal-uk
+ moppdal2027/files/2026/10/IMG_0370-1200x661.jpeg\n\nhttps://delta.ukm.no/u
+ kmid/pamelding/5021-9960/\n\nKontaktpersoner\nJørn Hoel\nTelefon: 9915150
+ 3\nE-post: jorn.hoel@oppdal.kommune.no\n\nSigurd Rønning\nTelefon: 944109
+ 13\nE-post: Sigurd.ronning@oppdal.kommune.no\n\nTone Norbeck\nTelefon: 957
+ 76519\nE-post: tone.norbeck@oppdal.kommune.no\n\nUgne Kristina Furunes\nTe
+ lefon: 47251419\nE-post: ugne.furunes@oppdal.kommune.no\n\nPåmeldingsfris
+ t – delta: 15.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 
+ 15.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/202
+ 7-oppdal-ukmoppdal2027
 LOCATION:Oppdal kulturhus
 URL:https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027
 STATUS:CONFIRMED
@@ -274,33 +301,31 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9855@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9960@ukm-kalendere
-DTSTAMP:20261025T111629Z
+DTSTAMP:20261130T154022Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
+LAST-MODIFIED:20261130T154022Z
+SEQUENCE:2
 DTSTART:20270128T140000Z
-DTEND:20270131T110000Z
-SUMMARY:Oppdal 2027
-DESCRIPTION:Oppdal 2027\n\ntorsdag 28. januar kl. 15:00 - søndag 31. janua
- r kl. 12:00\n\nOppdal kulturhus\n\nOppdal\n\nDa er datoen satt for vår lo
- kalfestival på Oppdal 2027! Spenn dere fast for vi kickstarter året med 
- kultur og musikk med festival 28.-30. januar. Påmelding åpner samme dag 
- som vårt kickoff-arrangement på Oppdal Ungdomsklubb den 06. November. Se
- s der!\nKlikk inn på påmeldingsskjemaet og meld deg på! Man kan enten v
- ise frem noe\, enten det er teater\, musikk\, kunst eller dans. Eller meld
- e seg på og bidra til festivalen som arrangør\, media\, konferansierer o
- sv. Og svaret er JA\, man kan gjøre begge deler!\n\nOppdal 2027: https://
- sys.ukm.no/2027-oppdal-ukmoppdal2027/files/2026/10/IMG_0370-1800x992.jpeg\
- n\nhttps://delta.ukm.no/ukmid/pamelding/5021-9960/\n\nKontaktpersoner\nJø
- rn Hoel\nTelefon: 99151503\nE-post: jorn.hoel@oppdal.kommune.no\n\nSigurd 
- Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune.no\n\nT
- one Norbeck\nTelefon: 95776519\nE-post: tone.norbeck@oppdal.kommune.no\n\n
- Ugne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@oppdal.komm
- une.no\n\nPåmeldingsfrist – delta: 15.01.2027 kl. 23:59\nPåmeldingsfri
- st – bidra bak scenen: 15.01.2027 kl. 23:59\nArrangementsbilde: https://
- sys.ukm.no/2027-oppdal-ukmoppdal2027/files/2026/10/IMG_0370-1200x661.jpeg\
- nArrangementsside: https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal202
- 7
+DTEND:20270130T190000Z
+SUMMARY:UKM Oppdal 2027
+DESCRIPTION:UKM Oppdal 2027\n\ntorsdag 28. januar kl. 15:00 - lørdag 30. j
+ anuar kl. 20:00\n\nOppdal kulturhus\n\nOppdal\n\nDa er datoen satt for vå
+ r lokalfestival på Oppdal 2027! Spenn dere fast for vi kickstarter året 
+ med kultur og musikk med festival 28.-30. januar. Påmelding åpner samme 
+ dag som vårt kickoff-arrangement på Oppdal Ungdomsklubb den 06. November
+ . Ses der!\nKlikk inn på påmeldingsskjemaet og meld deg på! Man kan ent
+ en vise frem noe\, enten det er teater\, musikk\, kunst eller dans. Eller 
+ melde seg på og bidra til festivalen som arrangør\, media\, konferansier
+ er osv. Og svaret er JA\, man kan gjøre begge deler!\n\nUKM Oppdal 2027: 
+ https://sys.ukm.no/2027-oppdal-ukmoppdal2027/files/2026/10/IMG_0370-1200x6
+ 61.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/5021-9960/\n\nKontaktperso
+ ner\nJørn Hoel\nTelefon: 99151503\nE-post: jorn.hoel@oppdal.kommune.no\n\
+ nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune
+ .no\n\nTone Norbeck\nTelefon: 95776519\nE-post: tone.norbeck@oppdal.kommun
+ e.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@opp
+ dal.kommune.no\n\nPåmeldingsfrist – delta: 15.01.2027 kl. 23:59\nPåmel
+ dingsfrist – bidra bak scenen: 15.01.2027 kl. 23:59\nArrangementsside: h
+ ttps://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027
 LOCATION:Oppdal kulturhus
 URL:https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027
 STATUS:CONFIRMED
