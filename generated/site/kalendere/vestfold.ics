@@ -8,46 +8,11 @@ X-WR-TIMEZONE:Europe/Oslo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ukm-arrangement-9813@ukm-kalendere
-DTSTAMP:20261126T135909Z
-CREATED:20261025T111128Z
-LAST-MODIFIED:20261126T135909Z
-SEQUENCE:5
-DTSTART:20261130T110000Z
-DTEND:20261130T160000Z
-SUMMARY:Larvik høst 26
-DESCRIPTION:Larvik høst 26\n\nmandag 30. november kl. 12:00 - 17:00\n\nLar
- vik\n\nUKMere mellom 13-20 år!\n\nDenne høsten blir UKM Larvik litt anne
- rledes - istedenfor å samle alle til en UKM-dag\, har vi bestemt oss for 
- å heller komme ut til dere!\n\nSå hvis du spiller i band\, er soloartist
- \, lager kunst\, er fotograf eller tekniker\, eller andre ting - inviter o
- ss til der DU viser frem!\nDermed er du med på å kunne bli trukket ut so
- m Larviks bidrag til fylkesmønstringen (16.-17.JANUAR 27)\n\nFor å melde
-  seg på må du ta kontakt med Sara (UKM-kontakt i Larvik)\, enten pr. mai
- l (sara.gjeterud@larvik.kommune.no (mailto:sara.gjeterud@larvik.kommune.no
- ))\, eller komme innom på Fabrikken Ungdomshus for en prat. Det viktigste
-  er at vi får greie på hvor og når du skal vise frem kunsten\, musikken
- \, dansen eller showet ditt :)\n\nDette må vi vite:\n- Hva skal du/dere g
- jøre? (feks\,vi skal spille med bandet vårt på juleavslutninga på skol
- en\, eller vi har utstilling med kunstgruppa på kulturskolen)\n- Når og 
- hvor skjer det?\n- Navnet ditt\, og alder på de som er med?\n\nBidrag bli
- r plukket ut denne høsten\, og siste frist for å vise oss er 5. desember
- .\nHar du noe du liker å gjøre? UKM gir deg muligheten for å vise det f
- rem!\n\nLarvik høst 26: https://sys.ukm.no/2026-larvik-ukmlarvikhost26/fi
- les/2026/11/Sondre-1200x800.jpg\n\nKontaktpersoner\nSara Håkonsdatter Gje
- terud\nE-post: sara.gjeterud@larvik.kommune.no\n\nArrangementsside: https:
- //www.ukm.no/arrangement/2026-larvik-ukmlarvikhost26
-LOCATION:\, Larvik
-URL:https://www.ukm.no/arrangement/2026-larvik-ukmlarvikhost26
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-arrangement-10019@ukm-kalendere
-DTSTAMP:20261110T051208Z
+DTSTAMP:20261201T224734Z
 CREATED:20261110T051208Z
-LAST-MODIFIED:20261110T051208Z
-SEQUENCE:0
+LAST-MODIFIED:20261201T224734Z
+SEQUENCE:1
 DTSTART:20270116T110000Z
 DTEND:20270117T180000Z
 SUMMARY:UKM-festivalen i Vestfold
@@ -57,16 +22,17 @@ DESCRIPTION:UKM-festivalen i Vestfold\n\nlørdag 16. januar kl. 12:00 - sø
  es kino og kulturhus\n\nSolosang - band - fiolin - tuba - dans - teater - 
  hekling - kunst - alt hva du tenker at du vil vise andre. Her ser du Milla
   Grace\n\nKontaktpersoner\nElin Feen\nTelefon: 91176872\nE-post: elin.feen
- @vestfoldfylke.no\n\nAndrea Pihl\nProdusent UKM Færder\nTelefon: 45850249
- \nE-post: andreapihl@icloud.com\n\nNikoline Sivertsen\nProdusent UKM Færd
- er\nTelefon: 92081135\nE-post: sivertsen.nikoline@gmail.com\n\nProgramProg
- ram: https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold/
- program\n\nPåmeldtePåmeldte: https://www.ukm.no/arrangement/2027-vestfol
- d-ukm-festivalenivestfold/deltagere\n\nBilder og videoerBilder og videoer:
-  https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold/medi
- a\n\nPåmeldingsfrist – delta: 15.01.2027 kl. 23:59\nArrangementsbilde: 
- https://sys.ukm.no/2027-vestfold-ukm-festivalenivestfold/files/2026/11/Mil
- la-Grace-905x1200.jpg
+ @vestfoldfylke.no\n\nElma Tofte Halvorsen\nAnsvarlig for flerkamera og uts
+ tilling\nTelefon: 45905906\nE-post: elmatofte@gmail.com\n\nAndrea Pihl\nPr
+ odusent UKM Færder\nTelefon: 45850249\nE-post: andreapihl@icloud.com\n\nN
+ ikoline Sivertsen\nProdusent UKM Færder\nTelefon: 92081135\nE-post: siver
+ tsen.nikoline@gmail.com\n\nProgramProgram: https://www.ukm.no/arrangement/
+ 2027-vestfold-ukm-festivalenivestfold/program\n\nPåmeldtePåmeldte: https
+ ://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold/deltagere\
+ n\nBilder og videoerBilder og videoer: https://www.ukm.no/arrangement/2027
+ -vestfold-ukm-festivalenivestfold/media\n\nPåmeldingsfrist – delta: 15.
+ 01.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/2027-vestfold-ukm
+ -festivalenivestfold/files/2026/11/Milla-Grace-905x1200.jpg
 LOCATION:Hjertnes kino og kulturhus
 URL:https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold
 STATUS:CONFIRMED

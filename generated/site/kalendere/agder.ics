@@ -193,6 +193,48 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10038@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10081@ukm-kalendere
+DTSTAMP:20261201T224734Z
+CREATED:20261201T224734Z
+LAST-MODIFIED:20261201T224734Z
+SEQUENCE:0
+DTSTART:20270201T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Farsund 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til Farsund 2027.\nPåmel
+ dingsfrist: 01.02.2027 kl. 23:59 (norsk tid).\n\nFarsund 2027\n\nlørdag 1
+ 3. mars kl. 18:00 - 20:00\n\nFarsund Kino KinoSør A/S\n\nFarsund\n\nVelko
+ mmen til UKM Farsund!\n\nUKM er årets møteplass for kreative ungdommer i
+  Farsund.\n\nEr du mellom 10 og 20 år? Da håper vi du vil være med og v
+ ise fram det du brenner for.\nUKM handler ikke om å være best\, men om 
+ å tørre å dele interessen sin med andre og ha det gøy sammen.\n\nHar d
+ u lyst til å synge\, spille et instrument\, danse\, opptre på scenen\, v
+ ise fram kunst\, foto\, film eller noe helt annet kreativt? Da er UKM sted
+ et for deg!\n\nI tillegg til sceneinnslag og kunstutstilling trenger vi un
+ ge arrangører som vil være med bak kulissene. Kanskje du liker å ta bil
+ der\, lage innhold til sosiale medier\, intervjue deltakere\, jobbe med ly
+ d og lys eller bidra til at arrangementet blir en god opplevelse for alle?
+  Da håper vi du melder deg på som Ung Arrangør!\n\nVi gleder oss til å
+  se hva ungdommene i Farsund har å vise fram i år!\n\nMeld deg på og bl
+ i med på årets UKM i Farsund!\n\nFarsund 2027: https://sys.ukm.no/2027-f
+ arsund-farsund2027/files/2026/12/UKM-bilde-arrangement-Farsund-13.03.2026-
+ 2-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4206-10081/\n\nKont
+ aktpersoner\nAnne-Lill Hansen Skeibrok\nFritidsklubb ansvarlig\nTelefon: 9
+ 9411417\nE-post: anne-lill.hansen.skeibrok@farsund.kommune.no\n\nElise Lø
+ yning Sivertsen\nKultur- og fritidskoordinator\nTelefon: 93492114\nE-post:
+  elise.loyning.sivertsen@farsund.kommune.no\n\nJacob Fredrik Østhassel\nS
+ LT-koordinator/MOT-leder\nTelefon: 45428863\nE-post: jacob.fredrik.osthass
+ el@farsund.kommune.no\n\nTorrey Skeibrok\nUngdomsleder Ung kultur\nTelefon
+ : 91883748\nE-post: tors@farsund.kommune.no\n\nPåmeldingsfrist – delta:
+  01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.02.2027 k
+ l. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-farsund-fa
+ rsund2027
+LOCATION:Farsund Kino KinoSør A/S
+URL:https://www.ukm.no/arrangement/2027-farsund-farsund2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10081@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9887@ukm-kalendere
 DTSTAMP:20261025T111629Z
 CREATED:20261025T111128Z
@@ -659,6 +701,46 @@ DESCRIPTION:Lokalfestival Evje og Hornnes 2027\n\nfredag 12. mars kl. 18:00
  nnes-evjeoghornnes
 LOCATION:Evjemoen Kino & Scene\, Evje og Hornnes
 URL:https://www.ukm.no/arrangement/2027-evjeoghornnes-evjeoghornnes
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10081@ukm-kalendere
+DTSTAMP:20261201T224734Z
+CREATED:20261201T224734Z
+LAST-MODIFIED:20261201T224734Z
+SEQUENCE:0
+DTSTART:20270313T170000Z
+DTEND:20270313T190000Z
+SUMMARY:Farsund 2027
+DESCRIPTION:Farsund 2027\n\nlørdag 13. mars kl. 18:00 - 20:00\n\nFarsund K
+ ino KinoSør A/S\n\nFarsund\n\nVelkommen til UKM Farsund!\n\nUKM er årets
+  møteplass for kreative ungdommer i Farsund.\n\nEr du mellom 10 og 20 år
+ ? Da håper vi du vil være med og vise fram det du brenner for.\nUKM hand
+ ler ikke om å være best\, men om å tørre å dele interessen sin med an
+ dre og ha det gøy sammen.\n\nHar du lyst til å synge\, spille et instrum
+ ent\, danse\, opptre på scenen\, vise fram kunst\, foto\, film eller noe 
+ helt annet kreativt? Da er UKM stedet for deg!\n\nI tillegg til sceneinnsl
+ ag og kunstutstilling trenger vi unge arrangører som vil være med bak ku
+ lissene. Kanskje du liker å ta bilder\, lage innhold til sosiale medier\,
+  intervjue deltakere\, jobbe med lyd og lys eller bidra til at arrangement
+ et blir en god opplevelse for alle? Da håper vi du melder deg på som Ung
+  Arrangør!\n\nVi gleder oss til å se hva ungdommene i Farsund har å vis
+ e fram i år!\n\nMeld deg på og bli med på årets UKM i Farsund!\n\nFars
+ und 2027: https://sys.ukm.no/2027-farsund-farsund2027/files/2026/12/UKM-bi
+ lde-arrangement-Farsund-13.03.2026-2-1200x800.jpg\n\nhttps://delta.ukm.no/
+ ukmid/pamelding/4206-10081/\n\nKontaktpersoner\nAnne-Lill Hansen Skeibrok\
+ nFritidsklubb ansvarlig\nTelefon: 99411417\nE-post: anne-lill.hansen.skeib
+ rok@farsund.kommune.no\n\nElise Løyning Sivertsen\nKultur- og fritidskoor
+ dinator\nTelefon: 93492114\nE-post: elise.loyning.sivertsen@farsund.kommun
+ e.no\n\nJacob Fredrik Østhassel\nSLT-koordinator/MOT-leder\nTelefon: 4542
+ 8863\nE-post: jacob.fredrik.osthassel@farsund.kommune.no\n\nTorrey Skeibro
+ k\nUngdomsleder Ung kultur\nTelefon: 91883748\nE-post: tors@farsund.kommun
+ e.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist
+  – bidra bak scenen: 01.02.2027 kl. 23:59\nArrangementsside: https://www
+ .ukm.no/arrangement/2027-farsund-farsund2027
+LOCATION:Farsund Kino KinoSør A/S
+URL:https://www.ukm.no/arrangement/2027-farsund-farsund2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

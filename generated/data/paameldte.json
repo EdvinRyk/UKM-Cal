@@ -1,95 +1,8 @@
 {
   "antall_arrangementer": 158,
-  "antall_deltakernavn_i_innslag": 173,
-  "antall_innslag": 488,
+  "antall_deltakernavn_i_innslag": 158,
+  "antall_innslag": 500,
   "arrangementer": [
-    {
-      "antall_innslag": 8,
-      "arrangement_id": "9813",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-larvik-ukmlarvikhost26",
-      "innslag": [
-        {
-          "beskrivelse": "",
-          "deltakernavn": [
-            "Aliyah Aliyah",
-            "Amalie Amalie",
-            "Elvira Elvira",
-            "Emilie Næss",
-            "Henriette Brudal Uglum",
-            "Linnea Pøl Steinert",
-            "Nelly Nelly",
-            "Tia Sofie Dokken Nilsen"
-          ],
-          "id": "262539",
-          "navn": "Elitetroppen"
-        },
-        {
-          "beskrivelse": "Pønkerockeband fra Larvik",
-          "deltakernavn": [
-            "Liam Larsen",
-            "Ludvig Svendsen",
-            "Nebel Markegård",
-            "Oscar Blømacher"
-          ],
-          "id": "262169",
-          "navn": "Hallucination"
-        },
-        {
-          "beskrivelse": "4 portretter",
-          "deltakernavn": [
-            "Hanna Wendel-Haga"
-          ],
-          "id": "262536",
-          "navn": "Hanna"
-        },
-        {
-          "beskrivelse": "Har vært med før, er ei pottitt, er tech først og fremst, men Sara sier jeg kan brukes til nesten alt ;) Hvis jeg får velge vil jeg helst IKKE jobbe som scenearbeider.",
-          "deltakernavn": [
-            "Jessica Ravn Paulsen"
-          ],
-          "id": "262027",
-          "navn": "Jessica Ravn Paulsen"
-        },
-        {
-          "beskrivelse": "UKM lands 2 ganger som scenearbeider. Har også vært trommetekniker mange ganger for lokale band i Larvik.",
-          "deltakernavn": [
-            "Jonathan Kjørven"
-          ],
-          "id": "262028",
-          "navn": "Jonathan Kjørven"
-        },
-        {
-          "beskrivelse": "Vi er 4 gutter fra musikklinja i Larvik som spiller hard-rock med en moderne vri. Vi spilte på minifestivalen Blåbråk i oktober, og har siden hatt fokus på å skrive nye låter og å forbedre de gamle.",
-          "deltakernavn": [
-            "Christoffer Høiseth",
-            "Håvard Sølvik",
-            "Jonathan Kjørven",
-            "Mykhailo Topchii"
-          ],
-          "id": "262029",
-          "navn": "SLAKT"
-        },
-        {
-          "beskrivelse": "Har vært med før, lands x 2, har eget kamera. Har tatt masse bilder av band og scene og stemninger før. Er rutta.",
-          "deltakernavn": [
-            "Teodor Emil Einarsen Skeie"
-          ],
-          "id": "262026",
-          "navn": "Teodor Emil Einarsen Skeie"
-        },
-        {
-          "beskrivelse": "To bilder (i serien)\nGrafittikunst",
-          "deltakernavn": [
-            "Alex K. Fossum",
-            "Tim S. Haugen"
-          ],
-          "id": "262695",
-          "navn": "ZQ!"
-        }
-      ],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9813",
-      "navn": "Larvik høst 26"
-    },
     {
       "antall_innslag": 10,
       "arrangement_id": "9890",
@@ -184,7 +97,7 @@
       "navn": "Åpen dansesal med Lise"
     },
     {
-      "antall_innslag": 12,
+      "antall_innslag": 15,
       "arrangement_id": "9995",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-harstad-hrsttk-ukmkick-offiharstad",
       "innslag": [
@@ -259,18 +172,43 @@
           "deltakernavn": [],
           "id": "262784",
           "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262815",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262831",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262832",
+          "navn": "Person innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9995",
       "navn": "KickOff i Harstad"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "10042",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-vang-vang",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262804",
+          "navn": "Person innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10042",
-      "navn": "Ta plass i eige liv"
+      "navn": "Dans og dokumentar: Ta plass i eige liv"
     },
     {
       "antall_innslag": 0,
@@ -289,7 +227,7 @@
       "navn": "Åpen scene"
     },
     {
-      "antall_innslag": 5,
+      "antall_innslag": 6,
       "arrangement_id": "10039",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-kongsberg-kongsberg",
       "innslag": [
@@ -321,6 +259,12 @@
           "beskrivelse": "",
           "deltakernavn": [],
           "id": "262796",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262828",
           "navn": "Person innslag"
         }
       ],
@@ -385,35 +329,11 @@
     },
     {
       "antall_innslag": 0,
-      "arrangement_id": "9968",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-vestreaker-gamingkveldpab7medukm",
-      "innslag": [],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9968",
-      "navn": "GAMING KVELD PÅ B7 MED"
-    },
-    {
-      "antall_innslag": 0,
-      "arrangement_id": "9965",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveld",
-      "innslag": [],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9965",
-      "navn": "Gaming Kveld"
-    },
-    {
-      "antall_innslag": 0,
       "arrangement_id": "9966",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveldpab7",
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9966",
       "navn": "GAMING KVELD PÅ B7"
-    },
-    {
-      "antall_innslag": 0,
-      "arrangement_id": "9967",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveldpab",
-      "innslag": [],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9967",
-      "navn": "GAMING KVELD PÅ B/"
     },
     {
       "antall_innslag": 0,
@@ -657,7 +577,7 @@
       "navn": "UKM-festivalen i Vestfold"
     },
     {
-      "antall_innslag": 12,
+      "antall_innslag": 14,
       "arrangement_id": "9977",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-aure-smola-ukmaureogsmola2027",
       "innslag": [
@@ -705,6 +625,18 @@
           ],
           "id": "262550",
           "navn": "Emma Lervik"
+        },
+        {
+          "beskrivelse": "Vi er et jenteband som har jobbet lenge sammen. Vi skal framføre sangen Atlantis. Vi har hatt bandøving lenge og har jobbet godt med denne sangen.",
+          "deltakernavn": [
+            "Anna Holmen Stensønes",
+            "Celine Andrea Farstad",
+            "Emilie Grimli",
+            "Julia Boot",
+            "Thea Elise Betten Farstad"
+          ],
+          "id": "262797",
+          "navn": "JACET"
         },
         {
           "beskrivelse": "Vi er en gruppe fra Smøla, som har danset sammen 4 år og er gla i å dans",
@@ -757,6 +689,14 @@
           "navn": "Othelie Neerland Jørgenvåg"
         },
         {
+          "beskrivelse": "Synger alene på scenen",
+          "deltakernavn": [
+            "Ovedie Kristine Dahlheim Loe"
+          ],
+          "id": "262812",
+          "navn": "Ovedie"
+        },
+        {
           "beskrivelse": "Jeg er en muntlig aktiv jente som er god på å snakke. Jeg er med i Aure ungdomsråd å klarer godt å snakke foran folk. Jeg er utavendt og glad i folk.",
           "deltakernavn": [
             "Ramona Elksnite"
@@ -801,7 +741,7 @@
       "navn": "Kick-off"
     },
     {
-      "antall_innslag": 18,
+      "antall_innslag": 19,
       "arrangement_id": "9960",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027",
       "innslag": [
@@ -828,6 +768,12 @@
           "deltakernavn": [],
           "id": "262226",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "6 dyktige jenter fra Oppdal juniorkorps som skal vise frem sine evner. Denne dansen er koreografert av både trenerne og danserne og vi gleder oss til å vise frem dansen.",
+          "deltakernavn": [],
+          "id": "262315",
+          "navn": "Dans innslag"
         },
         {
           "beskrivelse": "DXLAB Oppdal blir til stede på UKM Oppdal 2027! Vi arrangerer en «game jam» der ungdommer på UKM kan bli med i et utviklingsteam og lage et spill! Spillene utvikles i «game jam»-stil i løpet av UKM, og vises frem for publikum på den siste dagen! Følg med videre – vi avslører snart et spennende tema som vil engasjere alle!",
@@ -918,7 +864,7 @@
       "navn": "UKM Oppdal 2027"
     },
     {
-      "antall_innslag": 36,
+      "antall_innslag": 37,
       "arrangement_id": "9868",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-asker-asker",
       "innslag": [
@@ -1094,6 +1040,12 @@
           "beskrivelse": "Er fra Nærsnes, har sunget i kor i rundt 5 år. Prøver seg som solist på UKM for første gang.",
           "deltakernavn": [],
           "id": "262801",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg er en lokal kjenning som spiller gitar i bandet Trakimus, og har sunget selv en gang tidligere på ukm. Nå vil jeg litt videre og prøve på nytt og synge å spille gitar.",
+          "deltakernavn": [],
+          "id": "262817",
           "navn": "Musikk innslag"
         },
         {
@@ -1414,7 +1366,7 @@
       "navn": "Ørland kunstutstilling"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 3,
       "arrangement_id": "9853",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-orland-orland",
       "innslag": [
@@ -1422,6 +1374,12 @@
           "beskrivelse": "Hei, jeg heter Adrian Alexander og jeg har vært med som arrangør et par år tidligere, og ønsker å være med igjen",
           "deltakernavn": [],
           "id": "262006",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": ".",
+          "deltakernavn": [],
+          "id": "262845",
           "navn": "Arrangør innslag"
         },
         {
@@ -1540,10 +1498,40 @@
       "navn": "Ullensvang"
     },
     {
-      "antall_innslag": 18,
+      "antall_innslag": 24,
       "arrangement_id": "9973",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sola-ukmsola2027",
       "innslag": [
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262835",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262836",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262837",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262838",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262839",
+          "navn": "Arrangør innslag"
+        },
         {
           "beskrivelse": "Vi er to venner som liker musikk mytologi og cosplay og vi vill danse, og UKM passet til alle boksene!",
           "deltakernavn": [],
@@ -1632,6 +1620,12 @@
           "beskrivelse": "Morsom person som spiller forskjellige instrumenter",
           "deltakernavn": [],
           "id": "262803",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Haemorrhagia e et brutal death metal band. Me Iver fra stavanger på gitar og vokal, Axel fra stavanger på trommer, Adam fra Sola på bass og Sophia fra Sauda på vokal.",
+          "deltakernavn": [],
+          "id": "262825",
           "navn": "Musikk innslag"
         },
         {
@@ -1736,7 +1730,7 @@
       "navn": "UKM Samnanger 2027"
     },
     {
-      "antall_innslag": 25,
+      "antall_innslag": 24,
       "arrangement_id": "9706",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027",
       "innslag": [
@@ -1876,12 +1870,6 @@
           "beskrivelse": "",
           "deltakernavn": [],
           "id": "261993",
-          "navn": "Utstilling innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262111",
           "navn": "Utstilling innslag"
         },
         {
@@ -2266,7 +2254,7 @@
       "navn": "Midtre Gauldal"
     },
     {
-      "antall_innslag": 3,
+      "antall_innslag": 4,
       "arrangement_id": "9815",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerike",
       "innslag": [
@@ -2280,6 +2268,12 @@
           "beskrivelse": "Jeg har vært med på UKM siden 2024, elsker det hver gang, og gleder meg til å bli med å hjelpe i år igjen :)",
           "deltakernavn": [],
           "id": "262781",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Jeg har vært med i to år tidligere, synes det er gøy, og får bare komplimenter av andre voksne. Jeg vil aller helst hente deltagere til scenen fordi det er det jeg har gjort før.",
+          "deltakernavn": [],
+          "id": "262809",
           "navn": "Arrangør innslag"
         },
         {
@@ -3299,7 +3293,7 @@
       "navn": "UKM BAMBLE JUNIOR"
     },
     {
-      "antall_innslag": 17,
+      "antall_innslag": 18,
       "arrangement_id": "9910",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante",
       "innslag": [
@@ -3349,6 +3343,12 @@
           "beskrivelse": "UKM DARVEY",
           "deltakernavn": [],
           "id": "262683",
+          "navn": "Konferansier innslag"
+        },
+        {
+          "beskrivelse": "Jeg er en veldig pratsom person, jeg synes ikke det er flaut å stå forrand mange folk og jeg er veldig god til å lage Jokes",
+          "deltakernavn": [],
+          "id": "262844",
           "navn": "Konferansier innslag"
         },
         {
@@ -3431,7 +3431,7 @@
       "navn": "Flekkefjord og Kvinesdal"
     },
     {
-      "antall_innslag": 7,
+      "antall_innslag": 8,
       "arrangement_id": "9819",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-lier-ukmlier2027",
       "innslag": [
@@ -3458,6 +3458,14 @@
           ],
           "id": "262509",
           "navn": "Ilyas Ahmed"
+        },
+        {
+          "beskrivelse": "Jeg synger alene på scenen egne låter. Og går på musikklinja på St Hallvard videregående.",
+          "deltakernavn": [
+            "Lili Løvås"
+          ],
+          "id": "262843",
+          "navn": "Lili Løvås"
         },
         {
           "beskrivelse": "Ukm media er best🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐🦐",
@@ -3496,6 +3504,14 @@
       "navn": "UKM Lier 2027"
     },
     {
+      "antall_innslag": 0,
+      "arrangement_id": "10080",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-frogner-sthanshafrognerogsthanshaugen",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10080",
+      "navn": "Frogner og St.Hanshaugen"
+    },
+    {
       "antall_innslag": 2,
       "arrangement_id": "10004",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-lillesand-ukmlillesand",
@@ -3517,7 +3533,7 @@
       "navn": "UKM LILLESAND"
     },
     {
-      "antall_innslag": 5,
+      "antall_innslag": 6,
       "arrangement_id": "10008",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-porsgrunn-skien-ukmporsgrunnogskien",
       "innslag": [
@@ -3550,6 +3566,12 @@
           "deltakernavn": [],
           "id": "262318",
           "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Liker å tegne. Kan tegne. Tegner mye random. Er 18 så trodde ikke jeg kunne være med på sånne ting, men er kult. Vil si jeg er ganske decent🦞🦞🦞",
+          "deltakernavn": [],
+          "id": "262833",
+          "navn": "Utstilling innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10008",
@@ -3570,6 +3592,14 @@
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10071",
       "navn": "Leka"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10079",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-dovre-lesja-lom-ukmgudbrandsdalen",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10079",
+      "navn": "UKM Gudbrandsdalen"
     },
     {
       "antall_innslag": 0,
@@ -3643,6 +3673,14 @@
       "navn": "Enebakk"
     },
     {
+      "antall_innslag": 0,
+      "arrangement_id": "10078",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-ullern-ullern2027",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10078",
+      "navn": "Ullern 2027"
+    },
+    {
       "antall_innslag": 3,
       "arrangement_id": "9858",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-tokke-vinje-tokkeogvinje",
@@ -3674,14 +3712,6 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9858",
       "navn": "Tokke og Vinje"
-    },
-    {
-      "antall_innslag": 0,
-      "arrangement_id": "10050",
-      "arrangement_url": "https://www.ukm.no/arrangement/2027-ullern-vestreakeullernogvestreaker",
-      "innslag": [],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10050",
-      "navn": "Ullern og Vestre Aker"
     },
     {
       "antall_innslag": 6,
@@ -3761,7 +3791,7 @@
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9937",
-      "navn": "Lokal mønstring Vestre Aker 2027"
+      "navn": "Vestre Aker 2027"
     },
     {
       "antall_innslag": 2,
@@ -3807,6 +3837,14 @@
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10048",
       "navn": "Grünerløkka"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10081",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-farsund-farsund2027",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10081",
+      "navn": "Farsund 2027"
     },
     {
       "antall_innslag": 8,
@@ -4232,10 +4270,16 @@
       "navn": "Deatnu - Tana"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 3,
       "arrangement_id": "9941",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-harstad-hrsttk-ukmharstad2027",
       "innslag": [
+        {
+          "beskrivelse": "Jeg har jobbet som arrangør i både Harstad og på Finnsnes sidsn 2024",
+          "deltakernavn": [],
+          "id": "262811",
+          "navn": "Arrangør innslag"
+        },
         {
           "beskrivelse": "Dette er min andre UKM\nJeg spiller bass på fritiden og danser\nJeg går på dans 4 ganger i uken",
           "deltakernavn": [],
@@ -4433,6 +4477,14 @@
     },
     {
       "antall_innslag": 0,
+      "arrangement_id": "10077",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-grorud-grorud",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10077",
+      "navn": "Grorud"
+    },
+    {
+      "antall_innslag": 0,
       "arrangement_id": "9867",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-buskerud-ukm-festivalenibuskerud2027",
       "innslag": [],
@@ -4571,5 +4623,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-11-30T15:40:22.578455+00:00"
+  "oppdatert": "2026-12-01T22:47:34.153796+00:00"
 }

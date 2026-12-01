@@ -91,55 +91,6 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9880@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-arrangement-9968@ukm-kalendere
-DTSTAMP:20261025T111629Z
-CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
-DTSTART:20261222T160000Z
-DTEND:20261222T190000Z
-SUMMARY:GAMING KVELD PÅ B7 MED
-DESCRIPTION:GAMING KVELD PÅ B7 MED\n\ntirsdag 22. desember kl. 17:00 - 20:
- 00\n\nVestre Aker\n\nGaming og datakultur er en viktig del av ungdomskultu
- ren. Derfor ønsker Ungdomshuset B7 å være en arena for gaming\, konkurr
- anser og fellesskap gjennom UKM.\n\n**Hver siste torsdag i måneden kl. 17
- .00–20.00** inviterer vi til gaming og datakultur på B7. I dag står FI
- FA på programmet\, men ungdommene får selv være med på å bestemme hvi
- lke spill som skal brukes i fremtidige turneringer.\n\nInnholdet utvikles 
- i samarbeid mellom ungdommene\, klubbstyret og UKM-gruppen. Målet er å s
- kape en inkluderende møteplass der ungdommene får medvirke\, utvikle int
- eressene sine og delta i spennende konkurranser og aktiviteter.\n\nhttps:/
- /delta.ukm.no/ukmid/pamelding/324-9968/\n\nKontaktpersoner\nBalita Serge B
- uhendwa\nTelefon: 99866660\nE-post: villagepointproduction@gmail.com\n\nNa
- imo Abdulkadir Shiiq Omar\nTelefon: 41213779\nE-post: naciimonora@gmail.co
- m\n\nArrangementsside: https://www.ukm.no/arrangement/2026-vestreaker-gami
- ngkveldpab7medukm
-LOCATION:\, Vestre Aker
-URL:https://www.ukm.no/arrangement/2026-vestreaker-gamingkveldpab7medukm
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-arrangement-9965@ukm-kalendere
-DTSTAMP:20261025T111629Z
-CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
-DTSTART:20261222T170000Z
-DTEND:20261222T210000Z
-SUMMARY:Gaming Kveld
-DESCRIPTION:Gaming Kveld\n\ntirsdag 22. desember kl. 18:00 - 22:00\n\nVestr
- e Aker\n\nhttps://delta.ukm.no/ukmid/pamelding/324-9965/\n\nKontaktpersone
- r\nBalita Serge Buhendwa\nTelefon: 99866660\nE-post: villagepointproductio
- n@gmail.com\n\nNaimo Abdulkadir Shiiq Omar\nTelefon: 41213779\nE-post: nac
- iimonora@gmail.com\n\nArrangementsside: https://www.ukm.no/arrangement/202
- 6-vestreaker-ukmgamingkveld
-LOCATION:\, Vestre Aker
-URL:https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveld
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-arrangement-9966@ukm-kalendere
 DTSTAMP:20261025T111629Z
 CREATED:20261025T111128Z
@@ -156,26 +107,6 @@ DESCRIPTION:GAMING KVELD PÅ B7\n\ntirsdag 22. desember kl. 18:00 - 22:00\n
  ent/2026-vestreaker-ukmgamingkveldpab7
 LOCATION:\, Vestre Aker
 URL:https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveldpab7
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-arrangement-9967@ukm-kalendere
-DTSTAMP:20261025T111629Z
-CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
-DTSTART:20261222T170000Z
-DTEND:20261222T210000Z
-SUMMARY:GAMING KVELD PÅ B/
-DESCRIPTION:GAMING KVELD PÅ B/\n\ntirsdag 22. desember kl. 18:00 - 22:00\n
- \nVestre Aker\n\nhttps://delta.ukm.no/ukmid/pamelding/324-9967/\n\nKontakt
- personer\nBalita Serge Buhendwa\nTelefon: 99866660\nE-post: villagepointpr
- oduction@gmail.com\n\nNaimo Abdulkadir Shiiq Omar\nTelefon: 41213779\nE-po
- st: naciimonora@gmail.com\n\nArrangementsside: https://www.ukm.no/arrangem
- ent/2026-vestreaker-ukmgamingkveldpab
-LOCATION:\, Vestre Aker
-URL:https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveldpab
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -288,37 +219,6 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-9937@ukm-kalendere
-DTSTAMP:20261025T121149Z
-CREATED:20261025T121149Z
-LAST-MODIFIED:20261025T121149Z
-SEQUENCE:0
-DTSTART:20270214T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – Lokal mønstring Vestre Aker 2027
-DESCRIPTION:Frist for å melde seg på bak scenen til Lokal mønstring Vest
- re Aker 2027.\nPåmeldingsfrist: 14.02.2027 kl. 23:59 (norsk tid).\n\nLoka
- l mønstring Vestre Aker 2027\n\nlørdag 13. mars kl. 16:00 - 20:00\n\nVes
- tre Aker\n\nUKM – Ung Kultur Møtes – er en møteplass der ungdom får
-  vise fram det de liker å gjøre og være en del av et kreativt fellesska
- p.\n\nPå lokalmønstringen kan ungdom delta med blant annet musikk\, dans
- \, teater\, kunst\, arrangører\, film og andre kreative uttrykk. Det hand
- ler ikke om å konkurrere\, men om å møtes\, oppleve\, lære og få muli
- ghet til å utvikle seg.\n\nLokalmønstringen arrangeres lokalt og er åpe
- n for ungdom som ønsker å delta eller bidra.\n\nhttps://delta.ukm.no/ukm
- id/pamelding/324-9937/\n\nKontaktpersoner\nBalita Serge Buhendwa\nTelefon:
-  99866660\nE-post: villagepointproduction@gmail.com\n\nNaimo Abdulkadir Sh
- iiq Omar\nTelefon: 41213779\nE-post: naciimonora@gmail.com\n\nPåmeldingsf
- rist – delta: 14.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scene
- n: 14.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/
- 2027-vestreaker-lokalmonstringvestreaker2027
-LOCATION:\, Vestre Aker
-URL:https://www.ukm.no/arrangement/2027-vestreaker-lokalmonstringvestreaker
- 2027
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9937@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10048@ukm-kalendere
 DTSTAMP:20261118T051959Z
 CREATED:20261118T051959Z
@@ -344,28 +244,36 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10048@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-10050@ukm-kalendere
-DTSTAMP:20261118T051959Z
-CREATED:20261118T051959Z
-LAST-MODIFIED:20261118T051959Z
-SEQUENCE:0
+UID:ukm-bak-scenen-frist-9937@ukm-kalendere
+DTSTAMP:20261201T224734Z
+CREATED:20261025T121149Z
+LAST-MODIFIED:20261201T224734Z
+SEQUENCE:1
 DTSTART:20270217T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – Ullern og Vestre Aker
-DESCRIPTION:Frist for å melde seg på bak scenen til Ullern og Vestre Aker
- .\nPåmeldingsfrist: 17.02.2027 kl. 23:59 (norsk tid).\n\nUllern og Vestre
-  Aker\n\nlørdag 13. mars kl. 15:00 - 20:00\n\nStoppestedet\n\nUllern\, Ve
- stre Aker\n\nBydel Ullern og Vestre Aker arrangerer UKM Lørdag 13. Mars. 
- Mer info kommer.\n\nhttps://delta.ukm.no/ukmid/pamelding/325-10050/\n\nKon
- taktpersoner\nNicolai Nypan\nTelefon: 91354770\nE-post: nicolai.nypan@bun.
- oslo.kommune.no\n\nPåmelding – Vestre Aker: https://delta.ukm.no/ukmid/
- pamelding/324-10050/\nPåmeldingsfrist – delta: 17.02.2027 kl. 23:59\nP
- åmeldingsfrist – bidra bak scenen: 17.02.2027 kl. 23:59\nArrangementssi
- de: https://www.ukm.no/arrangement/2027-ullern-vestreakeullernogvestreaker
-LOCATION:Stoppestedet\, Ullern\, Vestre Aker
-URL:https://www.ukm.no/arrangement/2027-ullern-vestreakeullernogvestreaker
+SUMMARY:Påmeldingsfrist bak scenen – Vestre Aker 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til Vestre Aker 2027.\nP
+ åmeldingsfrist: 17.02.2027 kl. 23:59 (norsk tid).\n\nVestre Aker 2027\n\n
+ lørdag 13. mars kl. 16:00 - 20:00\n\nStoppestedet\n\nVestre Aker\n\nVestr
+ e Aker arrangerer UKM Lørdag 13. Mars. Mer info kommer.\n\nUKM – Ung Ku
+ ltur Møtes – er en møteplass der ungdom får vise fram det de liker å
+  gjøre og være en del av et kreativt fellesskap.\n\nPå lokalmønstringe
+ n kan ungdom delta med blant annet musikk\, dans\, teater\, kunst\, arrang
+ ører\, film og andre kreative uttrykk. Det handler ikke om å konkurrere\
+ , men om å møtes\, oppleve\, lære og få mulighet til å utvikle seg.\n
+ \nLokalmønstringen arrangeres lokalt og er åpen for ungdom som ønsker 
+ å delta eller bidra.\n\nhttps://delta.ukm.no/ukmid/pamelding/324-9937/\n\
+ nKontaktpersoner\nBalita Serge Buhendwa\nTelefon: 99866660\nE-post: villag
+ epointproduction@gmail.com\n\nNaimo Abdulkadir Shiiq Omar\nTelefon: 412137
+ 79\nE-post: naciimonora@gmail.com\n\nPåmeldingsfrist – delta: 17.02.202
+ 7 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 17.02.2027 kl. 23:59\n
+ Arrangementsside: https://www.ukm.no/arrangement/2027-vestreaker-lokalmons
+ tringvestreaker2027
+LOCATION:Stoppestedet\, Vestre Aker
+URL:https://www.ukm.no/arrangement/2027-vestreaker-lokalmonstringvestreaker
+ 2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10050@ukm-kalendere
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9937@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10054@ukm-kalendere
@@ -399,6 +307,53 @@ URL:https://www.ukm.no/arrangement/2027-sondrenordstrand-ukmsondrenordstran
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10054@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10078@ukm-kalendere
+DTSTAMP:20261201T224734Z
+CREATED:20261201T224734Z
+LAST-MODIFIED:20261201T224734Z
+SEQUENCE:0
+DTSTART:20270301T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Ullern 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til Ullern 2027.\nPåmeld
+ ingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nUllern 2027\n\nlørdag 13.
+  mars kl. 12:00 - 22:00\n\nStoppestedet\n\nUllern\n\nhttps://delta.ukm.no/
+ ukmid/pamelding/325-10078/\n\nKontaktpersoner\nNicolai Nypan\nTelefon: 913
+ 54770\nE-post: nicolai.nypan@bun.oslo.kommune.no\n\nPåmeldingsfrist – d
+ elta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2
+ 027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-uller
+ n-ullern2027
+LOCATION:Stoppestedet\, Ullern
+URL:https://www.ukm.no/arrangement/2027-ullern-ullern2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10078@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10080@ukm-kalendere
+DTSTAMP:20261201T224734Z
+CREATED:20261201T224734Z
+LAST-MODIFIED:20261201T224734Z
+SEQUENCE:0
+DTSTART:20270301T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Frogner og St.Hanshaugen
+DESCRIPTION:Frist for å melde seg på bak scenen til Frogner og St.Hanshau
+ gen.\nPåmeldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nFrogner og St
+ .Hanshaugen\n\nfredag 12. mars kl. 17:00 - 20:00\n\nHuset på Haugen\n\nSt
+ .Hanshaugen\, Frogner\n\nhttps://delta.ukm.no/ukmid/pamelding/303-10080/\n
+ \nKontaktpersoner\nTine Rakstad\nTelefon: 99255963\nE-post: tine.rakstad@b
+ sh.oslo.kommune.no\n\nØystein Hauso\nE-post: oystein.hauso@bsh.oslo.kommu
+ ne.no\n\nPåmelding – Frogner: https://delta.ukm.no/ukmid/pamelding/302-
+ 10080/\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist
+  – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www
+ .ukm.no/arrangement/2027-frogner-sthanshafrognerogsthanshaugen
+LOCATION:Huset på Haugen\, St.Hanshaugen\, Frogner
+URL:https://www.ukm.no/arrangement/2027-frogner-sthanshafrognerogsthanshaug
+ en
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10080@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10074@ukm-kalendere
@@ -458,52 +413,74 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10052@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-arrangement-10050@ukm-kalendere
-DTSTAMP:20261118T051959Z
-CREATED:20261118T051959Z
-LAST-MODIFIED:20261118T051959Z
+UID:ukm-arrangement-10080@ukm-kalendere
+DTSTAMP:20261201T224734Z
+CREATED:20261201T224734Z
+LAST-MODIFIED:20261201T224734Z
 SEQUENCE:0
-DTSTART:20270313T140000Z
-DTEND:20270313T190000Z
-SUMMARY:Ullern og Vestre Aker
-DESCRIPTION:Ullern og Vestre Aker\n\nlørdag 13. mars kl. 15:00 - 20:00\n\n
- Stoppestedet\n\nUllern\, Vestre Aker\n\nBydel Ullern og Vestre Aker arrang
- erer UKM Lørdag 13. Mars. Mer info kommer.\n\nhttps://delta.ukm.no/ukmid/
- pamelding/325-10050/\n\nKontaktpersoner\nNicolai Nypan\nTelefon: 91354770\
- nE-post: nicolai.nypan@bun.oslo.kommune.no\n\nPåmelding – Vestre Aker: 
- https://delta.ukm.no/ukmid/pamelding/324-10050/\nPåmeldingsfrist – delt
- a: 17.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 17.02.2027
-  kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-ullern-v
- estreakeullernogvestreaker
-LOCATION:Stoppestedet\, Ullern\, Vestre Aker
-URL:https://www.ukm.no/arrangement/2027-ullern-vestreakeullernogvestreaker
+DTSTART:20270312T160000Z
+DTEND:20270312T190000Z
+SUMMARY:Frogner og St.Hanshaugen
+DESCRIPTION:Frogner og St.Hanshaugen\n\nfredag 12. mars kl. 17:00 - 20:00\n
+ \nHuset på Haugen\n\nSt.Hanshaugen\, Frogner\n\nhttps://delta.ukm.no/ukmi
+ d/pamelding/303-10080/\n\nKontaktpersoner\nTine Rakstad\nTelefon: 99255963
+ \nE-post: tine.rakstad@bsh.oslo.kommune.no\n\nØystein Hauso\nE-post: oyst
+ ein.hauso@bsh.oslo.kommune.no\n\nPåmelding – Frogner: https://delta.ukm
+ .no/ukmid/pamelding/302-10080/\nPåmeldingsfrist – delta: 01.03.2027 kl.
+  23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArran
+ gementsside: https://www.ukm.no/arrangement/2027-frogner-sthanshafrognerog
+ sthanshaugen
+LOCATION:Huset på Haugen\, St.Hanshaugen\, Frogner
+URL:https://www.ukm.no/arrangement/2027-frogner-sthanshafrognerogsthanshaug
+ en
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10078@ukm-kalendere
+DTSTAMP:20261201T224734Z
+CREATED:20261201T224734Z
+LAST-MODIFIED:20261201T224734Z
+SEQUENCE:0
+DTSTART:20270313T110000Z
+DTEND:20270313T210000Z
+SUMMARY:Ullern 2027
+DESCRIPTION:Ullern 2027\n\nlørdag 13. mars kl. 12:00 - 22:00\n\nStoppested
+ et\n\nUllern\n\nhttps://delta.ukm.no/ukmid/pamelding/325-10078/\n\nKontakt
+ personer\nNicolai Nypan\nTelefon: 91354770\nE-post: nicolai.nypan@bun.oslo
+ .kommune.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldin
+ gsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: http
+ s://www.ukm.no/arrangement/2027-ullern-ullern2027
+LOCATION:Stoppestedet\, Ullern
+URL:https://www.ukm.no/arrangement/2027-ullern-ullern2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9937@ukm-kalendere
-DTSTAMP:20261025T111629Z
+DTSTAMP:20261201T224734Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
+LAST-MODIFIED:20261201T224734Z
+SEQUENCE:2
 DTSTART:20270313T150000Z
 DTEND:20270313T190000Z
-SUMMARY:Lokal mønstring Vestre Aker 2027
-DESCRIPTION:Lokal mønstring Vestre Aker 2027\n\nlørdag 13. mars kl. 16:00
-  - 20:00\n\nVestre Aker\n\nUKM – Ung Kultur Møtes – er en møteplass 
- der ungdom får vise fram det de liker å gjøre og være en del av et kre
- ativt fellesskap.\n\nPå lokalmønstringen kan ungdom delta med blant anne
- t musikk\, dans\, teater\, kunst\, arrangører\, film og andre kreative ut
- trykk. Det handler ikke om å konkurrere\, men om å møtes\, oppleve\, l
- ære og få mulighet til å utvikle seg.\n\nLokalmønstringen arrangeres l
- okalt og er åpen for ungdom som ønsker å delta eller bidra.\n\nhttps://
- delta.ukm.no/ukmid/pamelding/324-9937/\n\nKontaktpersoner\nBalita Serge Bu
- hendwa\nTelefon: 99866660\nE-post: villagepointproduction@gmail.com\n\nNai
- mo Abdulkadir Shiiq Omar\nTelefon: 41213779\nE-post: naciimonora@gmail.com
- \n\nPåmeldingsfrist – delta: 14.02.2027 kl. 23:59\nPåmeldingsfrist –
-  bidra bak scenen: 14.02.2027 kl. 23:59\nArrangementsside: https://www.ukm
- .no/arrangement/2027-vestreaker-lokalmonstringvestreaker2027
-LOCATION:\, Vestre Aker
+SUMMARY:Vestre Aker 2027
+DESCRIPTION:Vestre Aker 2027\n\nlørdag 13. mars kl. 16:00 - 20:00\n\nStopp
+ estedet\n\nVestre Aker\n\nVestre Aker arrangerer UKM Lørdag 13. Mars. Mer
+  info kommer.\n\nUKM – Ung Kultur Møtes – er en møteplass der ungdom
+  får vise fram det de liker å gjøre og være en del av et kreativt fell
+ esskap.\n\nPå lokalmønstringen kan ungdom delta med blant annet musikk\,
+  dans\, teater\, kunst\, arrangører\, film og andre kreative uttrykk. Det
+  handler ikke om å konkurrere\, men om å møtes\, oppleve\, lære og få
+  mulighet til å utvikle seg.\n\nLokalmønstringen arrangeres lokalt og er
+  åpen for ungdom som ønsker å delta eller bidra.\n\nhttps://delta.ukm.n
+ o/ukmid/pamelding/324-9937/\n\nKontaktpersoner\nBalita Serge Buhendwa\nTel
+ efon: 99866660\nE-post: villagepointproduction@gmail.com\n\nNaimo Abdulkad
+ ir Shiiq Omar\nTelefon: 41213779\nE-post: naciimonora@gmail.com\n\nPåmeld
+ ingsfrist – delta: 17.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak 
+ scenen: 17.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrange
+ ment/2027-vestreaker-lokalmonstringvestreaker2027
+LOCATION:Stoppestedet\, Vestre Aker
 URL:https://www.ukm.no/arrangement/2027-vestreaker-lokalmonstringvestreaker
  2027
 STATUS:CONFIRMED
@@ -668,6 +645,52 @@ URL:https://www.ukm.no/arrangement/2027-oslo-ukm-festivalenioslo2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9883@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10077@ukm-kalendere
+DTSTAMP:20261201T224734Z
+CREATED:20261201T224734Z
+LAST-MODIFIED:20261201T224734Z
+SEQUENCE:0
+DTSTART:20270331T215900Z
+SUMMARY:Påmeldingsfrist bak scenen – Grorud
+DESCRIPTION:Frist for å melde seg på bak scenen til Grorud.\nPåmeldingsf
+ rist: 31.03.2027 kl. 23:59 (norsk tid).\n\nGrorud\n\nfredag 9. april kl. 1
+ 9:00 - 22:00\n\nGrorud: https://sys.ukm.no/2027-grorud-grorud/files/2026/1
+ 1/Georgia-1200x1800.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/319-10077
+ /\n\nKontaktpersoner\nMaria Eva Orieta\nTelefon: 94166849\nE-post: maria.e
+ va.orieta@bgr.oslo.kommune.no\n\nPåmeldingsfrist – delta: 01.04.2027 kl
+ . 23:59\nPåmeldingsfrist – bidra bak scenen: 31.03.2027 kl. 23:59\nArra
+ ngementsbilde: https://sys.ukm.no/2027-grorud-grorud/files/2026/11/Georgia
+ -800x1200.jpeg\nArrangementsside: https://www.ukm.no/arrangement/2027-gror
+ ud-grorud
+LOCATION:\, Grorud
+URL:https://www.ukm.no/arrangement/2027-grorud-grorud
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10077@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10077@ukm-kalendere
+DTSTAMP:20261201T224734Z
+CREATED:20261201T224734Z
+LAST-MODIFIED:20261201T224734Z
+SEQUENCE:0
+DTSTART:20270409T170000Z
+DTEND:20270409T200000Z
+SUMMARY:Grorud
+DESCRIPTION:Grorud\n\nfredag 9. april kl. 19:00 - 22:00\n\nGrorud: https://
+ sys.ukm.no/2027-grorud-grorud/files/2026/11/Georgia-1200x1800.jpeg\n\nhttp
+ s://delta.ukm.no/ukmid/pamelding/319-10077/\n\nKontaktpersoner\nMaria Eva 
+ Orieta\nTelefon: 94166849\nE-post: maria.eva.orieta@bgr.oslo.kommune.no\n\
+ nPåmeldingsfrist – delta: 01.04.2027 kl. 23:59\nPåmeldingsfrist – bi
+ dra bak scenen: 31.03.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.n
+ o/2027-grorud-grorud/files/2026/11/Georgia-800x1200.jpeg\nArrangementsside
+ : https://www.ukm.no/arrangement/2027-grorud-grorud
+LOCATION:\, Grorud
+URL:https://www.ukm.no/arrangement/2027-grorud-grorud
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9883@ukm-kalendere
