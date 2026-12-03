@@ -33,15 +33,43 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9821@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10042@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261117T051659Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:2
+DTSTART:20261205T110000Z
+DTEND:20261205T160000Z
+SUMMARY:Dans og dokumentar: Ta plass i eige liv
+DESCRIPTION:Dans og dokumentar: Ta plass i eige liv\n\nlørdag 5. desember 
+ kl. 12:00 - 17:00\n\nVang\n\nHar du lyst til å danse eller vere med i ein
+  dokumentar om ungdomslivet i Vang? Då håpar vi du kjem på workshop! 
+ 🎬\n\n📅 Laurdag 5. desember kl. 12.00–17.00\n📍 Vangshallen\n\nVi
+  prøver ut dans med koreografen vår\, Celine\, og snakkar om kva de har 
+ lyst til å vise og fortelje om ungdomslivet i Vang. Du kan vere med på d
+ ans\, bidra i dokumentaren eller prøve begge delar.\n\nDet blir mat og go
+ d stemning! Ta gjerne med ein ven.\n\nDans og dokumentar: Ta plass i eige 
+ liv: https://sys.ukm.no/2026-vang-vang/files/2026/12/ovreEikerDansekompani
+ _martinDavidsenEgeland_20260622-1200x960.jpg\n\nhttps://delta.ukm.no/ukmid
+ /pamelding/3454-10042/\n\nKontaktpersoner\nYvonne Mæland\nTelefon: 482266
+ 59\nE-post: Yvonne.Meland@vang.kommune.no\n\nPåmeldingsfrist – delta: 0
+ 4.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026
+ -vang-vang
+LOCATION:Vang
+URL:https://www.ukm.no/arrangement/2026-vang-vang
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9851@ukm-kalendere
-DTSTAMP:20261111T051743Z
+DTSTAMP:20261203T035655Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261111T051743Z
-SEQUENCE:1
-DTSTART:20261201T225900Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:2
+DTSTART:20270101T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – UKM Gjøvikregionen
 DESCRIPTION:Frist for å melde seg på bak scenen til UKM Gjøvikregionen.\
- nPåmeldingsfrist: 01.12.2026 kl. 23:59 (norsk tid).\n\nUKM Gjøvikregione
+ nPåmeldingsfrist: 01.01.2027 kl. 23:59 (norsk tid).\n\nUKM Gjøvikregione
  n\n\nlørdag 20. februar kl. 15:00 - 17:00\n\nØstre Toten Kulturhus\n\nS
  øndre Land\, Gjøvik\, Vestre Toten\, Østre Toten\n\nEr du kreativ? Da e
  r UKM for deg! 🎤🎨📸🎬 20. februar fyller vi Østre Toten kulturh
@@ -63,7 +91,7 @@ DESCRIPTION:Frist for å melde seg på bak scenen til UKM Gjøvikregionen.\
  tre Toten: https://delta.ukm.no/ukmid/pamelding/3443-9851/\nPåmelding –
   Østre Toten: https://delta.ukm.no/ukmid/pamelding/3442-9851/\nPåmelding
  sfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak sce
- nen: 01.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangemen
+ nen: 01.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangemen
  t/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten
 LOCATION:Østre Toten Kulturhus\, Søndre Land\, Gjøvik\, Vestre Toten
 URL:https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandves
@@ -71,34 +99,6 @@ URL:https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandves
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9851@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-arrangement-10042@ukm-kalendere
-DTSTAMP:20261201T224734Z
-CREATED:20261117T051659Z
-LAST-MODIFIED:20261201T224734Z
-SEQUENCE:1
-DTSTART:20261205T110000Z
-DTEND:20261205T160000Z
-SUMMARY:Dans og dokumentar: Ta plass i eige liv
-DESCRIPTION:Dans og dokumentar: Ta plass i eige liv\n\nlørdag 5. desember 
- kl. 12:00 - 17:00\n\nVang\n\nHar du lyst til å danse eller vere med i ein
-  dokumentar om ungdomslivet i Vang? Då håpar vi du kjem på workshop! 
- 🎬\n\n📅 Laurdag 5. desember kl. 12.00–17.00\n📍 Vangshallen\n\nVi
-  prøver ut dans med koreografen vår\, Celine\, og snakkar om kva de har 
- lyst til å vise og fortelje om ungdomslivet i Vang. Du kan vere med på d
- ans\, bidra i dokumentaren eller prøve begge delar.\n\nDet blir mat og go
- d stemning! Ta gjerne med ein ven.\n\nDans og dokumentar: Ta plass i eige 
- liv: https://sys.ukm.no/2026-vang-vang/files/2026/12/ovreEikerDansekompani
- _martinDavidsenEgeland_20260622-1200x960.jpg\n\nhttps://delta.ukm.no/ukmid
- /pamelding/3454-10042/\n\nKontaktpersoner\nYvonne Mæland\nTelefon: 482266
- 59\nE-post: Yvonne.Meland@vang.kommune.no\n\nPåmeldingsfrist – delta: 0
- 1.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026
- -vang-vang
-LOCATION:Vang
-URL:https://www.ukm.no/arrangement/2026-vang-vang
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9901@ukm-kalendere
@@ -298,10 +298,10 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10018@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9851@ukm-kalendere
-DTSTAMP:20261111T051743Z
+DTSTAMP:20261203T035655Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261111T051743Z
-SEQUENCE:2
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:3
 DTSTART:20270220T140000Z
 DTEND:20270220T160000Z
 SUMMARY:UKM Gjøvikregionen
@@ -326,7 +326,7 @@ DESCRIPTION:UKM Gjøvikregionen\n\nlørdag 20. februar kl. 15:00 - 17:00\n\
  407-9851/\nPåmelding – Vestre Toten: https://delta.ukm.no/ukmid/pameldi
  ng/3443-9851/\nPåmelding – Østre Toten: https://delta.ukm.no/ukmid/pam
  elding/3442-9851/\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåme
- ldingsfrist – bidra bak scenen: 01.12.2026 kl. 23:59\nArrangementsside: 
+ ldingsfrist – bidra bak scenen: 01.01.2027 kl. 23:59\nArrangementsside: 
  https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestre
  totenogostretoten
 LOCATION:Østre Toten Kulturhus\, Søndre Land\, Gjøvik\, Vestre Toten

@@ -2,7 +2,7 @@
   "base_url": "https://edvinryk.github.io/UKM-Cal",
   "calendar_count": 16,
   "calendars": {
-    "agder": 25,
+    "agder": 27,
     "akershus": 25,
     "buskerud": 26,
     "finnmark": 8,
@@ -15,12 +15,12 @@
     "rogaland": 23,
     "telemark": 18,
     "troms": 15,
-    "trondelag": 41,
+    "trondelag": 48,
     "vestfold": 1,
     "vestland": 31
   },
   "deadline_calendars": {
-    "agder": 12,
+    "agder": 13,
     "akershus": 12,
     "buskerud": 10,
     "finnmark": 4,
@@ -33,19 +33,19 @@
     "rogaland": 11,
     "telemark": 9,
     "troms": 7,
-    "trondelag": 19,
+    "trondelag": 22,
     "vestfold": 0,
     "vestland": 15
   },
-  "deadline_count": 138,
-  "entry_count": 296,
-  "event_count": 158,
-  "last_success": "2026-12-01T22:47:34.153796+00:00",
+  "deadline_count": 142,
+  "entry_count": 305,
+  "event_count": 163,
+  "last_success": "2026-12-03T03:56:55.058531+00:00",
   "sources": {
-    "checked_detail_pages": 158,
+    "checked_detail_pages": 163,
     "search": {
       "complete": true,
-      "hits": 662,
+      "hits": 667,
       "index": "events_prod",
       "pages": 7
     },
@@ -63,6 +63,6 @@
         "reason": "UKM markerer fylket som fake"
       }
     ],
-    "upcoming_api_count": 161
+    "upcoming_api_count": 166
   }
 }

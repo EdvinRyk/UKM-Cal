@@ -1,7 +1,7 @@
 {
-  "antall_arrangementer": 158,
-  "antall_deltakernavn_i_innslag": 158,
-  "antall_innslag": 500,
+  "antall_arrangementer": 163,
+  "antall_deltakernavn_i_innslag": 159,
+  "antall_innslag": 509,
   "arrangementer": [
     {
       "antall_innslag": 10,
@@ -97,7 +97,7 @@
       "navn": "Åpen dansesal med Lise"
     },
     {
-      "antall_innslag": 15,
+      "antall_innslag": 17,
       "arrangement_id": "9995",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-harstad-hrsttk-ukmkick-offiharstad",
       "innslag": [
@@ -190,13 +190,25 @@
           "deltakernavn": [],
           "id": "262832",
           "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262848",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262854",
+          "navn": "Person innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9995",
       "navn": "KickOff i Harstad"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10042",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-vang-vang",
       "innslag": [
@@ -204,6 +216,12 @@
           "beskrivelse": "",
           "deltakernavn": [],
           "id": "262804",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262853",
           "navn": "Person innslag"
         }
       ],
@@ -295,7 +313,7 @@
       "navn": "Juleverksted med UKM Oppdal"
     },
     {
-      "antall_innslag": 3,
+      "antall_innslag": 4,
       "arrangement_id": "10017",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-hole-manga-workshoppaholebibliotek",
       "innslag": [
@@ -306,6 +324,14 @@
           ],
           "id": "262510",
           "navn": "Emma Hallberg"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [
+            "Hanne Kari Snoen"
+          ],
+          "id": "262863",
+          "navn": "Hanne Kari Snoen"
         },
         {
           "beskrivelse": "",
@@ -344,10 +370,17 @@
       "navn": "Lær å streame – fra scratch!"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "9961",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-luster-sogndal-lusterogsogndal",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "262846",
+          "navn": "Person innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9961",
       "navn": "Luster og Sogndal - UngArrangør, Media og Konferansier - Oppstart"
     },
@@ -1019,12 +1052,6 @@
           "navn": "Musikk innslag"
         },
         {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262611",
-          "navn": "Musikk innslag"
-        },
-        {
           "beskrivelse": "Jeg skal synge hopelessly devoted to you",
           "deltakernavn": [],
           "id": "262718",
@@ -1046,6 +1073,12 @@
           "beskrivelse": "Jeg er en lokal kjenning som spiller gitar i bandet Trakimus, og har sunget selv en gang tidligere på ukm. Nå vil jeg litt videre og prøve på nytt og synge å spille gitar.",
           "deltakernavn": [],
           "id": "262817",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg skal synge «all by myself» av Celine dion",
+          "deltakernavn": [],
+          "id": "262856",
           "navn": "Musikk innslag"
         },
         {
@@ -1351,6 +1384,14 @@
       "navn": "Kvitsøy og Randaberg"
     },
     {
+      "antall_innslag": 0,
+      "arrangement_id": "10087",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027biblioteketcarbon",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10087",
+      "navn": "UKM Stjørdal 2027 // Biblioteket/Carbon"
+    },
+    {
       "antall_innslag": 1,
       "arrangement_id": "9855",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-orland-orlandkunst",
@@ -1364,6 +1405,14 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9855",
       "navn": "Ørland kunstutstilling"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10086",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027vektersalen",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10086",
+      "navn": "UKM Stjørdal 2027 // Vektersalen"
     },
     {
       "antall_innslag": 3,
@@ -1399,6 +1448,14 @@
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10027",
       "navn": "Jazzimpro for blåsere med Petter Anton Næss"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10085",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordalkimenkirke",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10085",
+      "navn": "UKM Stjørdal 2027 // Stjørdal kirke"
     },
     {
       "antall_innslag": 0,
@@ -1498,7 +1555,7 @@
       "navn": "Ullensvang"
     },
     {
-      "antall_innslag": 24,
+      "antall_innslag": 25,
       "arrangement_id": "9973",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sola-ukmsola2027",
       "innslag": [
@@ -1645,6 +1702,12 @@
           "deltakernavn": [],
           "id": "262802",
           "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Maler akvarell på lerret",
+          "deltakernavn": [],
+          "id": "262849",
+          "navn": "Utstilling innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9973",
@@ -1730,16 +1793,10 @@
       "navn": "UKM Samnanger 2027"
     },
     {
-      "antall_innslag": 24,
+      "antall_innslag": 23,
       "arrangement_id": "9706",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027",
       "innslag": [
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261467",
-          "navn": "Arrangør innslag"
-        },
         {
           "beskrivelse": "",
           "deltakernavn": [],
@@ -2159,6 +2216,21 @@
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10037",
       "navn": "Bodø"
+    },
+    {
+      "antall_innslag": 1,
+      "arrangement_id": "10082",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla",
+      "innslag": [
+        {
+          "beskrivelse": "Media som valgfag i 3 år på ungdomskolen. Var med på flerkamera i Vennesla og fylke i fjor.",
+          "deltakernavn": [],
+          "id": "262858",
+          "navn": "Media innslag"
+        }
+      ],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10082",
+      "navn": "UKM Vennesla og Iveland"
     },
     {
       "antall_innslag": 0,
@@ -2947,7 +3019,7 @@
       "navn": "Våler (Østfold) 2027"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10007",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-as-ukmas",
       "innslag": [
@@ -2955,6 +3027,12 @@
           "beskrivelse": "Et band fra Kolbotn.",
           "deltakernavn": [],
           "id": "262654",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Et ganske nytt band som som er ganske engasjerteog ønsker nye muligheter",
+          "deltakernavn": [],
+          "id": "262859",
           "navn": "Musikk innslag"
         }
       ],
@@ -3187,6 +3265,14 @@
       "navn": "UKM Sokndal 2027"
     },
     {
+      "antall_innslag": 0,
+      "arrangement_id": "10083",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10083",
+      "navn": "Lierne, Namsskogan og Raarvihke - Røyrvik"
+    },
+    {
       "antall_innslag": 1,
       "arrangement_id": "9893",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-bamble-ukmbamble",
@@ -3258,10 +3344,16 @@
       "navn": "UKM Lokalfestival Jøa 2027"
     },
     {
-      "antall_innslag": 3,
+      "antall_innslag": 4,
       "arrangement_id": "10034",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger",
       "innslag": [
+        {
+          "beskrivelse": "Tatt bilder siden jeg var rundt 12, tar mye bilder av fly, konsert om jeg kan, bil og mange andre ting, var med helt til landsfinale UKM ifjor.",
+          "deltakernavn": [],
+          "id": "262850",
+          "navn": "Media innslag"
+        },
         {
           "beskrivelse": "Vi er to bestevenner som har vert venner I 4 år og vi treng helst komp.",
           "deltakernavn": [],
@@ -4126,7 +4218,7 @@
       "navn": "Lyngdal"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10052",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-nordreaker-sagennordreakerogsagene",
       "innslag": [
@@ -4134,6 +4226,12 @@
           "beskrivelse": "Vi er et helt nyoppstarta all girl band som spiller coverlåter. Dette blir vår første seriøse opptreden. Alder: 14/15/16 år",
           "deltakernavn": [],
           "id": "262522",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Elsker å synge, og drømmer å å bli trygg på scenen.",
+          "deltakernavn": [],
+          "id": "262782",
           "navn": "Musikk innslag"
         }
       ],
@@ -4623,5 +4721,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-01T22:47:34.153796+00:00"
+  "oppdatert": "2026-12-03T03:56:55.058531+00:00"
 }

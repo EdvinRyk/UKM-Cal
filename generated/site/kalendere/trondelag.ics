@@ -300,6 +300,59 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9855@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10086@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261203T035655Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Stjørdal 2027 // Vektersalen
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Stjørdal 2027 //
+  Vektersalen.\nPåmeldingsfrist: 25.01.2027 kl. 23:59 (norsk tid).\n\nUKM 
+ Stjørdal 2027 // Vektersalen\n\ntirsdag 2. februar kl. 18:00 - 22:00\n\nS
+ tjørdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10086/\n\nKontaktper
+ soner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hammer.sae
+ tnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: Frode.A
+ une@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post: ragb
+ ei@stjordal.kommune.no\n\nPåmeldingsfrist – delta: 25.01.2027 kl. 23:59
+ \nPåmeldingsfrist – bidra bak scenen: 25.01.2027 kl. 23:59\nArrangement
+ sside: https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027vekters
+ alen
+LOCATION:\, Stjørdal
+URL:https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027vektersalen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10086@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10087@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261203T035655Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:0
+DTSTART:20270125T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Stjørdal 2027 // Biblioteket/C
+ arbon
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Stjørdal 2027 //
+  Biblioteket/Carbon.\nPåmeldingsfrist: 25.01.2027 kl. 23:59 (norsk tid).\
+ n\nUKM Stjørdal 2027 // Biblioteket/Carbon\n\nmandag 1. februar kl. 17:00
+  - 22:00\n\nStjørdal\n\nÅpning i bibliotekamfiet og kunstutstilling på 
+ Carbon\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10087/\n\nKontaktperso
+ ner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hammer.saetn
+ an@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: Frode.Aun
+ e@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post: ragbei
+ @stjordal.kommune.no\n\nPåmeldingsfrist – delta: 25.01.2027 kl. 23:59\n
+ Påmeldingsfrist – bidra bak scenen: 25.01.2027 kl. 23:59\nArrangementss
+ ide: https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027bibliotek
+ etcarbon
+LOCATION:\, Stjørdal
+URL:https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027biblioteket
+ carbon
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10087@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9960@ukm-kalendere
 DTSTAMP:20261130T154022Z
 CREATED:20261025T111128Z
@@ -361,6 +414,31 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9985@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10087@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261203T035655Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:0
+DTSTART:20270201T160000Z
+DTEND:20270201T210000Z
+SUMMARY:UKM Stjørdal 2027 // Biblioteket/Carbon
+DESCRIPTION:UKM Stjørdal 2027 // Biblioteket/Carbon\n\nmandag 1. februar k
+ l. 17:00 - 22:00\n\nStjørdal\n\nÅpning i bibliotekamfiet og kunstutstill
+ ing på Carbon\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10087/\n\nKont
+ aktpersoner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hamm
+ er.saetnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: F
+ rode.Aune@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post
+ : ragbei@stjordal.kommune.no\n\nPåmeldingsfrist – delta: 25.01.2027 kl.
+  23:59\nPåmeldingsfrist – bidra bak scenen: 25.01.2027 kl. 23:59\nArran
+ gementsside: https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027b
+ iblioteketcarbon
+LOCATION:\, Stjørdal
+URL:https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027biblioteket
+ carbon
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9943@ukm-kalendere
 DTSTAMP:20261025T121149Z
 CREATED:20261025T121149Z
@@ -415,6 +493,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10086@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261203T035655Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:0
+DTSTART:20270202T170000Z
+DTEND:20270202T210000Z
+SUMMARY:UKM Stjørdal 2027 // Vektersalen
+DESCRIPTION:UKM Stjørdal 2027 // Vektersalen\n\ntirsdag 2. februar kl. 18:
+ 00 - 22:00\n\nStjørdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10086
+ /\n\nKontaktpersoner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: an
+ drea.hammer.saetnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\n
+ E-post: Frode.Aune@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 9387375
+ 5\nE-post: ragbei@stjordal.kommune.no\n\nPåmeldingsfrist – delta: 25.01
+ .2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 25.01.2027 kl. 23:
+ 59\nArrangementsside: https://www.ukm.no/arrangement/2027-stjordal-ukmstjo
+ rdal2027vektersalen
+LOCATION:\, Stjørdal
+URL:https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027vektersalen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9853@ukm-kalendere
 DTSTAMP:20261025T111629Z
 CREATED:20261025T111128Z
@@ -431,6 +532,28 @@ DESCRIPTION:UKM Ørland forestilling\n\ntirsdag 2. februar kl. 18:00 - 20:0
  ngementsside: https://www.ukm.no/arrangement/2027-orland-orland
 LOCATION:Bjugn Kulturhus\, Ørland
 URL:https://www.ukm.no/arrangement/2027-orland-orland
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10085@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261203T035655Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:0
+DTSTART:20270203T170000Z
+DTEND:20270203T210000Z
+SUMMARY:UKM Stjørdal 2027 // Stjørdal kirke
+DESCRIPTION:UKM Stjørdal 2027 // Stjørdal kirke\n\nonsdag 3. februar kl. 
+ 18:00 - 22:00\n\nStjørdal kirke\n\nStjørdal\n\nhttps://delta.ukm.no/ukmi
+ d/pamelding/5035-10085/\n\nKontaktpersoner\nAndrea Hammer Sætnan\nTelefon
+ : 40727114\nE-post: andrea.hammer.saetnan@stjordal.kommune.no\n\nFrode Aun
+ e\nTelefon: 91726723\nE-post: Frode.Aune@stjordal.kommune.no\n\nRagne Beit
+ land\nTelefon: 93873755\nE-post: ragbei@stjordal.kommune.no\n\nPåmeldings
+ frist – delta: 22.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.n
+ o/arrangement/2027-stjordal-ukmstjordalkimenkirke
+LOCATION:Stjørdal kirke
+URL:https://www.ukm.no/arrangement/2027-stjordal-ukmstjordalkimenkirke
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -520,33 +643,6 @@ URL:https://www.ukm.no/arrangement/2027-grong-grong
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9838@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-10021@ukm-kalendere
-DTSTAMP:20261117T051659Z
-CREATED:20261117T051659Z
-LAST-MODIFIED:20261117T051659Z
-SEQUENCE:0
-DTSTART:20270212T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – UKM Lokalfestival Jøa 2027
-DESCRIPTION:Frist for å melde seg på bak scenen til UKM Lokalfestival Jø
- a 2027.\nPåmeldingsfrist: 12.02.2027 kl. 23:59 (norsk tid).\n\nUKM Lokalf
- estival Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:00\n\nDunavegen 550\n\
- nNamsos\n\nPÅMELDINGEN ER ÅPEN!\nSøndag 7. mars 2027 braker det løs\, 
- med UKM lokalfestival på Jøa!\n\nVi trenger innslag til scenen\, til uts
- tillingen og konferansierer.\nØnsker du å hjelpe til med rigging\, lyd- 
- og lys\, eller å filme/fotografere kan du melde deg på med det også.\n\
- nLa oss vise hva barna og ungdommen på Jøa har å by på\, og meld deg p
- å nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10021/\n\nKontaktpers
- oner\nGuri Tranås\nTelefon: 91777604\nE-post: guri.tranas@mnsk.no\n\nPåm
- eldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmeldingsfrist – bidra b
- ak scenen: 12.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arra
- ngement/2027-namsos-ukmjoalokalfestival2027
-LOCATION:Dunavegen 550\, Namsos
-URL:https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10021@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10023@ukm-kalendere
@@ -743,6 +839,33 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10022@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10021@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261117T051659Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:1
+DTSTART:20270301T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Lokalfestival Jøa 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Lokalfestival Jø
+ a 2027.\nPåmeldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nUKM Lokalf
+ estival Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:00\n\nDunavegen 550\n\
+ nNamsos\n\nPÅMELDINGEN ER ÅPEN!\nSøndag 7. mars 2027 braker det løs\, 
+ med UKM lokalfestival på Jøa!\n\nVi trenger innslag til scenen\, til uts
+ tillingen og konferansierer.\nØnsker du å hjelpe til med rigging\, lyd- 
+ og lys\, eller å filme/fotografere kan du melde deg på med det også.\n\
+ nLa oss vise hva barna og ungdommen på Jøa har å by på\, og meld deg p
+ å nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10021/\n\nKontaktpers
+ oner\nGuri Tranås\nTelefon: 91777604\nE-post: guri.tranas@mnsk.no\n\nPåm
+ eldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra b
+ ak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arra
+ ngement/2027-namsos-ukmjoalokalfestival2027
+LOCATION:Dunavegen 550\, Namsos
+URL:https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10021@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10071@ukm-kalendere
 DTSTAMP:20261129T133024Z
 CREATED:20261129T133024Z
@@ -836,6 +959,35 @@ URL:https://www.ukm.no/arrangement/2027-trondelag-trndelage-ukmregionfestiv
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9976@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10083@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261203T035655Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:0
+DTSTART:20270302T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Lierne\, Namsskogan og Raarvihke - 
+ Røyrvik
+DESCRIPTION:Frist for å melde seg på bak scenen til Lierne\, Namsskogan o
+ g Raarvihke - Røyrvik.\nPåmeldingsfrist: 02.03.2027 kl. 23:59 (norsk tid
+ ).\n\nLierne\, Namsskogan og Raarvihke - Røyrvik\n\nlørdag 6. mars kl. 1
+ 8:00 - 22:00\n\nLierne\, Namsskogan\, Raarvihke - Røyrvik\n\nhttps://delt
+ a.ukm.no/ukmid/pamelding/5042-10083/\n\nKontaktpersoner\nInger Karine Stø
+ vik Aagård\nTelefon: 95029332\nE-post: inger.karine.aagard@lierne.kommune
+ .no\n\nMagnhill Gaarder Dahl\nTelefon: 47608393\nE-post: Magnhill.dahl@roy
+ rvik.kommune.no\n\nPåmelding – Namsskogan: https://delta.ukm.no/ukmid/p
+ amelding/5044-10083/\nPåmelding – Raarvihke - Røyrvik: https://delta.u
+ km.no/ukmid/pamelding/5043-10083/\nPåmeldingsfrist – delta: 02.03.2027 
+ kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 02.03.2027 kl. 23:59\nAr
+ rangementsside: https://www.ukm.no/arrangement/2027-lierne-namsskogalierne
+ namsskoganograarvihke-royrvik
+LOCATION:\, Lierne\, Namsskogan\, Raarvihke - Røyrvik
+URL:https://www.ukm.no/arrangement/2027-lierne-namsskogaliernenamsskoganogr
+ aarvihke-royrvik
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10083@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9718@ukm-kalendere
@@ -943,11 +1095,37 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-arrangement-10021@ukm-kalendere
-DTSTAMP:20261117T051659Z
-CREATED:20261117T051659Z
-LAST-MODIFIED:20261117T051659Z
+UID:ukm-arrangement-10083@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261203T035655Z
+LAST-MODIFIED:20261203T035655Z
 SEQUENCE:0
+DTSTART:20270306T170000Z
+DTEND:20270306T210000Z
+SUMMARY:Lierne\, Namsskogan og Raarvihke - Røyrvik
+DESCRIPTION:Lierne\, Namsskogan og Raarvihke - Røyrvik\n\nlørdag 6. mars 
+ kl. 18:00 - 22:00\n\nLierne\, Namsskogan\, Raarvihke - Røyrvik\n\nhttps:/
+ /delta.ukm.no/ukmid/pamelding/5042-10083/\n\nKontaktpersoner\nInger Karine
+  Støvik Aagård\nTelefon: 95029332\nE-post: inger.karine.aagard@lierne.ko
+ mmune.no\n\nMagnhill Gaarder Dahl\nTelefon: 47608393\nE-post: Magnhill.dah
+ l@royrvik.kommune.no\n\nPåmelding – Namsskogan: https://delta.ukm.no/uk
+ mid/pamelding/5044-10083/\nPåmelding – Raarvihke - Røyrvik: https://de
+ lta.ukm.no/ukmid/pamelding/5043-10083/\nPåmeldingsfrist – delta: 02.03.
+ 2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 02.03.2027 kl. 23:5
+ 9\nArrangementsside: https://www.ukm.no/arrangement/2027-lierne-namsskogal
+ iernenamsskoganograarvihke-royrvik
+LOCATION:\, Lierne\, Namsskogan\, Raarvihke - Røyrvik
+URL:https://www.ukm.no/arrangement/2027-lierne-namsskogaliernenamsskoganogr
+ aarvihke-royrvik
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10021@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261117T051659Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:1
 DTSTART:20270307T130000Z
 DTEND:20270307T150000Z
 SUMMARY:UKM Lokalfestival Jøa 2027
@@ -959,8 +1137,8 @@ DESCRIPTION:UKM Lokalfestival Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:0
  på med det også.\n\nLa oss vise hva barna og ungdommen på Jøa har å b
  y på\, og meld deg på nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-
  10021/\n\nKontaktpersoner\nGuri Tranås\nTelefon: 91777604\nE-post: guri.t
- ranas@mnsk.no\n\nPåmeldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmeld
- ingsfrist – bidra bak scenen: 12.02.2027 kl. 23:59\nArrangementsside: ht
+ ranas@mnsk.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeld
+ ingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: ht
  tps://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027
 LOCATION:Dunavegen 550\, Namsos
 URL:https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027

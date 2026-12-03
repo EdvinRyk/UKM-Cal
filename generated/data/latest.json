@@ -319,6 +319,24 @@
       "calendars": [
         "trondelag"
       ],
+      "description": "Frist for å melde seg på bak scenen til UKM Stjørdal 2027 // Biblioteket/Carbon.\nPåmeldingsfrist: 25.01.2027 kl. 23:59 (norsk tid).\n\nUKM Stjørdal 2027 // Biblioteket/Carbon\n\nmandag 1. februar kl. 17:00 - 22:00\n\nStjørdal\n\nÅpning i bibliotekamfiet og kunstutstilling på Carbon\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10087/\n\nKontaktpersoner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hammer.saetnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: Frode.Aune@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post: ragbei@stjordal.kommune.no\n\nPåmeldingsfrist – delta: 25.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 25.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027biblioteketcarbon",
+      "end": null,
+      "expires": "2027-02-01T22:00:00+01:00",
+      "id": "10087-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Stjørdal",
+      "parent_uid": "ukm-arrangement-10087@ukm-kalendere",
+      "start": "2027-01-25T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Stjørdal 2027 // Biblioteket/Carbon",
+      "uid": "ukm-bak-scenen-frist-10087@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027biblioteketcarbon"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
       "description": "Frist for å melde seg på bak scenen til Ørland kunstutstilling.\nPåmeldingsfrist: 22.01.2027 kl. 23:59 (norsk tid).\n\nØrland kunstutstilling\n\ntirsdag 2. februar kl. 17:00 - 17:30\n\nBjugn Kulturhus\n\nØrland\n\nhttps://delta.ukm.no/ukmid/pamelding/5057-9855/\n\nKontaktpersoner\nJannicke Olden\nTelefon: 48187869\nE-post: Jannicke.olden@bjugn.kommune.no\n\nPåmeldingsfrist – delta: 22.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 22.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-orland-orlandkunst",
       "end": null,
       "expires": "2027-02-02T17:30:00+01:00",
@@ -331,6 +349,24 @@
       "title": "Påmeldingsfrist bak scenen – Ørland kunstutstilling",
       "uid": "ukm-bak-scenen-frist-9855@ukm-kalendere",
       "url": "https://www.ukm.no/arrangement/2027-orland-orlandkunst"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "description": "Frist for å melde seg på bak scenen til UKM Stjørdal 2027 // Vektersalen.\nPåmeldingsfrist: 25.01.2027 kl. 23:59 (norsk tid).\n\nUKM Stjørdal 2027 // Vektersalen\n\ntirsdag 2. februar kl. 18:00 - 22:00\n\nStjørdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10086/\n\nKontaktpersoner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hammer.saetnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: Frode.Aune@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post: ragbei@stjordal.kommune.no\n\nPåmeldingsfrist – delta: 25.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 25.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027vektersalen",
+      "end": null,
+      "expires": "2027-02-02T22:00:00+01:00",
+      "id": "10086-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Stjørdal",
+      "parent_uid": "ukm-arrangement-10086@ukm-kalendere",
+      "start": "2027-01-25T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Stjørdal 2027 // Vektersalen",
+      "uid": "ukm-bak-scenen-frist-10086@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027vektersalen"
     },
     {
       "all_day": false,
@@ -749,6 +785,24 @@
     {
       "all_day": false,
       "calendars": [
+        "agder"
+      ],
+      "description": "Frist for å melde seg på bak scenen til UKM Vennesla og Iveland.\nPåmeldingsfrist: 04.01.2027 kl. 23:59 (norsk tid).\n\nUKM Vennesla og Iveland\n\nlørdag 13. februar kl. 18:00 - 21:00\n\nVennesla Kulturhus\n\nVennesla, Iveland\n\nVelkommen til UKM 13. februar kl. 18.00 på Vennesla kulturhus!\n✨ Bli med som deltaker eller arrangør, skap minner, møt andre kreative ungdommer og opplev den unike UKM-stemningen!\n\nHar du lyst til å stå på eller bak scenen, vise fram noe du har laget eller dele det du brenner for med andre? Da er UKM stedet for deg!\n\nUKM (Ung Kultur Møtes) er ungdommens egen kulturfestival og møteplass. Hvert år fylles Vennesla kulturhus med talent, kreativitet, energi og nye opplevelser når ungdom fra Vennesla og Iveland overtar scenen.\n\nDu kan melde deg på med nesten hva som helst innen kultur: musikk, dans, teater, film, foto, kunst, litteratur, gaming, cosplay, standup, trylling eller noe helt annet. Enten du opptrer alene eller sammen med venner, vil vi gjerne se det du holder på med! Vi ønsker også unge arrangører med som lyd- og lysteknikere, vertskap, produsenter og scenearbeidere!\n\nLokalfestivalen er åpen for alle fra 10 år og oppover.\n\nVi gleder oss til en kveld fylt med stjernestøv, skaperglede og masse fantastisk ungdomskultur!\nDet er gratis å delta i UKM.\n\nArrangører: Vennesla ungdomsklubb (VAK), Moonlight og Enhet for kultur.\n\nUKM Vennesla og Iveland: https://sys.ukm.no/2027-iveland-venneslaukmivelandogvennesla/files/2026/12/Kopi-av-Stedsnavn-med-Logo-1200x799.png\n\nhttps://delta.ukm.no/ukmid/pamelding/4223-10082/\n\nKontaktpersoner\nAndreas Høiaas\nTelefon: 97716491\nE-post: andreas.hoiaas@ttas.no\n\nCaroline Dubland Andersen\nTelefon: 41781714\n\nFinn Terje Uberg\nTelefon: 90117842\nE-post: fub@iveland.kommune.no\n\nHisham Touil\nTelefon: 41437915\nE-post: hisham.touil@vennesla.kommune.no\n\nLiisa Kristiina Tuomaala\nTelefon: 92636729\nE-post: liisa.kristiina.tuomaala@vennesla.kommune.no\n\nSiv Kristiansen\nTelefon: 90506861\nE-post: sivkmoy@gmail.com\n\nSvein Arne Carlsen\nTelefon: 48365056\nE-post: sac2703@gmail.com\n\nPåmelding – Iveland: https://delta.ukm.no/ukmid/pamelding/4218-10082/\nPåmeldingsfrist – delta: 24.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 04.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla",
+      "end": null,
+      "expires": "2027-02-13T21:00:00+01:00",
+      "id": "10082-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Vennesla Kulturhus, Iveland",
+      "parent_uid": "ukm-arrangement-10082@ukm-kalendere",
+      "start": "2027-01-04T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Vennesla og Iveland",
+      "uid": "ukm-bak-scenen-frist-10082@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla"
+    },
+    {
+      "all_day": false,
+      "calendars": [
         "trondelag"
       ],
       "description": "Frist for å melde seg på bak scenen til UKM Grong.\nPåmeldingsfrist: 10.02.2027 kl. 23:59 (norsk tid).\n\nUKM Grong\n\nlørdag 13. februar kl. 18:00 - 20:00\n\nKulturhuset Kuben - Grong\n\nGrong\n\nUKM Grong: https://sys.ukm.no/2027-grong-grong/files/2026/08/3f15bf4ce6c3_False_Stor_cd62e03c-04ae-44df-beb7-378d949d92c7.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/5045-9838/\n\nKontaktpersoner\nHarald Rossetnes\nE-post: harald.rossetnes@grong.kommune.no\n\nJohanna Kjerstina Seem\nTelefon: 91790267\nE-post: johanna.kjerstina.seem@grong.kommune.no\n\nKari Annette Sivertsen\nTelefon: 99313561\nE-post: kari.annette.sivertsen@grong.kommune.no\n\nPåmeldingsfrist – delta: 10.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 10.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-grong-grong",
@@ -913,7 +967,7 @@
       "calendars": [
         "vestland"
       ],
-      "description": "Frist for å melde seg på bak scenen til UKM Bjørnafjorden 2027.\nPåmeldingsfrist: 15.02.2027 kl. 23:59 (norsk tid).\n\nUKM Bjørnafjorden 2027\n\nlørdag 20. februar kl. 15:00 - 18:00\n\nOshaugen 2\n\nBjørnafjorden\n\nUKM Bjørnafjorden 2027 Vi jobbar mot å arrangere ung kulturfestival 20. februar i Os aktiv. Dette er ein minifestival der ungdommar er med både på, bak og rundt scenen. Du kan delta med musikk, kunst, film, dikt, dans, styling, sjonglering og alt det mellom himmel og jord som ungdom driver med. Hva driver du med? Kom og bli med!\n\nMeir informasjon kjem etter kvart.\n\nhttps://delta.ukm.no/ukmid/pamelding/4624-10032/\n\nKontaktpersoner\nGrete Byrkjeland\nTelefon: 94853607\nE-post: Gby@bjornafjorden.kommune.no\n\nMagnus Godøy\nTelefon: 90015801\nE-post: magnus.godoy08@gmail.com\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-bjornafjorden-bjornafjorden",
+      "description": "Frist for å melde seg på bak scenen til UKM Bjørnafjorden 2027.\nPåmeldingsfrist: 15.02.2027 kl. 23:59 (norsk tid).\n\nUKM Bjørnafjorden 2027\n\nlørdag 20. februar kl. 15:00 - 18:00\n\nOshaugen 2\n\nBjørnafjorden\n\nUKM Bjørnafjorden 2027 Vi jobbar mot å arrangere ung kulturfestival 20. februar i Os aktiv. Dette er ein minifestival der ungdommar er med både på, bak og rundt scenen. Du kan delta med musikk, kunst, film, dikt, dans, styling, sjonglering og alt det mellom himmel og jord som ungdom driver med. Hva driver du med? Kom og bli med!\n\nMeir informasjon kjem etter kvart.\n\nUKM Bjørnafjorden 2027: https://sys.ukm.no/2027-bjornafjorden-bjornafjorden/files/2026/12/Magnus_Karina_MarteGronnHage_260622_02-1800x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4624-10032/\n\nKontaktpersoner\nGrete Byrkjeland\nTelefon: 94853607\nE-post: Gby@bjornafjorden.kommune.no\n\nMagnus Godøy\nTelefon: 90015801\nE-post: magnus.godoy08@gmail.com\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/2027-bjornafjorden-bjornafjorden/files/2026/12/Magnus_Karina_MarteGronnHage_260622_02-1200x800.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-bjornafjorden-bjornafjorden",
       "end": null,
       "expires": "2027-02-20T18:00:00+01:00",
       "id": "10032-bak-scenen-frist",
@@ -931,14 +985,14 @@
       "calendars": [
         "innlandet"
       ],
-      "description": "Frist for å melde seg på bak scenen til UKM Gjøvikregionen.\nPåmeldingsfrist: 01.12.2026 kl. 23:59 (norsk tid).\n\nUKM Gjøvikregionen\n\nlørdag 20. februar kl. 15:00 - 17:00\n\nØstre Toten Kulturhus\n\nSøndre Land, Gjøvik, Vestre Toten, Østre Toten\n\nEr du kreativ? Da er UKM for deg! 🎤🎨📸🎬 20. februar fyller vi Østre Toten kulturhus med musikk, dans, kunst, foto, film og andre kreative uttrykk. På UKM får du vise fram talentet ditt, møte andre kreative ungdommer og oppleve en dag fylt med energi, fellesskap og inspirasjon. UKM handler ikke om å være best. Det handler om å tørre å vise hvem du er og det du liker å drive med. Enten du vil stå på scenen, vise fram noe du har laget eller jobbe bak kulissene for å skape det beste arrangementet, er det plass til deg. Meld deg på i dag!\n\nUKM Gjøvikregionen: https://sys.ukm.no/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten/files/2026/10/UKM-3.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3447-9851/\n\nKontaktpersoner\nHege Øversveen\nTelefon: 45407778\nE-post: hege.oversveen@ototen.no\n\nLinda Victoria Røise\nTelefon: 99760990\nE-post: linda.victoria.roise@gjovik.kommune.no\n\nNina Vedal\nTelefon: 90041362\nE-post: nina.vedal@vestre-toten.kommune.no\n\nSolfrid Eriksen\nTelefon: 92287117\nE-post: wenchesolfridnilsson.eriksen@sondre-land.kommune.no\n\nPåmelding – Gjøvik: https://delta.ukm.no/ukmid/pamelding/3407-9851/\nPåmelding – Vestre Toten: https://delta.ukm.no/ukmid/pamelding/3443-9851/\nPåmelding – Østre Toten: https://delta.ukm.no/ukmid/pamelding/3442-9851/\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten",
+      "description": "Frist for å melde seg på bak scenen til UKM Gjøvikregionen.\nPåmeldingsfrist: 01.01.2027 kl. 23:59 (norsk tid).\n\nUKM Gjøvikregionen\n\nlørdag 20. februar kl. 15:00 - 17:00\n\nØstre Toten Kulturhus\n\nSøndre Land, Gjøvik, Vestre Toten, Østre Toten\n\nEr du kreativ? Da er UKM for deg! 🎤🎨📸🎬 20. februar fyller vi Østre Toten kulturhus med musikk, dans, kunst, foto, film og andre kreative uttrykk. På UKM får du vise fram talentet ditt, møte andre kreative ungdommer og oppleve en dag fylt med energi, fellesskap og inspirasjon. UKM handler ikke om å være best. Det handler om å tørre å vise hvem du er og det du liker å drive med. Enten du vil stå på scenen, vise fram noe du har laget eller jobbe bak kulissene for å skape det beste arrangementet, er det plass til deg. Meld deg på i dag!\n\nUKM Gjøvikregionen: https://sys.ukm.no/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten/files/2026/10/UKM-3.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3447-9851/\n\nKontaktpersoner\nHege Øversveen\nTelefon: 45407778\nE-post: hege.oversveen@ototen.no\n\nLinda Victoria Røise\nTelefon: 99760990\nE-post: linda.victoria.roise@gjovik.kommune.no\n\nNina Vedal\nTelefon: 90041362\nE-post: nina.vedal@vestre-toten.kommune.no\n\nSolfrid Eriksen\nTelefon: 92287117\nE-post: wenchesolfridnilsson.eriksen@sondre-land.kommune.no\n\nPåmelding – Gjøvik: https://delta.ukm.no/ukmid/pamelding/3407-9851/\nPåmelding – Vestre Toten: https://delta.ukm.no/ukmid/pamelding/3443-9851/\nPåmelding – Østre Toten: https://delta.ukm.no/ukmid/pamelding/3442-9851/\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten",
       "end": null,
       "expires": "2027-02-20T17:00:00+01:00",
       "id": "9851-bak-scenen-frist",
       "kind": "backstage_deadline",
       "location": "Østre Toten Kulturhus, Søndre Land, Gjøvik, Vestre Toten",
       "parent_uid": "ukm-arrangement-9851@ukm-kalendere",
-      "start": "2026-12-01T23:59:00+01:00",
+      "start": "2027-01-01T23:59:00+01:00",
       "status": "CONFIRMED",
       "title": "Påmeldingsfrist bak scenen – UKM Gjøvikregionen",
       "uid": "ukm-bak-scenen-frist-9851@ukm-kalendere",
@@ -1379,6 +1433,24 @@
     {
       "all_day": false,
       "calendars": [
+        "trondelag"
+      ],
+      "description": "Frist for å melde seg på bak scenen til Lierne, Namsskogan og Raarvihke - Røyrvik.\nPåmeldingsfrist: 02.03.2027 kl. 23:59 (norsk tid).\n\nLierne, Namsskogan og Raarvihke - Røyrvik\n\nlørdag 6. mars kl. 18:00 - 22:00\n\nLierne, Namsskogan, Raarvihke - Røyrvik\n\nhttps://delta.ukm.no/ukmid/pamelding/5042-10083/\n\nKontaktpersoner\nInger Karine Støvik Aagård\nTelefon: 95029332\nE-post: inger.karine.aagard@lierne.kommune.no\n\nMagnhill Gaarder Dahl\nTelefon: 47608393\nE-post: Magnhill.dahl@royrvik.kommune.no\n\nPåmelding – Namsskogan: https://delta.ukm.no/ukmid/pamelding/5044-10083/\nPåmelding – Raarvihke - Røyrvik: https://delta.ukm.no/ukmid/pamelding/5043-10083/\nPåmeldingsfrist – delta: 02.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 02.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik",
+      "end": null,
+      "expires": "2027-03-06T22:00:00+01:00",
+      "id": "10083-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Lierne, Namsskogan, Raarvihke - Røyrvik",
+      "parent_uid": "ukm-arrangement-10083@ukm-kalendere",
+      "start": "2027-03-02T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Lierne, Namsskogan og Raarvihke - Røyrvik",
+      "uid": "ukm-bak-scenen-frist-10083@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik"
+    },
+    {
+      "all_day": false,
+      "calendars": [
         "telemark"
       ],
       "description": "Frist for å melde seg på bak scenen til UKM BAMBLE.\nPåmeldingsfrist: 31.01.2027 kl. 23:59 (norsk tid).\n\nUKM BAMBLE\n\nlørdag 6. mars kl. 18:00 - 21:00\n\nBamble Ungdomsskole\n\nBamble\n\nMeld deg på UKM!\n\nScene, dans, litteratur, teater, musikk, kunst, hobby, mat, gaming, film, foto, rigg, arrangør.\n\nVis fram på scene eller lerret eller still ut det du ønsker. Møt andre ungdommer som driver med det samme. Meld dere også på gratis kurs/workshops som vil komme. Deltagere kan gå videre til fylkesmøsntringen og videre derfra til den nasjonale UKM-festivalen.\n\nUKM Bamble skjer på 2_etg fritidsklubb på Bamble kultur- og ungdomsskole lør. 6. mars. Arrangeres av Fritidsklubbene i Bamble, Klubbstyret, UKM Bamble, Sal & Scene, Milton\\'s Live, Lilleaasen Lysrigg, m.fl.\n\nAlder: 13-20 år\n\nUKM BAMBLE: https://sys.ukm.no/2027-bamble-ukmbamble/files/2026/09/traktor-1200x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4012-9893/\n\nKontaktpersoner\nElisabeth Andrea Stormoen\nTelefon: 98422582\nE-post: elisabeth.andrea.stormoen@bamble.kommune.no\n\nKristian Grennes\nTelefon: 40413100\nE-post: kristian.grennes@bamble.kommune.no\n\nPåmeldingsfrist – delta: 07.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 31.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-bamble-ukmbamble",
@@ -1435,14 +1507,14 @@
       "calendars": [
         "trondelag"
       ],
-      "description": "Frist for å melde seg på bak scenen til UKM Lokalfestival Jøa 2027.\nPåmeldingsfrist: 12.02.2027 kl. 23:59 (norsk tid).\n\nUKM Lokalfestival Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:00\n\nDunavegen 550\n\nNamsos\n\nPÅMELDINGEN ER ÅPEN!\nSøndag 7. mars 2027 braker det løs, med UKM lokalfestival på Jøa!\n\nVi trenger innslag til scenen, til utstillingen og konferansierer.\nØnsker du å hjelpe til med rigging, lyd- og lys, eller å filme/fotografere kan du melde deg på med det også.\n\nLa oss vise hva barna og ungdommen på Jøa har å by på, og meld deg på nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10021/\n\nKontaktpersoner\nGuri Tranås\nTelefon: 91777604\nE-post: guri.tranas@mnsk.no\n\nPåmeldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 12.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027",
+      "description": "Frist for å melde seg på bak scenen til UKM Lokalfestival Jøa 2027.\nPåmeldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nUKM Lokalfestival Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:00\n\nDunavegen 550\n\nNamsos\n\nPÅMELDINGEN ER ÅPEN!\nSøndag 7. mars 2027 braker det løs, med UKM lokalfestival på Jøa!\n\nVi trenger innslag til scenen, til utstillingen og konferansierer.\nØnsker du å hjelpe til med rigging, lyd- og lys, eller å filme/fotografere kan du melde deg på med det også.\n\nLa oss vise hva barna og ungdommen på Jøa har å by på, og meld deg på nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10021/\n\nKontaktpersoner\nGuri Tranås\nTelefon: 91777604\nE-post: guri.tranas@mnsk.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027",
       "end": null,
       "expires": "2027-03-07T16:00:00+01:00",
       "id": "10021-bak-scenen-frist",
       "kind": "backstage_deadline",
       "location": "Dunavegen 550, Namsos",
       "parent_uid": "ukm-arrangement-10021@ukm-kalendere",
-      "start": "2027-02-12T23:59:00+01:00",
+      "start": "2027-03-01T23:59:00+01:00",
       "status": "CONFIRMED",
       "title": "Påmeldingsfrist bak scenen – UKM Lokalfestival Jøa 2027",
       "uid": "ukm-bak-scenen-frist-10021@ukm-kalendere",
@@ -1453,7 +1525,7 @@
       "calendars": [
         "vestland"
       ],
-      "description": "Frist for å melde seg på bak scenen til UKM Bremanger 2027.\nPåmeldingsfrist: 26.02.2027 kl. 23:59 (norsk tid).\n\nUKM Bremanger 2027\n\nsøndag 7. mars kl. 16:00 - 21:00\n\nDavik oppvekst Davik skule\n\nBremanger\n\nUKM Bremanger 2027: https://sys.ukm.no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-17-18-1800x1013.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4648-10034/\n\nKontaktpersoner\nGard Nødset\nTelefon: 95426347\nE-post: gard.nodset@bremanger.kommune.no\n\nNorvall Klungreseter\nTelefon: 91658547\nE-post: Norvall.klungreseter@bremanger.kommune.no\n\nRaimund Hoclas\nTelefon: 46883779\nE-post: Raimund.hoclas@bremanger.kommune.no\n\nPåmeldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 26.02.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-17-18-1200x675.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger",
+      "description": "Frist for å melde seg på bak scenen til UKM Bremanger 2027.\nPåmeldingsfrist: 26.02.2027 kl. 23:59 (norsk tid).\n\nUKM Bremanger 2027\n\nsøndag 7. mars kl. 16:00 - 21:00\n\nDavik oppvekst Davik skule\n\nBremanger\n\nVelkomen til UKM Bremanger 2027!\n\nDenne gongen går arrangementet av stabelen på Davik søndag 7. mars.\n\nKven kan delta?\nAll ungdom i Bremanger mellom 10 og 20 år.\n\nKva kan ein delta med?\n\n* Alt som kan visast fram på ein scene, deriblant musikk, dans, teater, stand-up, filmframsyning og mykje meir. Det er berre kreativiteten som sett grenser.\n\n* Alt som kan stillast ut, til dømes fotografi, maleri, skulpturar, teikningar, tekstil, gatekunst og mykje, mykje meir. Også her er det berre kreativiteten som sett grenser.\n\n* Bak kulissane: Ein treng ikkje nødvendigvis vere på scena for å vere med, ein kan vere med som scenetekniker eller i lyd- og lysavdelinga og få sjå korleis dei jobbar under arrangementet, ein kan vere med som arrangør og få vere med å lage innhald til sosiale media, og ikkje minst kan ein melde seg på som konferansier og vere den som limar heile framsyninga i hop.\n\nVi oppfordrar alle som driv med noko tøft om å melde seg på og sette av dagen 7. mars. Vi gler oss!\n\nUKM Bremanger 2027: https://sys.ukm.no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-17-18-1200x675.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4648-10034/\n\nKontaktpersoner\nGard Nødset\nTelefon: 95426347\nE-post: gard.nodset@bremanger.kommune.no\n\nNorvall Klungreseter\nTelefon: 91658547\nE-post: Norvall.klungreseter@bremanger.kommune.no\n\nRaimund Hoclas\nTelefon: 46883779\nE-post: Raimund.hoclas@bremanger.kommune.no\n\nPåmeldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 26.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger",
       "end": null,
       "expires": "2027-03-07T21:00:00+01:00",
       "id": "10034-bak-scenen-frist",
@@ -1759,7 +1831,7 @@
       "calendars": [
         "troms"
       ],
-      "description": "Frist for å melde seg på bak scenen til UKM Balsfjord 2027!.\nPåmeldingsfrist: 28.02.2027 kl. 23:59 (norsk tid).\n\nUKM Balsfjord 2027!\n\nlørdag 13. mars kl. 15:00 - 20:00\n\nStorsteinnes skole\n\nBalsfjord\n\nHei du! Tidlig ute? Det like vi!\nPåmelding åpner i desember!\n\nKontaktpersoner\nBlanka Cysarczyk\nTelefon: 46224697\nE-post: blankacys@gmail.com\n\nPåmeldingsfrist – delta: 06.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 28.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-balsfjord-ukmbalsfjord2027",
+      "description": "Frist for å melde seg på bak scenen til UKM Balsfjord 2027!.\nPåmeldingsfrist: 28.02.2027 kl. 23:59 (norsk tid).\n\nUKM Balsfjord 2027!\n\nlørdag 13. mars kl. 15:00 - 20:00\n\nStorsteinnes skole\n\nBalsfjord\n\nHar du lyst til å vise fram det du er god på, prøve noe nytt eller bare oppleve noe gøy sammen med andre ungdommer? UKM er stedet! Her får du muligheten til å vise hvem du er, møte nye folk og stå på en scene hvis du vil.\n\nAlle mellom 10 og 20 år! Du trenger ikke være proff eller ha masse erfaring. Det viktigste er at du har lyst til å være med.\n\nSynger du, danser, tegner, spiller, lager film, hekler eller har en helt annen kreativ hobby? Alt er mulig! UKM handler om å tørre å prøve og dele det du liker. Meld deg på!\n\nVil du være med bak kulissene og sørge for at arrangementet blir skikkelig bra? Som ung arrangør får du være med å bestemme, planlegge og gjennomføre UKM. Du får nye erfaringer, møter folk og blir en del av et skikkelig bra team! Meld deg på som arrangør!\n\nhttps://delta.ukm.no/ukmid/pamelding/5532-9804/\n\nKontaktpersoner\nBlanka Cysarczyk\nTelefon: 46224697\nE-post: blankacys@gmail.com\n\nPåmeldingsfrist – delta: 06.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 28.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-balsfjord-ukmbalsfjord2027",
       "end": null,
       "expires": "2027-03-13T20:00:00+01:00",
       "id": "9804-bak-scenen-frist",
@@ -3083,7 +3155,7 @@
         "calendars": [
           "innlandet"
         ],
-        "description": "Dans og dokumentar: Ta plass i eige liv\n\nlørdag 5. desember kl. 12:00 - 17:00\n\nVang\n\nHar du lyst til å danse eller vere med i ein dokumentar om ungdomslivet i Vang? Då håpar vi du kjem på workshop! 🎬\n\n📅 Laurdag 5. desember kl. 12.00–17.00\n📍 Vangshallen\n\nVi prøver ut dans med koreografen vår, Celine, og snakkar om kva de har lyst til å vise og fortelje om ungdomslivet i Vang. Du kan vere med på dans, bidra i dokumentaren eller prøve begge delar.\n\nDet blir mat og god stemning! Ta gjerne med ein ven.\n\nDans og dokumentar: Ta plass i eige liv: https://sys.ukm.no/2026-vang-vang/files/2026/12/ovreEikerDansekompani_martinDavidsenEgeland_20260622-1200x960.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3454-10042/\n\nKontaktpersoner\nYvonne Mæland\nTelefon: 48226659\nE-post: Yvonne.Meland@vang.kommune.no\n\nPåmeldingsfrist – delta: 01.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-vang-vang",
+        "description": "Dans og dokumentar: Ta plass i eige liv\n\nlørdag 5. desember kl. 12:00 - 17:00\n\nVang\n\nHar du lyst til å danse eller vere med i ein dokumentar om ungdomslivet i Vang? Då håpar vi du kjem på workshop! 🎬\n\n📅 Laurdag 5. desember kl. 12.00–17.00\n📍 Vangshallen\n\nVi prøver ut dans med koreografen vår, Celine, og snakkar om kva de har lyst til å vise og fortelje om ungdomslivet i Vang. Du kan vere med på dans, bidra i dokumentaren eller prøve begge delar.\n\nDet blir mat og god stemning! Ta gjerne med ein ven.\n\nDans og dokumentar: Ta plass i eige liv: https://sys.ukm.no/2026-vang-vang/files/2026/12/ovreEikerDansekompani_martinDavidsenEgeland_20260622-1200x960.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3454-10042/\n\nKontaktpersoner\nYvonne Mæland\nTelefon: 48226659\nE-post: Yvonne.Meland@vang.kommune.no\n\nPåmeldingsfrist – delta: 04.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-vang-vang",
         "end": "2026-12-05T17:00:00+01:00",
         "expires": "2026-12-05T17:00:00+01:00",
         "id": "10042",
@@ -3132,9 +3204,9 @@
             "type": "kommune"
           }
         ],
-        "paameldingsfrist_1": 1796169540,
+        "paameldingsfrist_1": 1796428740,
         "paameldingsfrist_1_date": {
-          "date": "2026-12-01 23:59:00.000000",
+          "date": "2026-12-04 23:59:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
@@ -4871,6 +4943,94 @@
         "calendars": [
           "trondelag"
         ],
+        "description": "UKM Stjørdal 2027 // Biblioteket/Carbon\n\nmandag 1. februar kl. 17:00 - 22:00\n\nStjørdal\n\nÅpning i bibliotekamfiet og kunstutstilling på Carbon\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10087/\n\nKontaktpersoner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hammer.saetnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: Frode.Aune@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post: ragbei@stjordal.kommune.no\n\nPåmeldingsfrist – delta: 25.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 25.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027biblioteketcarbon",
+        "end": "2027-02-01T22:00:00+01:00",
+        "expires": "2027-02-01T22:00:00+01:00",
+        "id": "10087",
+        "location": ", Stjørdal",
+        "start": "2027-02-01T17:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "UKM Stjørdal 2027 // Biblioteket/Carbon",
+        "uid": "ukm-arrangement-10087@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027biblioteketcarbon"
+      },
+      "page": {
+        "displayed_times": [
+          "17:00",
+          "22:00"
+        ],
+        "text": "UKM Stjørdal 2027 // Biblioteket/Carbon\n\nmandag 1. februar kl. 17:00 - 22:00\n\nStjørdal\n\nÅpning i bibliotekamfiet og kunstutstilling på Carbon\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10087/\n\nKontaktpersoner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hammer.saetnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: Frode.Aune@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post: ragbei@stjordal.kommune.no",
+        "title": "UKM Stjørdal 2027 // Biblioteket/Carbon"
+      },
+      "raw": {
+        "beskrivelse": "Åpning i bibliotekamfiet og kunstutstilling på Carbon",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 50,
+          "kommuner": {
+            "id": null
+          },
+          "link": "trondelag",
+          "navn": "Trøndelag - Trööndelage",
+          "nettverk_omrade": null
+        },
+        "id": 10087,
+        "kommuner": [
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5035,
+            "navn": "Stjørdal",
+            "path": "/stjordal/"
+          }
+        ],
+        "navn": "UKM Stjørdal 2027 // Biblioteket/Carbon",
+        "paamelding_lenker": [
+          {
+            "id": 5035,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5035-10087/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1800921540,
+        "paameldingsfrist_1_date": {
+          "date": "2027-01-25 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1800921540,
+        "paameldingsfrist_2_date": {
+          "date": "2027-01-25 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-stjordal-ukmstjordal2027biblioteketcarbon",
+        "start": 1801501200,
+        "start_date": {
+          "date": "2027-02-01 17:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "",
+        "stop": 1801519200,
+        "stop_date": {
+          "date": "2027-02-01 22:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-stjordal-ukmstjordal2027biblioteketcarbon/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
+          "trondelag"
+        ],
         "description": "Ørland kunstutstilling\n\ntirsdag 2. februar kl. 17:00 - 17:30\n\nBjugn Kulturhus\n\nØrland\n\nhttps://delta.ukm.no/ukmid/pamelding/5057-9855/\n\nKontaktpersoner\nJannicke Olden\nTelefon: 48187869\nE-post: Jannicke.olden@bjugn.kommune.no\n\nPåmeldingsfrist – delta: 22.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 22.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-orland-orlandkunst",
         "end": "2027-02-02T17:30:00+01:00",
         "expires": "2027-02-02T17:30:00+01:00",
@@ -4950,6 +5110,94 @@
         },
         "type": "kommune",
         "url": "https://sys.ukm.no/2027-orland-orlandkunst/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
+          "trondelag"
+        ],
+        "description": "UKM Stjørdal 2027 // Vektersalen\n\ntirsdag 2. februar kl. 18:00 - 22:00\n\nStjørdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10086/\n\nKontaktpersoner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hammer.saetnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: Frode.Aune@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post: ragbei@stjordal.kommune.no\n\nPåmeldingsfrist – delta: 25.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 25.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027vektersalen",
+        "end": "2027-02-02T22:00:00+01:00",
+        "expires": "2027-02-02T22:00:00+01:00",
+        "id": "10086",
+        "location": ", Stjørdal",
+        "start": "2027-02-02T18:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "UKM Stjørdal 2027 // Vektersalen",
+        "uid": "ukm-arrangement-10086@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027vektersalen"
+      },
+      "page": {
+        "displayed_times": [
+          "18:00",
+          "22:00"
+        ],
+        "text": "UKM Stjørdal 2027 // Vektersalen\n\ntirsdag 2. februar kl. 18:00 - 22:00\n\nStjørdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10086/\n\nKontaktpersoner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hammer.saetnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: Frode.Aune@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post: ragbei@stjordal.kommune.no",
+        "title": "UKM Stjørdal 2027 // Vektersalen"
+      },
+      "raw": {
+        "beskrivelse": "",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 50,
+          "kommuner": {
+            "id": null
+          },
+          "link": "trondelag",
+          "navn": "Trøndelag - Trööndelage",
+          "nettverk_omrade": null
+        },
+        "id": 10086,
+        "kommuner": [
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5035,
+            "navn": "Stjørdal",
+            "path": "/stjordal/"
+          }
+        ],
+        "navn": "UKM Stjørdal 2027 // Vektersalen",
+        "paamelding_lenker": [
+          {
+            "id": 5035,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5035-10086/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1800921540,
+        "paameldingsfrist_1_date": {
+          "date": "2027-01-25 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1800921540,
+        "paameldingsfrist_2_date": {
+          "date": "2027-01-25 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-stjordal-ukmstjordal2027vektersalen",
+        "start": 1801591200,
+        "start_date": {
+          "date": "2027-02-02 18:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "",
+        "stop": 1801605600,
+        "stop_date": {
+          "date": "2027-02-02 22:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-stjordal-ukmstjordal2027vektersalen/",
         "utvidet_gui": false
       }
     },
@@ -5126,6 +5374,94 @@
         },
         "type": "kommune",
         "url": "https://sys.ukm.no/2027-ovreeiker-jazzimproforblaseremedpetterantonnass/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
+          "trondelag"
+        ],
+        "description": "UKM Stjørdal 2027 // Stjørdal kirke\n\nonsdag 3. februar kl. 18:00 - 22:00\n\nStjørdal kirke\n\nStjørdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10085/\n\nKontaktpersoner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hammer.saetnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: Frode.Aune@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post: ragbei@stjordal.kommune.no\n\nPåmeldingsfrist – delta: 22.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-stjordal-ukmstjordalkimenkirke",
+        "end": "2027-02-03T22:00:00+01:00",
+        "expires": "2027-02-03T22:00:00+01:00",
+        "id": "10085",
+        "location": "Stjørdal kirke",
+        "start": "2027-02-03T18:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "UKM Stjørdal 2027 // Stjørdal kirke",
+        "uid": "ukm-arrangement-10085@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordalkimenkirke"
+      },
+      "page": {
+        "displayed_times": [
+          "18:00",
+          "22:00"
+        ],
+        "text": "UKM Stjørdal 2027 // Stjørdal kirke\n\nonsdag 3. februar kl. 18:00 - 22:00\n\nStjørdal kirke\n\nStjørdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5035-10085/\n\nKontaktpersoner\nAndrea Hammer Sætnan\nTelefon: 40727114\nE-post: andrea.hammer.saetnan@stjordal.kommune.no\n\nFrode Aune\nTelefon: 91726723\nE-post: Frode.Aune@stjordal.kommune.no\n\nRagne Beitland\nTelefon: 93873755\nE-post: ragbei@stjordal.kommune.no",
+        "title": "UKM Stjørdal 2027 // Stjørdal kirke"
+      },
+      "raw": {
+        "beskrivelse": "",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 50,
+          "kommuner": {
+            "id": null
+          },
+          "link": "trondelag",
+          "navn": "Trøndelag - Trööndelage",
+          "nettverk_omrade": null
+        },
+        "id": 10085,
+        "kommuner": [
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5035,
+            "navn": "Stjørdal",
+            "path": "/stjordal/"
+          }
+        ],
+        "navn": "UKM Stjørdal 2027 // Stjørdal kirke",
+        "paamelding_lenker": [
+          {
+            "id": 5035,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5035-10085/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1800662340,
+        "paameldingsfrist_1_date": {
+          "date": "2027-01-22 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1803340740,
+        "paameldingsfrist_2_date": {
+          "date": "2027-02-22 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-stjordal-ukmstjordalkimenkirke",
+        "start": 1801677600,
+        "start_date": {
+          "date": "2027-02-03 18:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "Stjørdal kirke",
+        "stop": 1801692000,
+        "stop_date": {
+          "date": "2027-02-03 22:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-stjordal-ukmstjordalkimenkirke/",
         "utvidet_gui": false
       }
     },
@@ -7295,6 +7631,106 @@
       "event": {
         "all_day": false,
         "calendars": [
+          "agder"
+        ],
+        "description": "UKM Vennesla og Iveland\n\nlørdag 13. februar kl. 18:00 - 21:00\n\nVennesla Kulturhus\n\nVennesla, Iveland\n\nVelkommen til UKM 13. februar kl. 18.00 på Vennesla kulturhus!\n✨ Bli med som deltaker eller arrangør, skap minner, møt andre kreative ungdommer og opplev den unike UKM-stemningen!\n\nHar du lyst til å stå på eller bak scenen, vise fram noe du har laget eller dele det du brenner for med andre? Da er UKM stedet for deg!\n\nUKM (Ung Kultur Møtes) er ungdommens egen kulturfestival og møteplass. Hvert år fylles Vennesla kulturhus med talent, kreativitet, energi og nye opplevelser når ungdom fra Vennesla og Iveland overtar scenen.\n\nDu kan melde deg på med nesten hva som helst innen kultur: musikk, dans, teater, film, foto, kunst, litteratur, gaming, cosplay, standup, trylling eller noe helt annet. Enten du opptrer alene eller sammen med venner, vil vi gjerne se det du holder på med! Vi ønsker også unge arrangører med som lyd- og lysteknikere, vertskap, produsenter og scenearbeidere!\n\nLokalfestivalen er åpen for alle fra 10 år og oppover.\n\nVi gleder oss til en kveld fylt med stjernestøv, skaperglede og masse fantastisk ungdomskultur!\nDet er gratis å delta i UKM.\n\nArrangører: Vennesla ungdomsklubb (VAK), Moonlight og Enhet for kultur.\n\nUKM Vennesla og Iveland: https://sys.ukm.no/2027-iveland-venneslaukmivelandogvennesla/files/2026/12/Kopi-av-Stedsnavn-med-Logo-1200x799.png\n\nhttps://delta.ukm.no/ukmid/pamelding/4223-10082/\n\nKontaktpersoner\nAndreas Høiaas\nTelefon: 97716491\nE-post: andreas.hoiaas@ttas.no\n\nCaroline Dubland Andersen\nTelefon: 41781714\n\nFinn Terje Uberg\nTelefon: 90117842\nE-post: fub@iveland.kommune.no\n\nHisham Touil\nTelefon: 41437915\nE-post: hisham.touil@vennesla.kommune.no\n\nLiisa Kristiina Tuomaala\nTelefon: 92636729\nE-post: liisa.kristiina.tuomaala@vennesla.kommune.no\n\nSiv Kristiansen\nTelefon: 90506861\nE-post: sivkmoy@gmail.com\n\nSvein Arne Carlsen\nTelefon: 48365056\nE-post: sac2703@gmail.com\n\nPåmelding – Iveland: https://delta.ukm.no/ukmid/pamelding/4218-10082/\nPåmeldingsfrist – delta: 24.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 04.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla",
+        "end": "2027-02-13T21:00:00+01:00",
+        "expires": "2027-02-13T21:00:00+01:00",
+        "id": "10082",
+        "location": "Vennesla Kulturhus, Iveland",
+        "start": "2027-02-13T18:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "UKM Vennesla og Iveland",
+        "uid": "ukm-arrangement-10082@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla"
+      },
+      "page": {
+        "displayed_times": [
+          "18:00",
+          "21:00"
+        ],
+        "text": "UKM Vennesla og Iveland\n\nlørdag 13. februar kl. 18:00 - 21:00\n\nVennesla Kulturhus\n\nVennesla, Iveland\n\nVelkommen til UKM 13. februar kl. 18.00 på Vennesla kulturhus!\n✨ Bli med som deltaker eller arrangør, skap minner, møt andre kreative ungdommer og opplev den unike UKM-stemningen!\n\nHar du lyst til å stå på eller bak scenen, vise fram noe du har laget eller dele det du brenner for med andre? Da er UKM stedet for deg!\n\nUKM (Ung Kultur Møtes) er ungdommens egen kulturfestival og møteplass. Hvert år fylles Vennesla kulturhus med talent, kreativitet, energi og nye opplevelser når ungdom fra Vennesla og Iveland overtar scenen.\n\nDu kan melde deg på med nesten hva som helst innen kultur: musikk, dans, teater, film, foto, kunst, litteratur, gaming, cosplay, standup, trylling eller noe helt annet. Enten du opptrer alene eller sammen med venner, vil vi gjerne se det du holder på med! Vi ønsker også unge arrangører med som lyd- og lysteknikere, vertskap, produsenter og scenearbeidere!\n\nLokalfestivalen er åpen for alle fra 10 år og oppover.\n\nVi gleder oss til en kveld fylt med stjernestøv, skaperglede og masse fantastisk ungdomskultur!\nDet er gratis å delta i UKM.\n\nArrangører: Vennesla ungdomsklubb (VAK), Moonlight og Enhet for kultur.\n\nUKM Vennesla og Iveland: https://sys.ukm.no/2027-iveland-venneslaukmivelandogvennesla/files/2026/12/Kopi-av-Stedsnavn-med-Logo-1200x799.png\n\nhttps://delta.ukm.no/ukmid/pamelding/4223-10082/\n\nKontaktpersoner\nAndreas Høiaas\nTelefon: 97716491\nE-post: andreas.hoiaas@ttas.no\n\nCaroline Dubland Andersen\nTelefon: 41781714\n\nFinn Terje Uberg\nTelefon: 90117842\nE-post: fub@iveland.kommune.no\n\nHisham Touil\nTelefon: 41437915\nE-post: hisham.touil@vennesla.kommune.no\n\nLiisa Kristiina Tuomaala\nTelefon: 92636729\nE-post: liisa.kristiina.tuomaala@vennesla.kommune.no\n\nSiv Kristiansen\nTelefon: 90506861\nE-post: sivkmoy@gmail.com\n\nSvein Arne Carlsen\nTelefon: 48365056\nE-post: sac2703@gmail.com",
+        "title": "UKM Vennesla og Iveland"
+      },
+      "raw": {
+        "beskrivelse": "Velkommen til UKM 13. februar kl. 18.00 på Vennesla kulturhus! \r\n✨ Bli med som deltaker eller arrangør, skap minner, møt andre kreative ungdommer og opplev den unike UKM-stemningen!\r\n\r\nHar du lyst til å stå på eller bak scenen, vise fram noe du har laget eller dele det du brenner for med andre? Da er UKM stedet for deg!\r\n\r\nUKM (Ung Kultur Møtes) er ungdommens egen kulturfestival og møteplass. Hvert år fylles Vennesla kulturhus med talent, kreativitet, energi og nye opplevelser når ungdom fra Vennesla og Iveland overtar scenen. \r\n\r\nDu kan melde deg på med nesten hva som helst innen kultur: musikk, dans, teater, film, foto, kunst, litteratur, gaming, cosplay, standup, trylling eller noe helt annet. Enten du opptrer alene eller sammen med venner, vil vi gjerne se det du holder på med! Vi ønsker også unge arrangører med som lyd- og lysteknikere, vertskap, produsenter og scenearbeidere!\r\n\r\nLokalfestivalen er åpen for alle fra 10 år og oppover.\r\n\r\nVi gleder oss til en kveld fylt med stjernestøv, skaperglede og masse fantastisk ungdomskultur!\r\nDet er gratis å delta i UKM.\r\n\r\nArrangører: Vennesla ungdomsklubb (VAK), Moonlight og Enhet for kultur.",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 42,
+          "kommuner": {
+            "id": null
+          },
+          "link": "agder",
+          "navn": "Agder",
+          "nettverk_omrade": null
+        },
+        "id": 10082,
+        "kommuner": [
+          {
+            "fylke_id": 42,
+            "fylke_navn": "Agder",
+            "id": 4223,
+            "navn": "Vennesla",
+            "path": "/vennesla/"
+          },
+          {
+            "fylke_id": 42,
+            "fylke_navn": "Agder",
+            "id": 4218,
+            "navn": "Iveland",
+            "path": "/iveland/"
+          }
+        ],
+        "navn": "UKM Vennesla og Iveland",
+        "paamelding_lenker": [
+          {
+            "id": 4223,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/4223-10082/",
+            "type": "kommune"
+          },
+          {
+            "id": 4218,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/4218-10082/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1800835140,
+        "paameldingsfrist_1_date": {
+          "date": "2027-01-24 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1799107140,
+        "paameldingsfrist_2_date": {
+          "date": "2027-01-04 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-iveland-venneslaukmivelandogvennesla",
+        "start": 1802541600,
+        "start_date": {
+          "date": "2027-02-13 18:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "Vennesla Kulturhus",
+        "stop": 1802552400,
+        "stop_date": {
+          "date": "2027-02-13 21:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-iveland-venneslaukmivelandogvennesla/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
           "trondelag"
         ],
         "description": "UKM Grong\n\nlørdag 13. februar kl. 18:00 - 20:00\n\nKulturhuset Kuben - Grong\n\nGrong\n\nUKM Grong: https://sys.ukm.no/2027-grong-grong/files/2026/08/3f15bf4ce6c3_False_Stor_cd62e03c-04ae-44df-beb7-378d949d92c7.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/5045-9838/\n\nKontaktpersoner\nHarald Rossetnes\nE-post: harald.rossetnes@grong.kommune.no\n\nJohanna Kjerstina Seem\nTelefon: 91790267\nE-post: johanna.kjerstina.seem@grong.kommune.no\n\nKari Annette Sivertsen\nTelefon: 99313561\nE-post: kari.annette.sivertsen@grong.kommune.no\n\nPåmeldingsfrist – delta: 10.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 10.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-grong-grong",
@@ -8149,7 +8585,7 @@
         "calendars": [
           "vestland"
         ],
-        "description": "UKM Bjørnafjorden 2027\n\nlørdag 20. februar kl. 15:00 - 18:00\n\nOshaugen 2\n\nBjørnafjorden\n\nUKM Bjørnafjorden 2027 Vi jobbar mot å arrangere ung kulturfestival 20. februar i Os aktiv. Dette er ein minifestival der ungdommar er med både på, bak og rundt scenen. Du kan delta med musikk, kunst, film, dikt, dans, styling, sjonglering og alt det mellom himmel og jord som ungdom driver med. Hva driver du med? Kom og bli med!\n\nMeir informasjon kjem etter kvart.\n\nhttps://delta.ukm.no/ukmid/pamelding/4624-10032/\n\nKontaktpersoner\nGrete Byrkjeland\nTelefon: 94853607\nE-post: Gby@bjornafjorden.kommune.no\n\nMagnus Godøy\nTelefon: 90015801\nE-post: magnus.godoy08@gmail.com\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-bjornafjorden-bjornafjorden",
+        "description": "UKM Bjørnafjorden 2027\n\nlørdag 20. februar kl. 15:00 - 18:00\n\nOshaugen 2\n\nBjørnafjorden\n\nUKM Bjørnafjorden 2027 Vi jobbar mot å arrangere ung kulturfestival 20. februar i Os aktiv. Dette er ein minifestival der ungdommar er med både på, bak og rundt scenen. Du kan delta med musikk, kunst, film, dikt, dans, styling, sjonglering og alt det mellom himmel og jord som ungdom driver med. Hva driver du med? Kom og bli med!\n\nMeir informasjon kjem etter kvart.\n\nUKM Bjørnafjorden 2027: https://sys.ukm.no/2027-bjornafjorden-bjornafjorden/files/2026/12/Magnus_Karina_MarteGronnHage_260622_02-1800x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4624-10032/\n\nKontaktpersoner\nGrete Byrkjeland\nTelefon: 94853607\nE-post: Gby@bjornafjorden.kommune.no\n\nMagnus Godøy\nTelefon: 90015801\nE-post: magnus.godoy08@gmail.com\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/2027-bjornafjorden-bjornafjorden/files/2026/12/Magnus_Karina_MarteGronnHage_260622_02-1200x800.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-bjornafjorden-bjornafjorden",
         "end": "2027-02-20T18:00:00+01:00",
         "expires": "2027-02-20T18:00:00+01:00",
         "id": "10032",
@@ -8165,7 +8601,7 @@
           "15:00",
           "18:00"
         ],
-        "text": "UKM Bjørnafjorden 2027\n\nlørdag 20. februar kl. 15:00 - 18:00\n\nOshaugen 2\n\nBjørnafjorden\n\nUKM Bjørnafjorden 2027 Vi jobbar mot å arrangere ung kulturfestival 20. februar i Os aktiv. Dette er ein minifestival der ungdommar er med både på, bak og rundt scenen. Du kan delta med musikk, kunst, film, dikt, dans, styling, sjonglering og alt det mellom himmel og jord som ungdom driver med. Hva driver du med? Kom og bli med!\n\nMeir informasjon kjem etter kvart.\n\nhttps://delta.ukm.no/ukmid/pamelding/4624-10032/\n\nKontaktpersoner\nGrete Byrkjeland\nTelefon: 94853607\nE-post: Gby@bjornafjorden.kommune.no\n\nMagnus Godøy\nTelefon: 90015801\nE-post: magnus.godoy08@gmail.com",
+        "text": "UKM Bjørnafjorden 2027\n\nlørdag 20. februar kl. 15:00 - 18:00\n\nOshaugen 2\n\nBjørnafjorden\n\nUKM Bjørnafjorden 2027 Vi jobbar mot å arrangere ung kulturfestival 20. februar i Os aktiv. Dette er ein minifestival der ungdommar er med både på, bak og rundt scenen. Du kan delta med musikk, kunst, film, dikt, dans, styling, sjonglering og alt det mellom himmel og jord som ungdom driver med. Hva driver du med? Kom og bli med!\n\nMeir informasjon kjem etter kvart.\n\nUKM Bjørnafjorden 2027: https://sys.ukm.no/2027-bjornafjorden-bjornafjorden/files/2026/12/Magnus_Karina_MarteGronnHage_260622_02-1800x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4624-10032/\n\nKontaktpersoner\nGrete Byrkjeland\nTelefon: 94853607\nE-post: Gby@bjornafjorden.kommune.no\n\nMagnus Godøy\nTelefon: 90015801\nE-post: magnus.godoy08@gmail.com",
         "title": "UKM Bjørnafjorden 2027"
       },
       "raw": {
@@ -8237,7 +8673,7 @@
         "calendars": [
           "innlandet"
         ],
-        "description": "UKM Gjøvikregionen\n\nlørdag 20. februar kl. 15:00 - 17:00\n\nØstre Toten Kulturhus\n\nSøndre Land, Gjøvik, Vestre Toten, Østre Toten\n\nEr du kreativ? Da er UKM for deg! 🎤🎨📸🎬 20. februar fyller vi Østre Toten kulturhus med musikk, dans, kunst, foto, film og andre kreative uttrykk. På UKM får du vise fram talentet ditt, møte andre kreative ungdommer og oppleve en dag fylt med energi, fellesskap og inspirasjon. UKM handler ikke om å være best. Det handler om å tørre å vise hvem du er og det du liker å drive med. Enten du vil stå på scenen, vise fram noe du har laget eller jobbe bak kulissene for å skape det beste arrangementet, er det plass til deg. Meld deg på i dag!\n\nUKM Gjøvikregionen: https://sys.ukm.no/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten/files/2026/10/UKM-3.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3447-9851/\n\nKontaktpersoner\nHege Øversveen\nTelefon: 45407778\nE-post: hege.oversveen@ototen.no\n\nLinda Victoria Røise\nTelefon: 99760990\nE-post: linda.victoria.roise@gjovik.kommune.no\n\nNina Vedal\nTelefon: 90041362\nE-post: nina.vedal@vestre-toten.kommune.no\n\nSolfrid Eriksen\nTelefon: 92287117\nE-post: wenchesolfridnilsson.eriksen@sondre-land.kommune.no\n\nPåmelding – Gjøvik: https://delta.ukm.no/ukmid/pamelding/3407-9851/\nPåmelding – Vestre Toten: https://delta.ukm.no/ukmid/pamelding/3443-9851/\nPåmelding – Østre Toten: https://delta.ukm.no/ukmid/pamelding/3442-9851/\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten",
+        "description": "UKM Gjøvikregionen\n\nlørdag 20. februar kl. 15:00 - 17:00\n\nØstre Toten Kulturhus\n\nSøndre Land, Gjøvik, Vestre Toten, Østre Toten\n\nEr du kreativ? Da er UKM for deg! 🎤🎨📸🎬 20. februar fyller vi Østre Toten kulturhus med musikk, dans, kunst, foto, film og andre kreative uttrykk. På UKM får du vise fram talentet ditt, møte andre kreative ungdommer og oppleve en dag fylt med energi, fellesskap og inspirasjon. UKM handler ikke om å være best. Det handler om å tørre å vise hvem du er og det du liker å drive med. Enten du vil stå på scenen, vise fram noe du har laget eller jobbe bak kulissene for å skape det beste arrangementet, er det plass til deg. Meld deg på i dag!\n\nUKM Gjøvikregionen: https://sys.ukm.no/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten/files/2026/10/UKM-3.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3447-9851/\n\nKontaktpersoner\nHege Øversveen\nTelefon: 45407778\nE-post: hege.oversveen@ototen.no\n\nLinda Victoria Røise\nTelefon: 99760990\nE-post: linda.victoria.roise@gjovik.kommune.no\n\nNina Vedal\nTelefon: 90041362\nE-post: nina.vedal@vestre-toten.kommune.no\n\nSolfrid Eriksen\nTelefon: 92287117\nE-post: wenchesolfridnilsson.eriksen@sondre-land.kommune.no\n\nPåmelding – Gjøvik: https://delta.ukm.no/ukmid/pamelding/3407-9851/\nPåmelding – Vestre Toten: https://delta.ukm.no/ukmid/pamelding/3443-9851/\nPåmelding – Østre Toten: https://delta.ukm.no/ukmid/pamelding/3442-9851/\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten",
         "end": "2027-02-20T17:00:00+01:00",
         "expires": "2027-02-20T17:00:00+01:00",
         "id": "9851",
@@ -8328,9 +8764,9 @@
           "timezone": "UTC",
           "timezone_type": 3
         },
-        "paameldingsfrist_2": 1796169540,
+        "paameldingsfrist_2": 1798847940,
         "paameldingsfrist_2_date": {
-          "date": "2026-12-01 23:59:00.000000",
+          "date": "2027-01-01 23:59:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
@@ -10575,6 +11011,118 @@
       "event": {
         "all_day": false,
         "calendars": [
+          "trondelag"
+        ],
+        "description": "Lierne, Namsskogan og Raarvihke - Røyrvik\n\nlørdag 6. mars kl. 18:00 - 22:00\n\nLierne, Namsskogan, Raarvihke - Røyrvik\n\nhttps://delta.ukm.no/ukmid/pamelding/5042-10083/\n\nKontaktpersoner\nInger Karine Støvik Aagård\nTelefon: 95029332\nE-post: inger.karine.aagard@lierne.kommune.no\n\nMagnhill Gaarder Dahl\nTelefon: 47608393\nE-post: Magnhill.dahl@royrvik.kommune.no\n\nPåmelding – Namsskogan: https://delta.ukm.no/ukmid/pamelding/5044-10083/\nPåmelding – Raarvihke - Røyrvik: https://delta.ukm.no/ukmid/pamelding/5043-10083/\nPåmeldingsfrist – delta: 02.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 02.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik",
+        "end": "2027-03-06T22:00:00+01:00",
+        "expires": "2027-03-06T22:00:00+01:00",
+        "id": "10083",
+        "location": ", Lierne, Namsskogan, Raarvihke - Røyrvik",
+        "start": "2027-03-06T18:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "Lierne, Namsskogan og Raarvihke - Røyrvik",
+        "uid": "ukm-arrangement-10083@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik"
+      },
+      "page": {
+        "displayed_times": [
+          "18:00",
+          "22:00"
+        ],
+        "text": "Lierne, Namsskogan og Raarvihke - Røyrvik\n\nlørdag 6. mars kl. 18:00 - 22:00\n\nLierne, Namsskogan, Raarvihke - Røyrvik\n\nhttps://delta.ukm.no/ukmid/pamelding/5042-10083/\n\nKontaktpersoner\nInger Karine Støvik Aagård\nTelefon: 95029332\nE-post: inger.karine.aagard@lierne.kommune.no\n\nMagnhill Gaarder Dahl\nTelefon: 47608393\nE-post: Magnhill.dahl@royrvik.kommune.no",
+        "title": "Lierne, Namsskogan og Raarvihke - Røyrvik"
+      },
+      "raw": {
+        "beskrivelse": "",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 50,
+          "kommuner": {
+            "id": null
+          },
+          "link": "trondelag",
+          "navn": "Trøndelag - Trööndelage",
+          "nettverk_omrade": null
+        },
+        "id": 10083,
+        "kommuner": [
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5042,
+            "navn": "Lierne",
+            "path": "/lierne/"
+          },
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5044,
+            "navn": "Namsskogan",
+            "path": "/namsskogan/"
+          },
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5043,
+            "navn": "Raarvihke - Røyrvik",
+            "path": "/raarvihke-royrvik/"
+          }
+        ],
+        "navn": "Lierne, Namsskogan og Raarvihke - Røyrvik",
+        "paamelding_lenker": [
+          {
+            "id": 5042,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5042-10083/",
+            "type": "kommune"
+          },
+          {
+            "id": 5044,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5044-10083/",
+            "type": "kommune"
+          },
+          {
+            "id": 5043,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5043-10083/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1804031940,
+        "paameldingsfrist_1_date": {
+          "date": "2027-03-02 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1804031940,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-02 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik",
+        "start": 1804356000,
+        "start_date": {
+          "date": "2027-03-06 18:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "",
+        "stop": 1804370400,
+        "stop_date": {
+          "date": "2027-03-06 22:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
           "telemark"
         ],
         "description": "UKM BAMBLE\n\nlørdag 6. mars kl. 18:00 - 21:00\n\nBamble Ungdomsskole\n\nBamble\n\nMeld deg på UKM!\n\nScene, dans, litteratur, teater, musikk, kunst, hobby, mat, gaming, film, foto, rigg, arrangør.\n\nVis fram på scene eller lerret eller still ut det du ønsker. Møt andre ungdommer som driver med det samme. Meld dere også på gratis kurs/workshops som vil komme. Deltagere kan gå videre til fylkesmøsntringen og videre derfra til den nasjonale UKM-festivalen.\n\nUKM Bamble skjer på 2_etg fritidsklubb på Bamble kultur- og ungdomsskole lør. 6. mars. Arrangeres av Fritidsklubbene i Bamble, Klubbstyret, UKM Bamble, Sal & Scene, Milton\\'s Live, Lilleaasen Lysrigg, m.fl.\n\nAlder: 13-20 år\n\nUKM BAMBLE: https://sys.ukm.no/2027-bamble-ukmbamble/files/2026/09/traktor-1200x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4012-9893/\n\nKontaktpersoner\nElisabeth Andrea Stormoen\nTelefon: 98422582\nE-post: elisabeth.andrea.stormoen@bamble.kommune.no\n\nKristian Grennes\nTelefon: 40413100\nE-post: kristian.grennes@bamble.kommune.no\n\nPåmeldingsfrist – delta: 07.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 31.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-bamble-ukmbamble",
@@ -10899,7 +11447,7 @@
         "calendars": [
           "trondelag"
         ],
-        "description": "UKM Lokalfestival Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:00\n\nDunavegen 550\n\nNamsos\n\nPÅMELDINGEN ER ÅPEN!\nSøndag 7. mars 2027 braker det løs, med UKM lokalfestival på Jøa!\n\nVi trenger innslag til scenen, til utstillingen og konferansierer.\nØnsker du å hjelpe til med rigging, lyd- og lys, eller å filme/fotografere kan du melde deg på med det også.\n\nLa oss vise hva barna og ungdommen på Jøa har å by på, og meld deg på nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10021/\n\nKontaktpersoner\nGuri Tranås\nTelefon: 91777604\nE-post: guri.tranas@mnsk.no\n\nPåmeldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 12.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027",
+        "description": "UKM Lokalfestival Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:00\n\nDunavegen 550\n\nNamsos\n\nPÅMELDINGEN ER ÅPEN!\nSøndag 7. mars 2027 braker det løs, med UKM lokalfestival på Jøa!\n\nVi trenger innslag til scenen, til utstillingen og konferansierer.\nØnsker du å hjelpe til med rigging, lyd- og lys, eller å filme/fotografere kan du melde deg på med det også.\n\nLa oss vise hva barna og ungdommen på Jøa har å by på, og meld deg på nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10021/\n\nKontaktpersoner\nGuri Tranås\nTelefon: 91777604\nE-post: guri.tranas@mnsk.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027",
         "end": "2027-03-07T16:00:00+01:00",
         "expires": "2027-03-07T16:00:00+01:00",
         "id": "10021",
@@ -10950,15 +11498,15 @@
             "type": "kommune"
           }
         ],
-        "paameldingsfrist_1": 1803686340,
+        "paameldingsfrist_1": 1803945540,
         "paameldingsfrist_1_date": {
-          "date": "2027-02-26 23:59:00.000000",
+          "date": "2027-03-01 23:59:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
-        "paameldingsfrist_2": 1802476740,
+        "paameldingsfrist_2": 1803945540,
         "paameldingsfrist_2_date": {
-          "date": "2027-02-12 23:59:00.000000",
+          "date": "2027-03-01 23:59:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
@@ -10987,7 +11535,7 @@
         "calendars": [
           "vestland"
         ],
-        "description": "UKM Bremanger 2027\n\nsøndag 7. mars kl. 16:00 - 21:00\n\nDavik oppvekst Davik skule\n\nBremanger\n\nUKM Bremanger 2027: https://sys.ukm.no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-17-18-1800x1013.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4648-10034/\n\nKontaktpersoner\nGard Nødset\nTelefon: 95426347\nE-post: gard.nodset@bremanger.kommune.no\n\nNorvall Klungreseter\nTelefon: 91658547\nE-post: Norvall.klungreseter@bremanger.kommune.no\n\nRaimund Hoclas\nTelefon: 46883779\nE-post: Raimund.hoclas@bremanger.kommune.no\n\nPåmeldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 26.02.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-17-18-1200x675.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger",
+        "description": "UKM Bremanger 2027\n\nsøndag 7. mars kl. 16:00 - 21:00\n\nDavik oppvekst Davik skule\n\nBremanger\n\nVelkomen til UKM Bremanger 2027!\n\nDenne gongen går arrangementet av stabelen på Davik søndag 7. mars.\n\nKven kan delta?\nAll ungdom i Bremanger mellom 10 og 20 år.\n\nKva kan ein delta med?\n\n* Alt som kan visast fram på ein scene, deriblant musikk, dans, teater, stand-up, filmframsyning og mykje meir. Det er berre kreativiteten som sett grenser.\n\n* Alt som kan stillast ut, til dømes fotografi, maleri, skulpturar, teikningar, tekstil, gatekunst og mykje, mykje meir. Også her er det berre kreativiteten som sett grenser.\n\n* Bak kulissane: Ein treng ikkje nødvendigvis vere på scena for å vere med, ein kan vere med som scenetekniker eller i lyd- og lysavdelinga og få sjå korleis dei jobbar under arrangementet, ein kan vere med som arrangør og få vere med å lage innhald til sosiale media, og ikkje minst kan ein melde seg på som konferansier og vere den som limar heile framsyninga i hop.\n\nVi oppfordrar alle som driv med noko tøft om å melde seg på og sette av dagen 7. mars. Vi gler oss!\n\nUKM Bremanger 2027: https://sys.ukm.no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-17-18-1200x675.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4648-10034/\n\nKontaktpersoner\nGard Nødset\nTelefon: 95426347\nE-post: gard.nodset@bremanger.kommune.no\n\nNorvall Klungreseter\nTelefon: 91658547\nE-post: Norvall.klungreseter@bremanger.kommune.no\n\nRaimund Hoclas\nTelefon: 46883779\nE-post: Raimund.hoclas@bremanger.kommune.no\n\nPåmeldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 26.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger",
         "end": "2027-03-07T21:00:00+01:00",
         "expires": "2027-03-07T21:00:00+01:00",
         "id": "10034",
@@ -11003,11 +11551,11 @@
           "16:00",
           "21:00"
         ],
-        "text": "UKM Bremanger 2027\n\nsøndag 7. mars kl. 16:00 - 21:00\n\nDavik oppvekst Davik skule\n\nBremanger\n\nUKM Bremanger 2027: https://sys.ukm.no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-17-18-1800x1013.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4648-10034/\n\nKontaktpersoner\nGard Nødset\nTelefon: 95426347\nE-post: gard.nodset@bremanger.kommune.no\n\nNorvall Klungreseter\nTelefon: 91658547\nE-post: Norvall.klungreseter@bremanger.kommune.no\n\nRaimund Hoclas\nTelefon: 46883779\nE-post: Raimund.hoclas@bremanger.kommune.no",
+        "text": "UKM Bremanger 2027\n\nsøndag 7. mars kl. 16:00 - 21:00\n\nDavik oppvekst Davik skule\n\nBremanger\n\nVelkomen til UKM Bremanger 2027!\n\nDenne gongen går arrangementet av stabelen på Davik søndag 7. mars.\n\nKven kan delta?\nAll ungdom i Bremanger mellom 10 og 20 år.\n\nKva kan ein delta med?\n\n* Alt som kan visast fram på ein scene, deriblant musikk, dans, teater, stand-up, filmframsyning og mykje meir. Det er berre kreativiteten som sett grenser.\n\n* Alt som kan stillast ut, til dømes fotografi, maleri, skulpturar, teikningar, tekstil, gatekunst og mykje, mykje meir. Også her er det berre kreativiteten som sett grenser.\n\n* Bak kulissane: Ein treng ikkje nødvendigvis vere på scena for å vere med, ein kan vere med som scenetekniker eller i lyd- og lysavdelinga og få sjå korleis dei jobbar under arrangementet, ein kan vere med som arrangør og få vere med å lage innhald til sosiale media, og ikkje minst kan ein melde seg på som konferansier og vere den som limar heile framsyninga i hop.\n\nVi oppfordrar alle som driv med noko tøft om å melde seg på og sette av dagen 7. mars. Vi gler oss!\n\nUKM Bremanger 2027: https://sys.ukm.no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-17-18-1200x675.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4648-10034/\n\nKontaktpersoner\nGard Nødset\nTelefon: 95426347\nE-post: gard.nodset@bremanger.kommune.no\n\nNorvall Klungreseter\nTelefon: 91658547\nE-post: Norvall.klungreseter@bremanger.kommune.no\n\nRaimund Hoclas\nTelefon: 46883779\nE-post: Raimund.hoclas@bremanger.kommune.no",
         "title": "UKM Bremanger 2027"
       },
       "raw": {
-        "beskrivelse": "",
+        "beskrivelse": "Velkomen til UKM Bremanger 2027!  \r\n\r\nDenne gongen går arrangementet av stabelen på Davik søndag 7. mars.  \r\n\r\nKven kan delta? \r\nAll ungdom i Bremanger mellom 10 og 20 år. \r\n\r\nKva kan ein delta med? \r\n\r\n * Alt som kan visast fram på ein scene, deriblant musikk, dans, teater, stand-up, filmframsyning og mykje meir. Det er berre kreativiteten som sett grenser.  \r\n\r\n * Alt som kan stillast ut, til dømes fotografi, maleri, skulpturar, teikningar, tekstil, gatekunst og mykje, mykje meir. Også her er det berre kreativiteten som sett grenser.  \r\n\r\n * Bak kulissane: Ein treng ikkje nødvendigvis vere på scena for å vere med, ein kan vere med som scenetekniker eller i lyd- og lysavdelinga og få sjå korleis dei jobbar under arrangementet, ein kan vere med som arrangør og få vere med å lage innhald til sosiale media, og ikkje minst kan ein melde seg på som konferansier og vere den som limar heile framsyninga i hop.  \r\n\r\nVi oppfordrar alle som driv med noko tøft om å melde seg på og sette av dagen 7. mars. Vi gler oss!",
         "fylke": {
           "active": true,
           "attributes": null,
@@ -12613,7 +13161,7 @@
         "calendars": [
           "troms"
         ],
-        "description": "UKM Balsfjord 2027!\n\nlørdag 13. mars kl. 15:00 - 20:00\n\nStorsteinnes skole\n\nBalsfjord\n\nHei du! Tidlig ute? Det like vi!\nPåmelding åpner i desember!\n\nKontaktpersoner\nBlanka Cysarczyk\nTelefon: 46224697\nE-post: blankacys@gmail.com\n\nPåmeldingsfrist – delta: 06.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 28.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-balsfjord-ukmbalsfjord2027",
+        "description": "UKM Balsfjord 2027!\n\nlørdag 13. mars kl. 15:00 - 20:00\n\nStorsteinnes skole\n\nBalsfjord\n\nHar du lyst til å vise fram det du er god på, prøve noe nytt eller bare oppleve noe gøy sammen med andre ungdommer? UKM er stedet! Her får du muligheten til å vise hvem du er, møte nye folk og stå på en scene hvis du vil.\n\nAlle mellom 10 og 20 år! Du trenger ikke være proff eller ha masse erfaring. Det viktigste er at du har lyst til å være med.\n\nSynger du, danser, tegner, spiller, lager film, hekler eller har en helt annen kreativ hobby? Alt er mulig! UKM handler om å tørre å prøve og dele det du liker. Meld deg på!\n\nVil du være med bak kulissene og sørge for at arrangementet blir skikkelig bra? Som ung arrangør får du være med å bestemme, planlegge og gjennomføre UKM. Du får nye erfaringer, møter folk og blir en del av et skikkelig bra team! Meld deg på som arrangør!\n\nhttps://delta.ukm.no/ukmid/pamelding/5532-9804/\n\nKontaktpersoner\nBlanka Cysarczyk\nTelefon: 46224697\nE-post: blankacys@gmail.com\n\nPåmeldingsfrist – delta: 06.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 28.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-balsfjord-ukmbalsfjord2027",
         "end": "2027-03-13T20:00:00+01:00",
         "expires": "2027-03-13T20:00:00+01:00",
         "id": "9804",
@@ -12629,11 +13177,11 @@
           "15:00",
           "20:00"
         ],
-        "text": "UKM Balsfjord 2027!\n\nlørdag 13. mars kl. 15:00 - 20:00\n\nStorsteinnes skole\n\nBalsfjord\n\nHei du! Tidlig ute? Det like vi!\nPåmelding åpner i desember!\n\nKontaktpersoner\nBlanka Cysarczyk\nTelefon: 46224697\nE-post: blankacys@gmail.com",
+        "text": "UKM Balsfjord 2027!\n\nlørdag 13. mars kl. 15:00 - 20:00\n\nStorsteinnes skole\n\nBalsfjord\n\nHar du lyst til å vise fram det du er god på, prøve noe nytt eller bare oppleve noe gøy sammen med andre ungdommer? UKM er stedet! Her får du muligheten til å vise hvem du er, møte nye folk og stå på en scene hvis du vil.\n\nAlle mellom 10 og 20 år! Du trenger ikke være proff eller ha masse erfaring. Det viktigste er at du har lyst til å være med.\n\nSynger du, danser, tegner, spiller, lager film, hekler eller har en helt annen kreativ hobby? Alt er mulig! UKM handler om å tørre å prøve og dele det du liker. Meld deg på!\n\nVil du være med bak kulissene og sørge for at arrangementet blir skikkelig bra? Som ung arrangør får du være med å bestemme, planlegge og gjennomføre UKM. Du får nye erfaringer, møter folk og blir en del av et skikkelig bra team! Meld deg på som arrangør!\n\nhttps://delta.ukm.no/ukmid/pamelding/5532-9804/\n\nKontaktpersoner\nBlanka Cysarczyk\nTelefon: 46224697\nE-post: blankacys@gmail.com",
         "title": "UKM Balsfjord 2027!"
       },
       "raw": {
-        "beskrivelse": "Hei du! Tidlig ute? Det like vi! \r\nPåmelding åpner i desember!",
+        "beskrivelse": "Har du lyst til å vise fram det du er god på, prøve noe nytt eller bare oppleve noe gøy sammen med andre ungdommer? UKM er stedet! Her får du muligheten til å vise hvem du er, møte nye folk og stå på en scene hvis du vil.\r\n\r\nAlle mellom 10 og 20 år! Du trenger ikke være proff eller ha masse erfaring. Det viktigste er at du har lyst til å være med.\r\n\r\nSynger du, danser, tegner, spiller, lager film, hekler eller har en helt annen kreativ hobby? Alt er mulig! UKM handler om å tørre å prøve og dele det du liker. Meld deg på!\r\n\r\nVil du være med bak kulissene og sørge for at arrangementet blir skikkelig bra? Som ung arrangør får du være med å bestemme, planlegge og gjennomføre UKM. Du får nye erfaringer, møter folk og blir en del av et skikkelig bra team! Meld deg på som arrangør!",
         "fylke": {
           "active": true,
           "attributes": null,
@@ -12657,7 +13205,13 @@
           }
         ],
         "navn": "UKM Balsfjord 2027!",
-        "paamelding_lenker": [],
+        "paamelding_lenker": [
+          {
+            "id": 5532,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5532-9804/",
+            "type": "kommune"
+          }
+        ],
         "paameldingsfrist_1": 1804377540,
         "paameldingsfrist_1_date": {
           "date": "2027-03-06 23:59:00.000000",
@@ -16751,5 +17305,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-01T22:47:34.153796+00:00"
+  "generated_at": "2026-12-03T03:56:55.058531+00:00"
 }

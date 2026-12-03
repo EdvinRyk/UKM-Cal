@@ -635,10 +635,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10032@ukm-kalendere
-DTSTAMP:20261121T051351Z
+DTSTAMP:20261203T035655Z
 CREATED:20261113T051739Z
-LAST-MODIFIED:20261121T051351Z
-SEQUENCE:2
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:3
 DTSTART:20270215T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – UKM Bjørnafjorden 2027
 DESCRIPTION:Frist for å melde seg på bak scenen til UKM Bjørnafjorden 20
@@ -649,12 +649,16 @@ DESCRIPTION:Frist for å melde seg på bak scenen til UKM Bjørnafjorden 20
   med både på\, bak og rundt scenen. Du kan delta med musikk\, kunst\, fi
  lm\, dikt\, dans\, styling\, sjonglering og alt det mellom himmel og jord 
  som ungdom driver med. Hva driver du med? Kom og bli med!\n\nMeir informas
- jon kjem etter kvart.\n\nhttps://delta.ukm.no/ukmid/pamelding/4624-10032/\
- n\nKontaktpersoner\nGrete Byrkjeland\nTelefon: 94853607\nE-post: Gby@bjorn
- afjorden.kommune.no\n\nMagnus Godøy\nTelefon: 90015801\nE-post: magnus.go
- doy08@gmail.com\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåme
- ldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsside: 
- https://www.ukm.no/arrangement/2027-bjornafjorden-bjornafjorden
+ jon kjem etter kvart.\n\nUKM Bjørnafjorden 2027: https://sys.ukm.no/2027-
+ bjornafjorden-bjornafjorden/files/2026/12/Magnus_Karina_MarteGronnHage_260
+ 622_02-1800x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4624-10032/\n
+ \nKontaktpersoner\nGrete Byrkjeland\nTelefon: 94853607\nE-post: Gby@bjorna
+ fjorden.kommune.no\n\nMagnus Godøy\nTelefon: 90015801\nE-post: magnus.god
+ oy08@gmail.com\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåmel
+ dingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsbilde: 
+ https://sys.ukm.no/2027-bjornafjorden-bjornafjorden/files/2026/12/Magnus_K
+ arina_MarteGronnHage_260622_02-1200x800.jpg\nArrangementsside: https://www
+ .ukm.no/arrangement/2027-bjornafjorden-bjornafjorden
 LOCATION:Oshaugen 2\, Bjørnafjorden
 URL:https://www.ukm.no/arrangement/2027-bjornafjorden-bjornafjorden
 STATUS:CONFIRMED
@@ -737,10 +741,10 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10046@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10032@ukm-kalendere
-DTSTAMP:20261121T051351Z
+DTSTAMP:20261203T035655Z
 CREATED:20261113T051739Z
-LAST-MODIFIED:20261121T051351Z
-SEQUENCE:2
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:3
 DTSTART:20270220T140000Z
 DTEND:20270220T170000Z
 SUMMARY:UKM Bjørnafjorden 2027
@@ -750,13 +754,17 @@ DESCRIPTION:UKM Bjørnafjorden 2027\n\nlørdag 20. februar kl. 15:00 - 18:0
  festival der ungdommar er med både på\, bak og rundt scenen. Du kan delt
  a med musikk\, kunst\, film\, dikt\, dans\, styling\, sjonglering og alt d
  et mellom himmel og jord som ungdom driver med. Hva driver du med? Kom og 
- bli med!\n\nMeir informasjon kjem etter kvart.\n\nhttps://delta.ukm.no/ukm
- id/pamelding/4624-10032/\n\nKontaktpersoner\nGrete Byrkjeland\nTelefon: 94
- 853607\nE-post: Gby@bjornafjorden.kommune.no\n\nMagnus Godøy\nTelefon: 90
- 015801\nE-post: magnus.godoy08@gmail.com\n\nPåmeldingsfrist – delta: 15
- .02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 
- 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-bjornafjorden
- -bjornafjorden
+ bli med!\n\nMeir informasjon kjem etter kvart.\n\nUKM Bjørnafjorden 2027:
+  https://sys.ukm.no/2027-bjornafjorden-bjornafjorden/files/2026/12/Magnus_
+ Karina_MarteGronnHage_260622_02-1800x1200.jpg\n\nhttps://delta.ukm.no/ukmi
+ d/pamelding/4624-10032/\n\nKontaktpersoner\nGrete Byrkjeland\nTelefon: 948
+ 53607\nE-post: Gby@bjornafjorden.kommune.no\n\nMagnus Godøy\nTelefon: 900
+ 15801\nE-post: magnus.godoy08@gmail.com\n\nPåmeldingsfrist – delta: 15.
+ 02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 2
+ 3:59\nArrangementsbilde: https://sys.ukm.no/2027-bjornafjorden-bjornafjord
+ en/files/2026/12/Magnus_Karina_MarteGronnHage_260622_02-1200x800.jpg\nArra
+ ngementsside: https://www.ukm.no/arrangement/2027-bjornafjorden-bjornafjor
+ den
 LOCATION:Oshaugen 2\, Bjørnafjorden
 URL:https://www.ukm.no/arrangement/2027-bjornafjorden-bjornafjorden
 STATUS:CONFIRMED
@@ -849,26 +857,38 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9969@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10034@ukm-kalendere
-DTSTAMP:20261125T052713Z
+DTSTAMP:20261203T035655Z
 CREATED:20261113T051739Z
-LAST-MODIFIED:20261125T052713Z
-SEQUENCE:1
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:2
 DTSTART:20270226T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – UKM Bremanger 2027
 DESCRIPTION:Frist for å melde seg på bak scenen til UKM Bremanger 2027.\n
  Påmeldingsfrist: 26.02.2027 kl. 23:59 (norsk tid).\n\nUKM Bremanger 2027\
  n\nsøndag 7. mars kl. 16:00 - 21:00\n\nDavik oppvekst Davik skule\n\nBrem
- anger\n\nUKM Bremanger 2027: https://sys.ukm.no/2027-bremanger-ukmbremange
- r/files/2026/11/Bilde-01.03.2026-17-17-18-1800x1013.jpg\n\nhttps://delta.u
- km.no/ukmid/pamelding/4648-10034/\n\nKontaktpersoner\nGard Nødset\nTelefo
- n: 95426347\nE-post: gard.nodset@bremanger.kommune.no\n\nNorvall Klungrese
- ter\nTelefon: 91658547\nE-post: Norvall.klungreseter@bremanger.kommune.no\
- n\nRaimund Hoclas\nTelefon: 46883779\nE-post: Raimund.hoclas@bremanger.kom
- mune.no\n\nPåmeldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmeldingsfr
- ist – bidra bak scenen: 26.02.2027 kl. 23:59\nArrangementsbilde: https:/
- /sys.ukm.no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-
- 17-18-1200x675.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-
- bremanger-ukmbremanger
+ anger\n\nVelkomen til UKM Bremanger 2027!\n\nDenne gongen går arrangement
+ et av stabelen på Davik søndag 7. mars.\n\nKven kan delta?\nAll ungdom i
+  Bremanger mellom 10 og 20 år.\n\nKva kan ein delta med?\n\n* Alt som kan
+  visast fram på ein scene\, deriblant musikk\, dans\, teater\, stand-up\,
+  filmframsyning og mykje meir. Det er berre kreativiteten som sett grenser
+ .\n\n* Alt som kan stillast ut\, til dømes fotografi\, maleri\, skulptura
+ r\, teikningar\, tekstil\, gatekunst og mykje\, mykje meir. Også her er d
+ et berre kreativiteten som sett grenser.\n\n* Bak kulissane: Ein treng ikk
+ je nødvendigvis vere på scena for å vere med\, ein kan vere med som sce
+ netekniker eller i lyd- og lysavdelinga og få sjå korleis dei jobbar und
+ er arrangementet\, ein kan vere med som arrangør og få vere med å lage 
+ innhald til sosiale media\, og ikkje minst kan ein melde seg på som konfe
+ ransier og vere den som limar heile framsyninga i hop.\n\nVi oppfordrar al
+ le som driv med noko tøft om å melde seg på og sette av dagen 7. mars. 
+ Vi gler oss!\n\nUKM Bremanger 2027: https://sys.ukm.no/2027-bremanger-ukmb
+ remanger/files/2026/11/Bilde-01.03.2026-17-17-18-1200x675.jpg\n\nhttps://d
+ elta.ukm.no/ukmid/pamelding/4648-10034/\n\nKontaktpersoner\nGard Nødset\n
+ Telefon: 95426347\nE-post: gard.nodset@bremanger.kommune.no\n\nNorvall Klu
+ ngreseter\nTelefon: 91658547\nE-post: Norvall.klungreseter@bremanger.kommu
+ ne.no\n\nRaimund Hoclas\nTelefon: 46883779\nE-post: Raimund.hoclas@bremang
+ er.kommune.no\n\nPåmeldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmeld
+ ingsfrist – bidra bak scenen: 26.02.2027 kl. 23:59\nArrangementsside: ht
+ tps://www.ukm.no/arrangement/2027-bremanger-ukmbremanger
 LOCATION:Davik oppvekst Davik skule\, Bremanger
 URL:https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger
 STATUS:CONFIRMED
@@ -969,25 +989,38 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10034@ukm-kalendere
-DTSTAMP:20261125T052713Z
+DTSTAMP:20261203T035655Z
 CREATED:20261113T051739Z
-LAST-MODIFIED:20261125T052713Z
-SEQUENCE:1
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:2
 DTSTART:20270307T150000Z
 DTEND:20270307T200000Z
 SUMMARY:UKM Bremanger 2027
 DESCRIPTION:UKM Bremanger 2027\n\nsøndag 7. mars kl. 16:00 - 21:00\n\nDavi
- k oppvekst Davik skule\n\nBremanger\n\nUKM Bremanger 2027: https://sys.ukm
- .no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-17-18-18
- 00x1013.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4648-10034/\n\nKontakt
- personer\nGard Nødset\nTelefon: 95426347\nE-post: gard.nodset@bremanger.k
- ommune.no\n\nNorvall Klungreseter\nTelefon: 91658547\nE-post: Norvall.klun
- greseter@bremanger.kommune.no\n\nRaimund Hoclas\nTelefon: 46883779\nE-post
- : Raimund.hoclas@bremanger.kommune.no\n\nPåmeldingsfrist – delta: 26.02
- .2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 26.02.2027 kl. 23:
- 59\nArrangementsbilde: https://sys.ukm.no/2027-bremanger-ukmbremanger/file
- s/2026/11/Bilde-01.03.2026-17-17-18-1200x675.jpg\nArrangementsside: https:
- //www.ukm.no/arrangement/2027-bremanger-ukmbremanger
+ k oppvekst Davik skule\n\nBremanger\n\nVelkomen til UKM Bremanger 2027!\n\
+ nDenne gongen går arrangementet av stabelen på Davik søndag 7. mars.\n\
+ nKven kan delta?\nAll ungdom i Bremanger mellom 10 og 20 år.\n\nKva kan e
+ in delta med?\n\n* Alt som kan visast fram på ein scene\, deriblant musik
+ k\, dans\, teater\, stand-up\, filmframsyning og mykje meir. Det er berre 
+ kreativiteten som sett grenser.\n\n* Alt som kan stillast ut\, til dømes 
+ fotografi\, maleri\, skulpturar\, teikningar\, tekstil\, gatekunst og mykj
+ e\, mykje meir. Også her er det berre kreativiteten som sett grenser.\n\n
+ * Bak kulissane: Ein treng ikkje nødvendigvis vere på scena for å vere 
+ med\, ein kan vere med som scenetekniker eller i lyd- og lysavdelinga og f
+ å sjå korleis dei jobbar under arrangementet\, ein kan vere med som arra
+ ngør og få vere med å lage innhald til sosiale media\, og ikkje minst k
+ an ein melde seg på som konferansier og vere den som limar heile framsyni
+ nga i hop.\n\nVi oppfordrar alle som driv med noko tøft om å melde seg p
+ å og sette av dagen 7. mars. Vi gler oss!\n\nUKM Bremanger 2027: https://
+ sys.ukm.no/2027-bremanger-ukmbremanger/files/2026/11/Bilde-01.03.2026-17-1
+ 7-18-1200x675.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4648-10034/\n\nK
+ ontaktpersoner\nGard Nødset\nTelefon: 95426347\nE-post: gard.nodset@brema
+ nger.kommune.no\n\nNorvall Klungreseter\nTelefon: 91658547\nE-post: Norval
+ l.klungreseter@bremanger.kommune.no\n\nRaimund Hoclas\nTelefon: 46883779\n
+ E-post: Raimund.hoclas@bremanger.kommune.no\n\nPåmeldingsfrist – delta:
+  26.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 26.02.2027 k
+ l. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-bremanger-
+ ukmbremanger
 LOCATION:Davik oppvekst Davik skule\, Bremanger
 URL:https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger
 STATUS:CONFIRMED

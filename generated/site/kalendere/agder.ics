@@ -86,6 +86,54 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9887@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10082@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261203T035655Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:0
+DTSTART:20270104T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Vennesla og Iveland
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Vennesla og Ivela
+ nd.\nPåmeldingsfrist: 04.01.2027 kl. 23:59 (norsk tid).\n\nUKM Vennesla o
+ g Iveland\n\nlørdag 13. februar kl. 18:00 - 21:00\n\nVennesla Kulturhus\n
+ \nVennesla\, Iveland\n\nVelkommen til UKM 13. februar kl. 18.00 på Vennes
+ la kulturhus!\n✨ Bli med som deltaker eller arrangør\, skap minner\, m
+ øt andre kreative ungdommer og opplev den unike UKM-stemningen!\n\nHar du
+  lyst til å stå på eller bak scenen\, vise fram noe du har laget eller 
+ dele det du brenner for med andre? Da er UKM stedet for deg!\n\nUKM (Ung K
+ ultur Møtes) er ungdommens egen kulturfestival og møteplass. Hvert år f
+ ylles Vennesla kulturhus med talent\, kreativitet\, energi og nye opplevel
+ ser når ungdom fra Vennesla og Iveland overtar scenen.\n\nDu kan melde de
+ g på med nesten hva som helst innen kultur: musikk\, dans\, teater\, film
+ \, foto\, kunst\, litteratur\, gaming\, cosplay\, standup\, trylling eller
+  noe helt annet. Enten du opptrer alene eller sammen med venner\, vil vi g
+ jerne se det du holder på med! Vi ønsker også unge arrangører med som 
+ lyd- og lysteknikere\, vertskap\, produsenter og scenearbeidere!\n\nLokalf
+ estivalen er åpen for alle fra 10 år og oppover.\n\nVi gleder oss til en
+  kveld fylt med stjernestøv\, skaperglede og masse fantastisk ungdomskult
+ ur!\nDet er gratis å delta i UKM.\n\nArrangører: Vennesla ungdomsklubb (
+ VAK)\, Moonlight og Enhet for kultur.\n\nUKM Vennesla og Iveland: https://
+ sys.ukm.no/2027-iveland-venneslaukmivelandogvennesla/files/2026/12/Kopi-av
+ -Stedsnavn-med-Logo-1200x799.png\n\nhttps://delta.ukm.no/ukmid/pamelding/4
+ 223-10082/\n\nKontaktpersoner\nAndreas Høiaas\nTelefon: 97716491\nE-post:
+  andreas.hoiaas@ttas.no\n\nCaroline Dubland Andersen\nTelefon: 41781714\n\
+ nFinn Terje Uberg\nTelefon: 90117842\nE-post: fub@iveland.kommune.no\n\nHi
+ sham Touil\nTelefon: 41437915\nE-post: hisham.touil@vennesla.kommune.no\n\
+ nLiisa Kristiina Tuomaala\nTelefon: 92636729\nE-post: liisa.kristiina.tuom
+ aala@vennesla.kommune.no\n\nSiv Kristiansen\nTelefon: 90506861\nE-post: si
+ vkmoy@gmail.com\n\nSvein Arne Carlsen\nTelefon: 48365056\nE-post: sac2703@
+ gmail.com\n\nPåmelding – Iveland: https://delta.ukm.no/ukmid/pamelding/
+ 4218-10082/\nPåmeldingsfrist – delta: 24.01.2027 kl. 23:59\nPåmeldings
+ frist – bidra bak scenen: 04.01.2027 kl. 23:59\nArrangementsside: https:
+ //www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla
+LOCATION:Vennesla Kulturhus\, Iveland
+URL:https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesl
+ a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10082@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9942@ukm-kalendere
 DTSTAMP:20261120T052112Z
 CREATED:20261025T121149Z
@@ -291,6 +339,53 @@ URL:https://www.ukm.no/arrangement/2027-tvedestrand-tvedestrandukm
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9931@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10082@ukm-kalendere
+DTSTAMP:20261203T035655Z
+CREATED:20261203T035655Z
+LAST-MODIFIED:20261203T035655Z
+SEQUENCE:0
+DTSTART:20270213T170000Z
+DTEND:20270213T200000Z
+SUMMARY:UKM Vennesla og Iveland
+DESCRIPTION:UKM Vennesla og Iveland\n\nlørdag 13. februar kl. 18:00 - 21:0
+ 0\n\nVennesla Kulturhus\n\nVennesla\, Iveland\n\nVelkommen til UKM 13. feb
+ ruar kl. 18.00 på Vennesla kulturhus!\n✨ Bli med som deltaker eller arr
+ angør\, skap minner\, møt andre kreative ungdommer og opplev den unike U
+ KM-stemningen!\n\nHar du lyst til å stå på eller bak scenen\, vise fram
+  noe du har laget eller dele det du brenner for med andre? Da er UKM stede
+ t for deg!\n\nUKM (Ung Kultur Møtes) er ungdommens egen kulturfestival og
+  møteplass. Hvert år fylles Vennesla kulturhus med talent\, kreativitet\
+ , energi og nye opplevelser når ungdom fra Vennesla og Iveland overtar sc
+ enen.\n\nDu kan melde deg på med nesten hva som helst innen kultur: musik
+ k\, dans\, teater\, film\, foto\, kunst\, litteratur\, gaming\, cosplay\, 
+ standup\, trylling eller noe helt annet. Enten du opptrer alene eller samm
+ en med venner\, vil vi gjerne se det du holder på med! Vi ønsker også u
+ nge arrangører med som lyd- og lysteknikere\, vertskap\, produsenter og s
+ cenearbeidere!\n\nLokalfestivalen er åpen for alle fra 10 år og oppover.
+ \n\nVi gleder oss til en kveld fylt med stjernestøv\, skaperglede og mass
+ e fantastisk ungdomskultur!\nDet er gratis å delta i UKM.\n\nArrangører:
+  Vennesla ungdomsklubb (VAK)\, Moonlight og Enhet for kultur.\n\nUKM Venne
+ sla og Iveland: https://sys.ukm.no/2027-iveland-venneslaukmivelandogvennes
+ la/files/2026/12/Kopi-av-Stedsnavn-med-Logo-1200x799.png\n\nhttps://delta.
+ ukm.no/ukmid/pamelding/4223-10082/\n\nKontaktpersoner\nAndreas Høiaas\nTe
+ lefon: 97716491\nE-post: andreas.hoiaas@ttas.no\n\nCaroline Dubland Anders
+ en\nTelefon: 41781714\n\nFinn Terje Uberg\nTelefon: 90117842\nE-post: fub@
+ iveland.kommune.no\n\nHisham Touil\nTelefon: 41437915\nE-post: hisham.toui
+ l@vennesla.kommune.no\n\nLiisa Kristiina Tuomaala\nTelefon: 92636729\nE-po
+ st: liisa.kristiina.tuomaala@vennesla.kommune.no\n\nSiv Kristiansen\nTelef
+ on: 90506861\nE-post: sivkmoy@gmail.com\n\nSvein Arne Carlsen\nTelefon: 48
+ 365056\nE-post: sac2703@gmail.com\n\nPåmelding – Iveland: https://delta
+ .ukm.no/ukmid/pamelding/4218-10082/\nPåmeldingsfrist – delta: 24.01.202
+ 7 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 04.01.2027 kl. 23:59\n
+ Arrangementsside: https://www.ukm.no/arrangement/2027-iveland-venneslaukmi
+ velandogvennesla
+LOCATION:Vennesla Kulturhus\, Iveland
+URL:https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesl
+ a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9931@ukm-kalendere
