@@ -9,20 +9,35 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9706@ukm-kalendere
-DTSTAMP:20261025T121149Z
+DTSTAMP:20261204T051929Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261025T121149Z
-SEQUENCE:0
+LAST-MODIFIED:20261204T051929Z
+SEQUENCE:1
 DTSTART:20261101T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – UKM Malvik 2027
 DESCRIPTION:Frist for å melde seg på bak scenen til UKM Malvik 2027.\nPå
  meldingsfrist: 01.11.2026 kl. 23:59 (norsk tid).\n\nUKM Malvik 2027\n\nlø
- rdag 6. februar kl. 18:00 - 22:00\n\nMalvik\n\nhttps://delta.ukm.no/ukmid/
- pamelding/5031-9706/\n\nKontaktpersoner\nIngunn Granli\nTelefon: 93068849\
- nE-post: ingunn.granli@malvik.kommune.no\n\nPåmeldingsfrist – bidra bak
-  scenen: 01.11.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrang
- ement/2027-malvik-ukmmalvik2027
-LOCATION:\, Malvik
+ rdag 6. februar kl. 18:00 - 22:00\n\nVikhammer ungdomsskole\n\nMalvik\n\nV
+ elkommen til UKM Malvik på VUK 6.februar 2027- din scene\, ditt uttrykk!\
+ n\nEr du mellom 13 og 20 år og har noe du brenner for? Da er UKM Malvik 2
+ 027 stedet for deg!\n\nEnten du synger\, danser\, spiller musikk\, lager k
+ unst\, filmer\, skriver\, designer\, gamer eller holder på med noe helt a
+ nnet – UKM er en plass for å vise frem det du liker og hvem du er!\nEnt
+ en du synger\, danser\, spiller teater\, driver med kunst\, film\, håndar
+ beid\, spiller instrument eller dataspill- UKM er noe for alle!\n\nTa med 
+ vennene dine\, møt nye folk og bli en del av et kreativt fellesskap fullt
+  av musikk\, kultur\, latter og gode opplevelser.\n\nDu trenger ikke være
+  best. Du trenger bare å ha lyst til å være med! Meld deg på!\n\nHar d
+ u noen spørsmål til arrangementet? Ta kontakt med kontaktpersoner under!
+ \n\nUKM Malvik 2027: https://sys.ukm.no/2027-malvik-ukmmalvik2027/files/20
+ 26/12/buttonsup_Adrians_260621_1-2-1200x1800.jpg\n\nhttps://delta.ukm.no/u
+ kmid/pamelding/5031-9706/\n\nKontaktpersoner\nIngunn Granli\nTelefon: 9306
+ 8849\nE-post: ingunn.granli@malvik.kommune.no\n\nPåmeldingsfrist – bidr
+ a bak scenen: 01.11.2026 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/
+ 2027-malvik-ukmmalvik2027/files/2026/12/buttonsup_Adrians_260621_1-2-800x1
+ 200.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-malvik-ukmm
+ alvik2027
+LOCATION:Vikhammer ungdomsskole\, Malvik
 URL:https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -559,19 +574,34 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9706@ukm-kalendere
-DTSTAMP:20261025T111629Z
+DTSTAMP:20261204T051929Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
+LAST-MODIFIED:20261204T051929Z
+SEQUENCE:2
 DTSTART:20270206T170000Z
 DTEND:20270206T210000Z
 SUMMARY:UKM Malvik 2027
-DESCRIPTION:UKM Malvik 2027\n\nlørdag 6. februar kl. 18:00 - 22:00\n\nMalv
- ik\n\nhttps://delta.ukm.no/ukmid/pamelding/5031-9706/\n\nKontaktpersoner\n
- Ingunn Granli\nTelefon: 93068849\nE-post: ingunn.granli@malvik.kommune.no\
- n\nPåmeldingsfrist – bidra bak scenen: 01.11.2026 kl. 23:59\nArrangemen
- tsside: https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027
-LOCATION:\, Malvik
+DESCRIPTION:UKM Malvik 2027\n\nlørdag 6. februar kl. 18:00 - 22:00\n\nVikh
+ ammer ungdomsskole\n\nMalvik\n\nVelkommen til UKM Malvik på VUK 6.februar
+  2027- din scene\, ditt uttrykk!\n\nEr du mellom 13 og 20 år og har noe d
+ u brenner for? Da er UKM Malvik 2027 stedet for deg!\n\nEnten du synger\, 
+ danser\, spiller musikk\, lager kunst\, filmer\, skriver\, designer\, game
+ r eller holder på med noe helt annet – UKM er en plass for å vise frem
+  det du liker og hvem du er!\nEnten du synger\, danser\, spiller teater\, 
+ driver med kunst\, film\, håndarbeid\, spiller instrument eller dataspill
+ - UKM er noe for alle!\n\nTa med vennene dine\, møt nye folk og bli en de
+ l av et kreativt fellesskap fullt av musikk\, kultur\, latter og gode oppl
+ evelser.\n\nDu trenger ikke være best. Du trenger bare å ha lyst til å 
+ være med! Meld deg på!\n\nHar du noen spørsmål til arrangementet? Ta k
+ ontakt med kontaktpersoner under!\n\nUKM Malvik 2027: https://sys.ukm.no/2
+ 027-malvik-ukmmalvik2027/files/2026/12/buttonsup_Adrians_260621_1-2-1200x1
+ 800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/5031-9706/\n\nKontaktperso
+ ner\nIngunn Granli\nTelefon: 93068849\nE-post: ingunn.granli@malvik.kommun
+ e.no\n\nPåmeldingsfrist – bidra bak scenen: 01.11.2026 kl. 23:59\nArran
+ gementsbilde: https://sys.ukm.no/2027-malvik-ukmmalvik2027/files/2026/12/b
+ uttonsup_Adrians_260621_1-2-800x1200.jpg\nArrangementsside: https://www.uk
+ m.no/arrangement/2027-malvik-ukmmalvik2027
+LOCATION:Vikhammer ungdomsskole\, Malvik
 URL:https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

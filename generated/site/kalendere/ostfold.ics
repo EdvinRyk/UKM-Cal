@@ -8,6 +8,31 @@ X-WR-TIMEZONE:Europe/Oslo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:ukm-arrangement-10090@ukm-kalendere
+DTSTAMP:20261204T051929Z
+CREATED:20261204T051929Z
+LAST-MODIFIED:20261204T051929Z
+SEQUENCE:0
+DTSTART:20261209T153000Z
+DTEND:20261209T190000Z
+SUMMARY:Pepperkakeverksted
+DESCRIPTION:Pepperkakeverksted\n\nonsdag 9. desember kl. 16:30 - 20:00\n\nV
+ åler Ungdomsskole\n\nVåler (Østfold)\n\nKom i julestemning på skolekj
+ økkenet med baking og pynting av pepperkaker!\nDet blir en rolig kveld me
+ d pizza\, julemusikk\, julebrus\, pepperkakebaking og pynting. Her har vi 
+ et mål og det er å få julestemning!\nMeld deg på\, finn frem julegense
+ ren og bli med på førjulskosen.\n\nPepperkakeverksted: https://sys.ukm.n
+ o/2027-valerostfold-pepperkakeverksted/files/2026/12/pepperkakehus.jpeg\n\
+ nhttps://delta.ukm.no/ukmid/pamelding/3114-10090/\n\nKontaktpersoner\nMere
+ the Osufsen\nTelefon: 45439353\nE-post: merethe.osufsen@valer.kommune.no\n
+ \nArrangementsside: https://www.ukm.no/arrangement/2027-valerostfold-peppe
+ rkakeverksted
+LOCATION:Våler Ungdomsskole\, Våler (Østfold)
+URL:https://www.ukm.no/arrangement/2027-valerostfold-pepperkakeverksted
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-10068@ukm-kalendere
 DTSTAMP:20261130T154022Z
 CREATED:20261126T135909Z

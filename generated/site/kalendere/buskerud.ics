@@ -82,10 +82,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10017@ukm-kalendere
-DTSTAMP:20261110T051208Z
+DTSTAMP:20261204T051929Z
 CREATED:20261107T050755Z
-LAST-MODIFIED:20261110T051208Z
-SEQUENCE:1
+LAST-MODIFIED:20261204T051929Z
+SEQUENCE:2
 DTSTART:20261219T093000Z
 DTEND:20261219T130000Z
 SUMMARY:Manga-workshop på Hole bibliotek
@@ -93,17 +93,18 @@ DESCRIPTION:Manga-workshop på Hole bibliotek\n\nlørdag 19. desember kl. 1
  0:30 - 14:00\n\nHole Bibliotek\n\nHole\n\nNy runde med MANGA-workshop på 
  Hole Bibliotek!\nGRATIS å delta på\, og deltakerne får også lunsj.\n\n
  UKM-workshop i MANGA-tegning med Hiwar\nLørdag 19.november - 1030-1400\nA
- ldersgruppe: 7.-10.trinn\nMaks antall: 15\n\nHiwar har laget svart/hvitt-m
- anga\; Mantikorens Kongerike\, utgitt av Outland.\nHan jobber også som te
- gneserielærer på Bjerkely Folkehøyskole.\n\nManga-workshop på Hole bib
- liotek: https://sys.ukm.no/2026-hole-manga-workshoppaholebibliotek/files/2
- 026/11/Hiwar-Nheli-Forfatterportrett_med-bok-1200x900.png\n\nhttps://delta
- .ukm.no/ukmid/pamelding/3310-10017/\n\nKontaktpersoner\nAnders Marius Blys
- tad\nTelefon: 93235117\nE-post: Anders.Blystad@gran.kommune.no\n\nMarthe H
- augan Bekkemoen\nTelefon: 90946737\nE-post: marthe.bekkemoen@hole.kommune.
- no\n\nOle Kristian Breili\nTelefon: 41557741\nE-post: ole.breili@hole.komm
- une.no\n\nPåmeldingsfrist – delta: 06.12.2026 kl. 23:59\nArrangementssi
- de: https://www.ukm.no/arrangement/2026-hole-manga-workshoppaholebibliotek
+ ldersgruppe: 7.-10.trinn\nMaks antall: 15\nPåmeldingsfrist: 09.desember\n
+ \nHiwar har laget svart/hvitt-manga\; Mantikorens Kongerike\, utgitt av Ou
+ tland.\nHan jobber også som tegneserielærer på Bjerkely Folkehøyskole.
+ \n\nManga-workshop på Hole bibliotek: https://sys.ukm.no/2026-hole-manga-
+ workshoppaholebibliotek/files/2026/11/Hiwar-Nheli-Forfatterportrett_med-bo
+ k-1200x900.png\n\nhttps://delta.ukm.no/ukmid/pamelding/3310-10017/\n\nKont
+ aktpersoner\nAnders Marius Blystad\nTelefon: 93235117\nE-post: Anders.Blys
+ tad@gran.kommune.no\n\nMarthe Haugan Bekkemoen\nTelefon: 90946737\nE-post:
+  marthe.bekkemoen@hole.kommune.no\n\nOle Kristian Breili\nTelefon: 4155774
+ 1\nE-post: ole.breili@hole.kommune.no\n\nPåmeldingsfrist – delta: 09.12
+ .2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-hol
+ e-manga-workshoppaholebibliotek
 LOCATION:Hole Bibliotek
 URL:https://www.ukm.no/arrangement/2026-hole-manga-workshoppaholebibliotek
 STATUS:CONFIRMED

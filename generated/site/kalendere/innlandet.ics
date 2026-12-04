@@ -220,6 +220,35 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9998@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10089@ukm-kalendere
+DTSTAMP:20261204T051929Z
+CREATED:20261204T051929Z
+LAST-MODIFIED:20261204T051929Z
+SEQUENCE:0
+DTSTART:20270203T140000Z
+DTEND:20270203T200000Z
+SUMMARY:Juleverksted på Ungdomshuset
+DESCRIPTION:Juleverksted på Ungdomshuset\n\nonsdag 3. februar kl. 15:00 - 
+ 21:00\n\nOttestad Ungdomshuset\n\nStange\n\nUKMs Ungdomspanel i Stange øn
+ sker å invitere all ungdom i Stange og Hamar til å samles for å lage ju
+ lepynt og ha det koselig. Alle er velkommen til å komme og lage julepynt 
+ i vårt juleverksted og være med å pynte ungdomshuset før jul🎅 Dette
+  blir koselig! Det er ikke noe behov for å melde seg på\, bare møt opp 
+ på ungdomhuset med juleglede!\n\nJuleverksted på Ungdomshuset: https://s
+ ys.ukm.no/2027-stange-juleverkstedpaungdomshuset/files/2026/12/Backstage_s
+ temning_MarcoSkurtveit_260622_07-1-1200x1800.jpg\n\nhttps://delta.ukm.no/u
+ kmid/pamelding/3413-10089/\n\nKontaktpersoner\nGaute Sødal Skullerud\nTel
+ efon: 98038564\nE-post: gaute.sodal.skullerud@stor-elvdal.kommune.no\n\nAr
+ rangementsbilde: https://sys.ukm.no/2027-stange-juleverkstedpaungdomshuset
+ /files/2026/12/Backstage_stemning_MarcoSkurtveit_260622_07-1-800x1200.jpg\
+ nArrangementsside: https://www.ukm.no/arrangement/2027-stange-juleverksted
+ paungdomshuset
+LOCATION:Ottestad Ungdomshuset\, Stange
+URL:https://www.ukm.no/arrangement/2027-stange-juleverkstedpaungdomshuset
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9911@ukm-kalendere
 DTSTAMP:20261025T111629Z
 CREATED:20261025T111128Z

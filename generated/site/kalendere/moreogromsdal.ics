@@ -191,6 +191,32 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10091@ukm-kalendere
+DTSTAMP:20261204T051929Z
+CREATED:20261204T051929Z
+LAST-MODIFIED:20261204T051929Z
+SEQUENCE:0
+DTSTART:20270301T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Sula 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Sula 2027.\nPåme
+ ldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nUKM Sula 2027\n\nfredag 
+ 16. april kl. 18:00 - 21:00\n\nLangevåg skule\n\nSula\n\nScena er di!\n\n
+ UKM Sula 2027: https://sys.ukm.no/2027-sula-sula/files/2026/12/fa90d4b1-7a
+ 0e-47c1-b67e-6cddbf970622-900x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamel
+ ding/1531-10091/\n\nKontaktpersoner\nCamilla Vatne\nTelefon: 97467845\nE-p
+ ost: camilla.vatne@sula.kommune.no\n\nKjetil Lunde Ingvaldsen\nTelefon: 95
+ 710292\nE-post: kjetil.lunde.ingvaldsen@sula.kommune.no\n\nTone Fiskerstra
+ nd\nTelefon: 95912035\nE-post: tone.fiskerstrand@sula.kommune.no\n\nPåmel
+ dingsfrist – delta: 09.04.2027 kl. 23:59\nPåmeldingsfrist – bidra bak
+  scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrang
+ ement/2027-sula-sula
+LOCATION:Langevåg skule\, Sula
+URL:https://www.ukm.no/arrangement/2027-sula-sula
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10091@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9923@ukm-kalendere
 DTSTAMP:20261025T121149Z
 CREATED:20261025T121149Z
@@ -236,6 +262,30 @@ DESCRIPTION:UKM Festival Molde - 2027\n\nlørdag 13. mars kl. 18:00 - 22:00
  27
 LOCATION:Molde Kulturskole
 URL:https://www.ukm.no/arrangement/2027-molde-ukmfestivalmolde-2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10091@ukm-kalendere
+DTSTAMP:20261204T051929Z
+CREATED:20261204T051929Z
+LAST-MODIFIED:20261204T051929Z
+SEQUENCE:0
+DTSTART:20270416T160000Z
+DTEND:20270416T190000Z
+SUMMARY:UKM Sula 2027
+DESCRIPTION:UKM Sula 2027\n\nfredag 16. april kl. 18:00 - 21:00\n\nLangevå
+ g skule\n\nSula\n\nScena er di!\n\nUKM Sula 2027: https://sys.ukm.no/2027-
+ sula-sula/files/2026/12/fa90d4b1-7a0e-47c1-b67e-6cddbf970622-900x1200.jpg\
+ n\nhttps://delta.ukm.no/ukmid/pamelding/1531-10091/\n\nKontaktpersoner\nCa
+ milla Vatne\nTelefon: 97467845\nE-post: camilla.vatne@sula.kommune.no\n\nK
+ jetil Lunde Ingvaldsen\nTelefon: 95710292\nE-post: kjetil.lunde.ingvaldsen
+ @sula.kommune.no\n\nTone Fiskerstrand\nTelefon: 95912035\nE-post: tone.fis
+ kerstrand@sula.kommune.no\n\nPåmeldingsfrist – delta: 09.04.2027 kl. 23
+ :59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangem
+ entsside: https://www.ukm.no/arrangement/2027-sula-sula
+LOCATION:Langevåg skule\, Sula
+URL:https://www.ukm.no/arrangement/2027-sula-sula
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

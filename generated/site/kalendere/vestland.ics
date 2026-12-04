@@ -37,50 +37,6 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9909@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-9900@ukm-kalendere
-DTSTAMP:20261107T050755Z
-CREATED:20261025T121149Z
-LAST-MODIFIED:20261107T050755Z
-SEQUENCE:1
-DTSTART:20261201T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – UKM Nordhordland lokalfestival
-DESCRIPTION:Frist for å melde seg på bak scenen til UKM Nordhordland loka
- lfestival.\nPåmeldingsfrist: 01.12.2026 kl. 23:59 (norsk tid).\n\nUKM Nor
- dhordland lokalfestival\n\nlørdag 30. januar kl. 12:00 - 19:00\n\nLeknes 
- barneskule\n\nAlver\, Austrheim\, Masfjorden\, Gulen\n\nUKM lokalfestival 
- for ungdom i Alver\, Austrheim og Masfjorden\nUKM er ein møteplass for un
- gdom og kultur. Her kan me skape noko saman\, vise fram det me brenn for o
- g hjelpe andre med å bli sett.\n\nDet er gratis å delta på festivalen.\
- n\nKven kan delta?\nFestivalen er for ungdom frå det året dei fyller 13 
- år\, til og med det året dei fyller 20 år.\n\nFor unge arrangørar og m
- ediedeltakarar er aldersgrensa frå det året dei fyller 15 år\, til og m
- ed det året dei fyller 20 år.\n\nSceneinnslag\nNytt i år er at kvar del
- takar kan vere med på inntil to ulike sceneinnslag. Du kan til dømes del
- ta både i eit band og som solist.\n\nKvart sceneinnslag kan ha éin låt\
- , slik det har vore tidlegare.\n\nMe har husband.\n\nKunst\nKunsten må ve
- re laga av kunstnaren sjølv\, anten åleine eller saman med ei gruppe.\n\
- nKvar deltakar kan stille ut inntil tre ulike verk. Eitt verk kan vere ein
-  serie med maksimalt fire delar.\n\nNytt i år er at kunsten skal leverast
-  inn éi veke før festivalen. Tidspunkt for levering blir avtalt med komm
- unekontaktane.\n\nhttps://delta.ukm.no/ukmid/pamelding/4631-9900/\n\nKonta
- ktpersoner\nHilde Jordal\nTelefon: 95066573\nE-post: hilde.jordal@alver.ko
- mmune.no\n\nIngunn Birkeland Fyllingen\nTelefon: 92046806\nE-post: ingunn.
- birkeland.fyllingen@alver.kommune.no\n\nKatarina Birkeland Nepstad\nTelefo
- n: 90696931\nE-post: katarina.birkeland@alver.kommune.no\n\nRobert Lorang 
- Hansen\nTelefon: 95522070\nE-post: robert.lorang.hansen@alver.kommune.no\n
- \nPåmelding – Austrheim: https://delta.ukm.no/ukmid/pamelding/4632-9900
- /\nPåmelding – Masfjorden: https://delta.ukm.no/ukmid/pamelding/4634-99
- 00/\nPåmelding – Gulen: https://delta.ukm.no/ukmid/pamelding/4635-9900/
- \nPåmeldingsfrist – delta: 12.01.2027 kl. 23:59\nPåmeldingsfrist – b
- idra bak scenen: 01.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.n
- o/arrangement/2027-alver-austrheim-ukmnordhordland
-LOCATION:Leknes barneskule\, Alver\, Austrheim\, Masfjorden\, Gulen
-URL:https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9900@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9908@ukm-kalendere
 DTSTAMP:20261025T121149Z
 CREATED:20261025T121149Z
@@ -170,6 +126,50 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10010@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-9900@ukm-kalendere
+DTSTAMP:20261204T051929Z
+CREATED:20261025T121149Z
+LAST-MODIFIED:20261204T051929Z
+SEQUENCE:2
+DTSTART:20270112T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Nordhordland lokalfestival
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Nordhordland loka
+ lfestival.\nPåmeldingsfrist: 12.01.2027 kl. 23:59 (norsk tid).\n\nUKM Nor
+ dhordland lokalfestival\n\nlørdag 30. januar kl. 12:00 - 19:00\n\nLeknes 
+ barneskule\n\nAlver\, Austrheim\, Masfjorden\, Gulen\n\nUKM lokalfestival 
+ for ungdom i Alver\, Austrheim og Masfjorden\nUKM er ein møteplass for un
+ gdom og kultur. Her kan me skape noko saman\, vise fram det me brenn for o
+ g hjelpe andre med å bli sett.\n\nDet er gratis å delta på festivalen.\
+ n\nKven kan delta?\nFestivalen er for ungdom frå det året dei fyller 13 
+ år\, til og med det året dei fyller 20 år.\n\nFor unge arrangørar og m
+ ediedeltakarar er aldersgrensa frå det året dei fyller 15 år\, til og m
+ ed det året dei fyller 20 år.\n\nSceneinnslag\nNytt i år er at kvar del
+ takar kan vere med på inntil to ulike sceneinnslag. Du kan til dømes del
+ ta både i eit band og som solist.\n\nKvart sceneinnslag kan ha éin låt\
+ , slik det har vore tidlegare.\n\nMe har husband.\n\nKunst\nKunsten må ve
+ re laga av kunstnaren sjølv\, anten åleine eller saman med ei gruppe.\n\
+ nKvar deltakar kan stille ut inntil tre ulike verk. Eitt verk kan vere ein
+  serie med maksimalt fire delar.\n\nNytt i år er at kunsten skal leverast
+  inn éi veke før festivalen. Tidspunkt for levering blir avtalt med komm
+ unekontaktane.\n\nhttps://delta.ukm.no/ukmid/pamelding/4631-9900/\n\nKonta
+ ktpersoner\nHilde Jordal\nTelefon: 95066573\nE-post: hilde.jordal@alver.ko
+ mmune.no\n\nIngunn Birkeland Fyllingen\nTelefon: 92046806\nE-post: ingunn.
+ birkeland.fyllingen@alver.kommune.no\n\nKatarina Birkeland Nepstad\nTelefo
+ n: 90696931\nE-post: katarina.birkeland@alver.kommune.no\n\nRobert Lorang 
+ Hansen\nTelefon: 95522070\nE-post: robert.lorang.hansen@alver.kommune.no\n
+ \nPåmelding – Austrheim: https://delta.ukm.no/ukmid/pamelding/4632-9900
+ /\nPåmelding – Masfjorden: https://delta.ukm.no/ukmid/pamelding/4634-99
+ 00/\nPåmelding – Gulen: https://delta.ukm.no/ukmid/pamelding/4635-9900/
+ \nPåmeldingsfrist – delta: 12.01.2027 kl. 23:59\nPåmeldingsfrist – b
+ idra bak scenen: 12.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.n
+ o/arrangement/2027-alver-austrheim-ukmnordhordland
+LOCATION:Leknes barneskule\, Alver\, Austrheim\, Masfjorden\, Gulen
+URL:https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9900@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10069@ukm-kalendere
 DTSTAMP:20261127T135817Z
 CREATED:20261127T135817Z
@@ -257,10 +257,10 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9987@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9900@ukm-kalendere
-DTSTAMP:20261107T050755Z
+DTSTAMP:20261204T051929Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261107T050755Z
-SEQUENCE:2
+LAST-MODIFIED:20261204T051929Z
+SEQUENCE:3
 DTSTART:20270130T110000Z
 DTEND:20270130T180000Z
 SUMMARY:UKM Nordhordland lokalfestival
@@ -290,7 +290,7 @@ DESCRIPTION:UKM Nordhordland lokalfestival\n\nlørdag 30. januar kl. 12:00
  amelding/4632-9900/\nPåmelding – Masfjorden: https://delta.ukm.no/ukmid
  /pamelding/4634-9900/\nPåmelding – Gulen: https://delta.ukm.no/ukmid/pa
  melding/4635-9900/\nPåmeldingsfrist – delta: 12.01.2027 kl. 23:59\nPåm
- eldingsfrist – bidra bak scenen: 01.12.2026 kl. 23:59\nArrangementsside:
+ eldingsfrist – bidra bak scenen: 12.01.2027 kl. 23:59\nArrangementsside:
   https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland
 LOCATION:Leknes barneskule\, Alver\, Austrheim\, Masfjorden\, Gulen
 URL:https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland

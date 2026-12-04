@@ -56,6 +56,32 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9986@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10088@ukm-kalendere
+DTSTAMP:20261204T051929Z
+CREATED:20261204T051929Z
+LAST-MODIFIED:20261204T051929Z
+SEQUENCE:0
+DTSTART:20261207T173000Z
+DTEND:20261207T200000Z
+SUMMARY:Arendal
+DESCRIPTION:Arendal\n\nmandag 7. desember kl. 18:30 - 21:00\n\nUKM Arendal 
+ er delt opp i flere deler denne gangen. Første del er visningsuka til Kul
+ turskolen fra 7-10 desember for Kulturskolens elever.\n\nhttps://delta.ukm
+ .no/ukmid/pamelding/4203-10088/\n\nKontaktpersoner\nBenjamin Pyke-Lindtvei
+ t\nTelefon: 47050091\nE-post: benjamin.pyke-lindtveit@arendal.kommune.no\n
+ \nBård Torstensen\nTelefon: 94162363\nE-post: bard.sverre.torstensen@aren
+ dal.kommune.no\n\nHarald A. Halvorsen\nTelefon: 46624824\nE-post: harald.a
+ .halvorsen@arendal.kommune.no\n\nMarte Ekhougen\nTelefon: 90572353\nE-post
+ : Marte.Johanne.Ekhougen@arendal.kommune.no\n\nSimen Lyngroth\nTelefon: 91
+ 692392\nE-post: simen.lyngroth@arendal.kommune.no\n\nTove Bendiktsen\nTele
+ fon: 98869595\nE-post: tove.bendiktsen@arendal.kommune.no\n\nArrangementss
+ ide: https://www.ukm.no/arrangement/2026-arendal-arendal
+LOCATION:\, Arendal
+URL:https://www.ukm.no/arrangement/2026-arendal-arendal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9887@ukm-kalendere
 DTSTAMP:20261025T121149Z
 CREATED:20261025T121149Z
