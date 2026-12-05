@@ -226,6 +226,35 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10073@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10097@ukm-kalendere
+DTSTAMP:20261205T132753Z
+CREATED:20261205T132753Z
+LAST-MODIFIED:20261205T132753Z
+SEQUENCE:0
+DTSTART:20270201T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Nordre Follo UKM
+DESCRIPTION:Frist for å melde seg på bak scenen til Nordre Follo UKM.\nP
+ åmeldingsfrist: 01.02.2027 kl. 23:59 (norsk tid).\n\nNordre Follo UKM\n\n
+ søndag 7. mars kl. 15:00 - 19:00\n\nKolben Kulturhus\n\nNordre Follo\n\nL
+ ørdag 6.3 er det Lyd\, Lys og sceneprøver\n\nhttps://delta.ukm.no/ukmid/
+ pamelding/3207-10097/\n\nKontaktpersoner\nChristian Lund\nTelefon: 9229144
+ 4\nE-post: christian.lund@nordrefollo.kommune.no\n\nDag Ramsvik\nTelefon: 
+ 90641092\nE-post: dag.ramsvik@nordrefollo.kommune.no\n\nEspen Branden\nTel
+ efon: 92299986\nE-post: espen@kolben.no\n\nHanne Gundersveen\nTelefon: 920
+ 97115\nE-post: Hanne.gundersveen@nordrefollo.kommune.no\n\nHans Bagøien\n
+ Telefon: 47469924\nE-post: Hans.bagoien@nordrefollo.kommune.no\n\nSebastia
+ n Bjørnstad\nTelefon: 41383792\nE-post: sebastian.bjornstad@elev.opg.no\n
+ \nSiri Linn Sannes\nTelefon: 93680951\nE-post: siri@kolben.no\n\nPåmeldin
+ gsfrist – delta: 22.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak sc
+ enen: 01.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangeme
+ nt/2027-nordrefollo-nordrefollo
+LOCATION:Kolben Kulturhus\, Nordre Follo
+URL:https://www.ukm.no/arrangement/2027-nordrefollo-nordrefollo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10097@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10014@ukm-kalendere
 DTSTAMP:20261106T051654Z
 CREATED:20261106T051654Z
@@ -545,6 +574,33 @@ DESCRIPTION:Hurdal\n\nlørdag 6. mars kl. 16:00 - 22:00\n\nØstsidevegen 11
  59\nArrangementsside: https://www.ukm.no/arrangement/2027-hurdal-hurdal
 LOCATION:Østsidevegen 11\, Hurdal
 URL:https://www.ukm.no/arrangement/2027-hurdal-hurdal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10097@ukm-kalendere
+DTSTAMP:20261205T132753Z
+CREATED:20261205T132753Z
+LAST-MODIFIED:20261205T132753Z
+SEQUENCE:0
+DTSTART:20270307T140000Z
+DTEND:20270307T180000Z
+SUMMARY:Nordre Follo UKM
+DESCRIPTION:Nordre Follo UKM\n\nsøndag 7. mars kl. 15:00 - 19:00\n\nKolben
+  Kulturhus\n\nNordre Follo\n\nLørdag 6.3 er det Lyd\, Lys og sceneprøver
+ \n\nhttps://delta.ukm.no/ukmid/pamelding/3207-10097/\n\nKontaktpersoner\nC
+ hristian Lund\nTelefon: 92291444\nE-post: christian.lund@nordrefollo.kommu
+ ne.no\n\nDag Ramsvik\nTelefon: 90641092\nE-post: dag.ramsvik@nordrefollo.k
+ ommune.no\n\nEspen Branden\nTelefon: 92299986\nE-post: espen@kolben.no\n\n
+ Hanne Gundersveen\nTelefon: 92097115\nE-post: Hanne.gundersveen@nordrefoll
+ o.kommune.no\n\nHans Bagøien\nTelefon: 47469924\nE-post: Hans.bagoien@nor
+ drefollo.kommune.no\n\nSebastian Bjørnstad\nTelefon: 41383792\nE-post: se
+ bastian.bjornstad@elev.opg.no\n\nSiri Linn Sannes\nTelefon: 93680951\nE-po
+ st: siri@kolben.no\n\nPåmeldingsfrist – delta: 22.02.2027 kl. 23:59\nP
+ åmeldingsfrist – bidra bak scenen: 01.02.2027 kl. 23:59\nArrangementssi
+ de: https://www.ukm.no/arrangement/2027-nordrefollo-nordrefollo
+LOCATION:Kolben Kulturhus\, Nordre Follo
+URL:https://www.ukm.no/arrangement/2027-nordrefollo-nordrefollo
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

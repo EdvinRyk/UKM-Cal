@@ -9,25 +9,25 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9828@ukm-kalendere
-DTSTAMP:20261025T121149Z
+DTSTAMP:20261205T132753Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261025T121149Z
-SEQUENCE:0
+LAST-MODIFIED:20261205T132753Z
+SEQUENCE:1
 DTSTART:20261130T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – Karmøy
-DESCRIPTION:Frist for å melde seg på bak scenen til Karmøy.\nPåmeldings
- frist: 30.11.2026 kl. 23:59 (norsk tid).\n\nKarmøy\n\nlørdag 27. februar
-  kl. 12:00 - 18:00\n\nKarmøy kulturhus\n\nUKM Karmøy inviterer til en in
- spirerende dag på Karmøy kulturhus\, fylt med kreativitet\, kunst og ste
- rke unge uttrykk. Her får du oppleve hva ungdom i kommunen skaper innen k
- unst\, musikk\, scene og kultur.\n\nLørdag 27.februar\nProgram kommer\n\n
- Arrangementet er åpent for alle! Familie\, venner og nysgjerrige publikum
- mere. Velkommen til en dag som feirer unges skaperglede!\n\nhttps://delta.
- ukm.no/ukmid/pamelding/1149-9828/\n\nKontaktpersoner\nGlenn Roger Mardal\n
- Telefon: 45728947\nE-post: grm01@karmoy.kommune.no\n\nPåmeldingsfrist –
-  delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 30.11
- .2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-kar
- moy-ukmkarmoy
+SUMMARY:Påmeldingsfrist bak scenen – UKM Karmøy 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Karmøy 2027.\nP
+ åmeldingsfrist: 30.11.2026 kl. 23:59 (norsk tid).\n\nUKM Karmøy 2027\n\n
+ lørdag 27. februar kl. 12:00 - 18:00\n\nKarmøy kulturhus\n\nKarmøy\n\nU
+ KM Karmøy inviterer til en inspirerende dag på Karmøy kulturhus\, fylt 
+ med kreativitet\, kunst og sterke unge uttrykk. Her får du oppleve hva un
+ gdom i kommunen skaper innen kunst\, musikk\, scene og kultur.\n\nLørdag 
+ 27.februar\nProgram kommer\n\nArrangementet er åpent for alle! Familie\, 
+ venner og nysgjerrige publikummere. Velkommen til en dag som feirer unges 
+ skaperglede!\n\nhttps://delta.ukm.no/ukmid/pamelding/1149-9828/\n\nKontakt
+ personer\nGlenn Roger Mardal\nTelefon: 45728947\nE-post: grm01@karmoy.komm
+ une.no\n\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfri
+ st – bidra bak scenen: 30.11.2026 kl. 23:59\nArrangementsside: https://w
+ ww.ukm.no/arrangement/2027-karmoy-ukmkarmoy
 LOCATION:Karmøy kulturhus
 URL:https://www.ukm.no/arrangement/2027-karmoy-ukmkarmoy
 STATUS:CONFIRMED
@@ -439,24 +439,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9828@ukm-kalendere
-DTSTAMP:20261025T111629Z
+DTSTAMP:20261205T132753Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
+LAST-MODIFIED:20261205T132753Z
+SEQUENCE:2
 DTSTART:20270227T110000Z
 DTEND:20270227T170000Z
-SUMMARY:Karmøy
-DESCRIPTION:Karmøy\n\nlørdag 27. februar kl. 12:00 - 18:00\n\nKarmøy kul
- turhus\n\nUKM Karmøy inviterer til en inspirerende dag på Karmøy kultur
- hus\, fylt med kreativitet\, kunst og sterke unge uttrykk. Her får du opp
- leve hva ungdom i kommunen skaper innen kunst\, musikk\, scene og kultur.\
- n\nLørdag 27.februar\nProgram kommer\n\nArrangementet er åpent for alle!
-  Familie\, venner og nysgjerrige publikummere. Velkommen til en dag som fe
- irer unges skaperglede!\n\nhttps://delta.ukm.no/ukmid/pamelding/1149-9828/
- \n\nKontaktpersoner\nGlenn Roger Mardal\nTelefon: 45728947\nE-post: grm01@
- karmoy.kommune.no\n\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPå
- meldingsfrist – bidra bak scenen: 30.11.2026 kl. 23:59\nArrangementsside
- : https://www.ukm.no/arrangement/2027-karmoy-ukmkarmoy
+SUMMARY:UKM Karmøy 2027
+DESCRIPTION:UKM Karmøy 2027\n\nlørdag 27. februar kl. 12:00 - 18:00\n\nKa
+ rmøy kulturhus\n\nKarmøy\n\nUKM Karmøy inviterer til en inspirerende da
+ g på Karmøy kulturhus\, fylt med kreativitet\, kunst og sterke unge uttr
+ ykk. Her får du oppleve hva ungdom i kommunen skaper innen kunst\, musikk
+ \, scene og kultur.\n\nLørdag 27.februar\nProgram kommer\n\nArrangementet
+  er åpent for alle! Familie\, venner og nysgjerrige publikummere. Velkomm
+ en til en dag som feirer unges skaperglede!\n\nhttps://delta.ukm.no/ukmid/
+ pamelding/1149-9828/\n\nKontaktpersoner\nGlenn Roger Mardal\nTelefon: 4572
+ 8947\nE-post: grm01@karmoy.kommune.no\n\nPåmeldingsfrist – delta: 01.02
+ .2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 30.11.2026 kl. 23:
+ 59\nArrangementsside: https://www.ukm.no/arrangement/2027-karmoy-ukmkarmoy
 LOCATION:Karmøy kulturhus
 URL:https://www.ukm.no/arrangement/2027-karmoy-ukmkarmoy
 STATUS:CONFIRMED
@@ -596,6 +596,38 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10036@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10096@ukm-kalendere
+DTSTAMP:20261205T132753Z
+CREATED:20261205T132753Z
+LAST-MODIFIED:20261205T132753Z
+SEQUENCE:0
+DTSTART:20270304T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Sauda og Suldal
+DESCRIPTION:Frist for å melde seg på bak scenen til Sauda og Suldal.\nPå
+ meldingsfrist: 04.03.2027 kl. 23:59 (norsk tid).\n\nSauda og Suldal\n\nlø
+ rdag 6. mars kl. 16:00 - 18:00\n\nKulturhuset i Suldal\n\nSuldal\, Sauda\n
+ \nUng Kultur Møtes (UKM) er ein dag full av song\, musikk\, fart og spenn
+ ing for unge talent frå Sauda og Suldal. UKM handler om å uttrykke seg g
+ jennom kunst og kultur som til dømes musikk\, dans\, teater\, film\, litt
+ eratur og visuell kunst. Det er ein kulturarena for ungdom\, der unge får
+  høve til å vise fram kreativiteten sin\, dele ideer\, få nye impulser 
+ og oppleve gleda av å skape saman. Det er ope for alle ungdommar uansett 
+ erfaring eller nivå. UKM lokalt er ope for deltakarar fra 10 år. Du må 
+ fylle 13 år i 2027 for å kunne bli vald ut til å representere Sauda/Sul
+ dal på fylkesfestivalen.\n\nhttps://delta.ukm.no/ukmid/pamelding/1134-100
+ 96/\n\nKontaktpersoner\nEva Bendiksen\nTelefon: 97132360\nE-post: eva.bend
+ iksen@suldal.kommune.no\n\nOlaug Hebnes\nTelefon: 98696839\nE-post: olaug.
+ hebnes@suldal.kommune.no\n\nPåmelding – Sauda: https://delta.ukm.no/ukm
+ id/pamelding/1135-10096/\nPåmeldingsfrist – delta: 04.03.2027 kl. 23:59
+ \nPåmeldingsfrist – bidra bak scenen: 04.03.2027 kl. 23:59\nArrangement
+ sside: https://www.ukm.no/arrangement/2027-sauda-suldal-saudaogsuldal
+LOCATION:Kulturhuset i Suldal\, Sauda
+URL:https://www.ukm.no/arrangement/2027-sauda-suldal-saudaogsuldal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10096@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9957@ukm-kalendere
 DTSTAMP:20261101T050556Z
 CREATED:20261025T111128Z
@@ -613,6 +645,37 @@ DESCRIPTION:UKM Eigersund 2027\n\nlørdag 6. mars kl. 13:00 - 15:00\n\nEger
  d-eigersund
 LOCATION:Egersund kino\, Eigersund
 URL:https://www.ukm.no/arrangement/2027-eigersund-eigersund
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10096@ukm-kalendere
+DTSTAMP:20261205T132753Z
+CREATED:20261205T132753Z
+LAST-MODIFIED:20261205T132753Z
+SEQUENCE:0
+DTSTART:20270306T150000Z
+DTEND:20270306T170000Z
+SUMMARY:Sauda og Suldal
+DESCRIPTION:Sauda og Suldal\n\nlørdag 6. mars kl. 16:00 - 18:00\n\nKulturh
+ uset i Suldal\n\nSuldal\, Sauda\n\nUng Kultur Møtes (UKM) er ein dag full
+  av song\, musikk\, fart og spenning for unge talent frå Sauda og Suldal.
+  UKM handler om å uttrykke seg gjennom kunst og kultur som til dømes mus
+ ikk\, dans\, teater\, film\, litteratur og visuell kunst. Det er ein kultu
+ rarena for ungdom\, der unge får høve til å vise fram kreativiteten sin
+ \, dele ideer\, få nye impulser og oppleve gleda av å skape saman. Det e
+ r ope for alle ungdommar uansett erfaring eller nivå. UKM lokalt er ope f
+ or deltakarar fra 10 år. Du må fylle 13 år i 2027 for å kunne bli vald
+  ut til å representere Sauda/Suldal på fylkesfestivalen.\n\nhttps://delt
+ a.ukm.no/ukmid/pamelding/1134-10096/\n\nKontaktpersoner\nEva Bendiksen\nTe
+ lefon: 97132360\nE-post: eva.bendiksen@suldal.kommune.no\n\nOlaug Hebnes\n
+ Telefon: 98696839\nE-post: olaug.hebnes@suldal.kommune.no\n\nPåmelding 
+ – Sauda: https://delta.ukm.no/ukmid/pamelding/1135-10096/\nPåmeldingsfr
+ ist – delta: 04.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen
+ : 04.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2
+ 027-sauda-suldal-saudaogsuldal
+LOCATION:Kulturhuset i Suldal\, Sauda
+URL:https://www.ukm.no/arrangement/2027-sauda-suldal-saudaogsuldal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

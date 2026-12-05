@@ -8,35 +8,6 @@ X-WR-TIMEZONE:Europe/Oslo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ukm-arrangement-10029@ukm-kalendere
-DTSTAMP:20261111T051743Z
-CREATED:20261111T051743Z
-LAST-MODIFIED:20261111T051743Z
-SEQUENCE:0
-DTSTART:20261204T160000Z
-DTEND:20261204T190000Z
-SUMMARY:Åpen dansesal med Lise
-DESCRIPTION:Åpen dansesal med Lise\n\nfredag 4. desember kl. 17:00 - 20:00
- \n\nLyngveien 42\n\nØvre Eiker\n\nDette er for deg mellom 12 og 18 år. K
- om til åpen dansesal alene\, eller med en eller flere du ønsker å opptr
- e med på UKM festivalen i februat 2027. Du/ dere kan få veiledning i å 
- lage koreografi\, få tilbakemeldinger eller bare trene på det du/dere ø
- nsker.\n\nArrangementet er i dansesalen på Hokksund Barneskole.\n\nÅpen 
- dansesal med Lise: https://sys.ukm.no/2026-ovreeiker-apendansesalmedlise/f
- iles/2026/11/Kopi-av-Facebook-arr.-cover-6-1800x942.png\n\nhttps://delta.u
- km.no/ukmid/pamelding/3314-10029/\n\nKontaktpersoner\nAnne Grethe Klunderu
- d\nTelefon: 90220744\nE-post: annegrethe.klunderud@oeiker.no\n\nÅsmund Tv
- innereim\nTelefon: 40914147\nE-post: asmund.tvinnereim@oeiker.no\n\nPåmel
- dingsfrist – delta: 03.12.2026 kl. 23:59\nArrangementsbilde: https://sys
- .ukm.no/2026-ovreeiker-apendansesalmedlise/files/2026/11/Kopi-av-Facebook-
- arr.-cover-6-1200x628.png\nArrangementsside: https://www.ukm.no/arrangemen
- t/2026-ovreeiker-apendansesalmedlise
-LOCATION:Lyngveien 42\, Øvre Eiker
-URL:https://www.ukm.no/arrangement/2026-ovreeiker-apendansesalmedlise
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-arrangement-10039@ukm-kalendere
 DTSTAMP:20261117T051659Z
 CREATED:20261114T051029Z

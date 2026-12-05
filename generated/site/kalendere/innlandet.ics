@@ -2143,4 +2143,70 @@ URL:https://www.ukm.no/arrangement/2027-elverum-ukmelverum2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10093@ukm-kalendere
+DTSTAMP:20261205T132753Z
+CREATED:20261205T132753Z
+LAST-MODIFIED:20261205T132753Z
+SEQUENCE:0
+DTSTART:20270409T215900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM-festivalen i Innlandet 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM-festivalen i Innl
+ andet 2027.\nPåmeldingsfrist: 09.04.2027 kl. 23:59 (norsk tid).\n\nUKM-fe
+ stivalen i Innlandet 2027\n\nfredag 23. april kl. 16:00 - søndag 25. apri
+ l kl. 16:00\n\nFlisa (https://www.google.com/maps/search/?api=1&query=Flis
+ a)\n\nFlisa\n\nVi gleder oss til å ta imot 350 ungdommer fra hele Innland
+ et til UKM fylkesfestival 23.-25. april 2027!\nMeld deg på din lokale UKM
+ -festival først - her finner du den: https://www.ukm.no/?steder=Innlandet
+ \nHåper vi sees!\n\nKontaktpersoner\nAnn-Kristin Helleberg\nTelefon: 9586
+ 6740\nE-post: ann-kristin.helleberg@innlandetfylke.no\n\nGaute Schrøder\n
+ Telefon: 45667735\nE-post: gausch@innlandetfylke.no\n\nLinn Hege Sagen\nTe
+ lefon: 92319722\nE-post: linnhegesagen@gmail.com\n\nProgramProgram: https:
+ //www.ukm.no/arrangement/2027-innlandet-ukm-festivaleniinnlandet2027/progr
+ am\n\nPåmeldtePåmeldte: https://www.ukm.no/arrangement/2027-innlandet-uk
+ m-festivaleniinnlandet2027/deltagere\n\nBilder og videoerBilder og videoer
+ : https://www.ukm.no/arrangement/2027-innlandet-ukm-festivaleniinnlandet20
+ 27/media\n\nPåmeldingsfrist – delta: 09.04.2027 kl. 23:59\nPåmeldingsf
+ rist – bidra bak scenen: 09.04.2027 kl. 23:59\nArrangementsbilde: https:
+ //sys.ukm.no/2027-innlandet-ukm-festivaleniinnlandet2027/files/2026/12/UKM
+ -Innlandet-ny-logo-1200x854.png
+LOCATION:Flisa
+URL:https://www.ukm.no/arrangement/2027-innlandet-ukm-festivaleniinnlandet2
+ 027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10093@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10093@ukm-kalendere
+DTSTAMP:20261205T132753Z
+CREATED:20261205T132753Z
+LAST-MODIFIED:20261205T132753Z
+SEQUENCE:0
+DTSTART:20270423T140000Z
+DTEND:20270425T140000Z
+SUMMARY:UKM-festivalen i Innlandet 2027
+DESCRIPTION:UKM-festivalen i Innlandet 2027\n\nfredag 23. april kl. 16:00 -
+  søndag 25. april kl. 16:00\n\nFlisa (https://www.google.com/maps/search/
+ ?api=1&query=Flisa)\n\nFlisa\n\nVi gleder oss til å ta imot 350 ungdommer
+  fra hele Innlandet til UKM fylkesfestival 23.-25. april 2027!\nMeld deg p
+ å din lokale UKM-festival først - her finner du den: https://www.ukm.no/
+ ?steder=Innlandet\nHåper vi sees!\n\nKontaktpersoner\nAnn-Kristin Hellebe
+ rg\nTelefon: 95866740\nE-post: ann-kristin.helleberg@innlandetfylke.no\n\n
+ Gaute Schrøder\nTelefon: 45667735\nE-post: gausch@innlandetfylke.no\n\nLi
+ nn Hege Sagen\nTelefon: 92319722\nE-post: linnhegesagen@gmail.com\n\nProgr
+ amProgram: https://www.ukm.no/arrangement/2027-innlandet-ukm-festivaleniin
+ nlandet2027/program\n\nPåmeldtePåmeldte: https://www.ukm.no/arrangement/
+ 2027-innlandet-ukm-festivaleniinnlandet2027/deltagere\n\nBilder og videoer
+ Bilder og videoer: https://www.ukm.no/arrangement/2027-innlandet-ukm-festi
+ valeniinnlandet2027/media\n\nPåmeldingsfrist – delta: 09.04.2027 kl. 23
+ :59\nPåmeldingsfrist – bidra bak scenen: 09.04.2027 kl. 23:59\nArrangem
+ entsbilde: https://sys.ukm.no/2027-innlandet-ukm-festivaleniinnlandet2027/
+ files/2026/12/UKM-Innlandet-ny-logo-1200x854.png
+LOCATION:Flisa
+URL:https://www.ukm.no/arrangement/2027-innlandet-ukm-festivaleniinnlandet2
+ 027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR

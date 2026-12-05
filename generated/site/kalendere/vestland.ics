@@ -9,27 +9,25 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9909@ukm-kalendere
-DTSTAMP:20261025T121149Z
+DTSTAMP:20261205T132753Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261025T121149Z
-SEQUENCE:0
-DTSTART:20261101T225900Z
+LAST-MODIFIED:20261205T132753Z
+SEQUENCE:1
+DTSTART:20270101T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – Askøy og Øygarden
 DESCRIPTION:Frist for å melde seg på bak scenen til Askøy og Øygarden.\
- nPåmeldingsfrist: 01.11.2026 kl. 23:59 (norsk tid).\n\nAskøy og Øygarde
+ nPåmeldingsfrist: 01.01.2027 kl. 23:59 (norsk tid).\n\nAskøy og Øygarde
  n\n\nlørdag 13. februar kl. 12:00 - 13:00\n\nAskøy\, Øygarden\n\nAskøy
   og Øygarden: https://sys.ukm.no/2027-askoy-oygarden-askoyogoygarden/file
- s/2026/10/pexels-audio-1851517_1920-1800x1200.jpg\n\nhttps://delta.ukm.no/
- ukmid/pamelding/4627-9909/\n\nKontaktpersoner\nBjørn Andersen\nTelefon: 9
- 0656836\nE-post: bjorn.andersen@oygarden.kommune.no\n\nHilde Kristin Egela
- nd\nTelefon: 97585142\nE-post: hilde.egeland@oygarden.kommune.no\n\nNina M
- athisen\nTelefon: 90538791\nE-post: nina.mathisen@askoy.kommune.no\n\nPåm
- elding – Øygarden: https://delta.ukm.no/ukmid/pamelding/4626-9909/\nPå
- meldingsfrist – delta: 17.01.2027 kl. 23:59\nPåmeldingsfrist – bidra 
- bak scenen: 01.11.2026 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/20
- 27-askoy-oygarden-askoyogoygarden/files/2026/10/pexels-audio-1851517_1920-
- 1200x800.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-askoy-
- oygarden-askoyogoygarden
+ s/2026/10/pexels-audio-1851517_1920-1200x800.jpg\n\nhttps://delta.ukm.no/u
+ kmid/pamelding/4627-9909/\n\nKontaktpersoner\nBjørn Andersen\nTelefon: 90
+ 656836\nE-post: bjorn.andersen@oygarden.kommune.no\n\nHilde Kristin Egelan
+ d\nTelefon: 97585142\nE-post: hilde.egeland@oygarden.kommune.no\n\nNina Ma
+ thisen\nTelefon: 90538791\nE-post: nina.mathisen@askoy.kommune.no\n\nPåme
+ lding – Øygarden: https://delta.ukm.no/ukmid/pamelding/4626-9909/\nPåm
+ eldingsfrist – delta: 17.01.2027 kl. 23:59\nPåmeldingsfrist – bidra b
+ ak scenen: 01.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arra
+ ngement/2027-askoy-oygarden-askoyogoygarden
 LOCATION:\, Askøy\, Øygarden
 URL:https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden
 STATUS:CONFIRMED
@@ -549,26 +547,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9909@ukm-kalendere
-DTSTAMP:20261025T111629Z
+DTSTAMP:20261205T132753Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
+LAST-MODIFIED:20261205T132753Z
+SEQUENCE:2
 DTSTART:20270213T110000Z
 DTEND:20270213T120000Z
 SUMMARY:Askøy og Øygarden
 DESCRIPTION:Askøy og Øygarden\n\nlørdag 13. februar kl. 12:00 - 13:00\n\
  nAskøy\, Øygarden\n\nAskøy og Øygarden: https://sys.ukm.no/2027-askoy-
- oygarden-askoyogoygarden/files/2026/10/pexels-audio-1851517_1920-1800x1200
- .jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4627-9909/\n\nKontaktpersoner
- \nBjørn Andersen\nTelefon: 90656836\nE-post: bjorn.andersen@oygarden.komm
- une.no\n\nHilde Kristin Egeland\nTelefon: 97585142\nE-post: hilde.egeland@
- oygarden.kommune.no\n\nNina Mathisen\nTelefon: 90538791\nE-post: nina.math
- isen@askoy.kommune.no\n\nPåmelding – Øygarden: https://delta.ukm.no/uk
- mid/pamelding/4626-9909/\nPåmeldingsfrist – delta: 17.01.2027 kl. 23:59
- \nPåmeldingsfrist – bidra bak scenen: 01.11.2026 kl. 23:59\nArrangement
- sbilde: https://sys.ukm.no/2027-askoy-oygarden-askoyogoygarden/files/2026/
- 10/pexels-audio-1851517_1920-1200x800.jpg\nArrangementsside: https://www.u
- km.no/arrangement/2027-askoy-oygarden-askoyogoygarden
+ oygarden-askoyogoygarden/files/2026/10/pexels-audio-1851517_1920-1200x800.
+ jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4627-9909/\n\nKontaktpersoner\
+ nBjørn Andersen\nTelefon: 90656836\nE-post: bjorn.andersen@oygarden.kommu
+ ne.no\n\nHilde Kristin Egeland\nTelefon: 97585142\nE-post: hilde.egeland@o
+ ygarden.kommune.no\n\nNina Mathisen\nTelefon: 90538791\nE-post: nina.mathi
+ sen@askoy.kommune.no\n\nPåmelding – Øygarden: https://delta.ukm.no/ukm
+ id/pamelding/4626-9909/\nPåmeldingsfrist – delta: 17.01.2027 kl. 23:59\
+ nPåmeldingsfrist – bidra bak scenen: 01.01.2027 kl. 23:59\nArrangements
+ side: https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden
 LOCATION:\, Askøy\, Øygarden
 URL:https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden
 STATUS:CONFIRMED
