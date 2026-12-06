@@ -2975,94 +2975,6 @@
       "event": {
         "all_day": false,
         "calendars": [
-          "innlandet"
-        ],
-        "description": "Dans og dokumentar: Ta plass i eige liv\n\nlørdag 5. desember kl. 12:00 - 17:00\n\nVang\n\nHar du lyst til å danse eller vere med i ein dokumentar om ungdomslivet i Vang? Då håpar vi du kjem på workshop! 🎬\n\n📅 Laurdag 5. desember kl. 12.00–17.00\n📍 Vangshallen\n\nVi prøver ut dans med koreografen vår, Celine, og snakkar om kva de har lyst til å vise og fortelje om ungdomslivet i Vang. Du kan vere med på dans, bidra i dokumentaren eller prøve begge delar.\n\nDet blir mat og god stemning! Ta gjerne med ein ven.\n\nDans og dokumentar: Ta plass i eige liv: https://sys.ukm.no/2026-vang-vang/files/2026/12/ovreEikerDansekompani_martinDavidsenEgeland_20260622-1200x960.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3454-10042/\n\nKontaktpersoner\nYvonne Mæland\nTelefon: 48226659\nE-post: Yvonne.Meland@vang.kommune.no\n\nPåmeldingsfrist – delta: 04.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-vang-vang",
-        "end": "2026-12-05T17:00:00+01:00",
-        "expires": "2026-12-05T17:00:00+01:00",
-        "id": "10042",
-        "location": "Vang",
-        "start": "2026-12-05T12:00:00+01:00",
-        "status": "CONFIRMED",
-        "title": "Dans og dokumentar: Ta plass i eige liv",
-        "uid": "ukm-arrangement-10042@ukm-kalendere",
-        "url": "https://www.ukm.no/arrangement/2026-vang-vang"
-      },
-      "page": {
-        "displayed_times": [
-          "12:00",
-          "17:00"
-        ],
-        "text": "Dans og dokumentar: Ta plass i eige liv\n\nlørdag 5. desember kl. 12:00 - 17:00\n\nVang\n\nHar du lyst til å danse eller vere med i ein dokumentar om ungdomslivet i Vang? Då håpar vi du kjem på workshop! 🎬\n\n📅 Laurdag 5. desember kl. 12.00–17.00\n📍 Vangshallen\n\nVi prøver ut dans med koreografen vår, Celine, og snakkar om kva de har lyst til å vise og fortelje om ungdomslivet i Vang. Du kan vere med på dans, bidra i dokumentaren eller prøve begge delar.\n\nDet blir mat og god stemning! Ta gjerne med ein ven.\n\nDans og dokumentar: Ta plass i eige liv: https://sys.ukm.no/2026-vang-vang/files/2026/12/ovreEikerDansekompani_martinDavidsenEgeland_20260622-1200x960.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3454-10042/\n\nKontaktpersoner\nYvonne Mæland\nTelefon: 48226659\nE-post: Yvonne.Meland@vang.kommune.no",
-        "title": "Dans og dokumentar: Ta plass i eige liv"
-      },
-      "raw": {
-        "beskrivelse": "Har du lyst til å danse eller vere med i ein dokumentar om ungdomslivet i Vang? Då håpar vi du kjem på workshop! 🎬\r\n\r\n📅 Laurdag 5. desember kl. 12.00–17.00\r\n📍 Vangshallen\r\n\r\nVi prøver ut dans med koreografen vår, Celine, og snakkar om kva de har lyst til å vise og fortelje om ungdomslivet i Vang. Du kan vere med på dans, bidra i dokumentaren eller prøve begge delar.\r\n\r\nDet blir mat og god stemning! Ta gjerne med ein ven.",
-        "fylke": {
-          "active": true,
-          "attributes": null,
-          "fake": false,
-          "id": 34,
-          "kommuner": {
-            "id": null
-          },
-          "link": "innlandet",
-          "navn": "Innlandet",
-          "nettverk_omrade": null
-        },
-        "id": 10042,
-        "kommuner": [
-          {
-            "fylke_id": 34,
-            "fylke_navn": "Innlandet",
-            "id": 3454,
-            "navn": "Vang",
-            "path": "/vang/"
-          }
-        ],
-        "navn": "Dans og dokumentar: Ta plass i eige liv",
-        "paamelding_lenker": [
-          {
-            "id": 3454,
-            "lenke": "https://delta.ukm.no/ukmid/pamelding/3454-10042/",
-            "type": "kommune"
-          }
-        ],
-        "paameldingsfrist_1": 1796428740,
-        "paameldingsfrist_1_date": {
-          "date": "2026-12-04 23:59:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "paameldingsfrist_2": 1802771252,
-        "paameldingsfrist_2_date": {
-          "date": "2027-02-16 09:47:32.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "path": "2026-vang-vang",
-        "start": 1796472000,
-        "start_date": {
-          "date": "2026-12-05 12:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "sted": "Vang",
-        "stop": 1796490000,
-        "stop_date": {
-          "date": "2026-12-05 17:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "type": "kommune",
-        "url": "https://sys.ukm.no/2026-vang-vang/",
-        "utvidet_gui": false
-      }
-    },
-    {
-      "event": {
-        "all_day": false,
-        "calendars": [
           "trondelag"
         ],
         "description": "Mangakurs\n\nmandag 7. desember kl. 16:00 - 19:00\n\nLevanger bibliotek\n\nLevanger\n\nVil du lære å tegne manga? Bli med på mangakurs!\n\nDette kurset egner seg perfekt for deg som vil lære mer om mangategning. Kurset åpner med en gjennomgang av mangaens særegne trekk, før du får veiledning og tips til hvordan du kan tegne i manga-stil. Det er ingen krav til deltakernes forkunnskaper, og både erfarne tegnere og nybegynnere er hjertelig velkommen. Kursholderen har med utstyr til bruk under kurset, så du trenger bare å stille med nysgjerrighet, lærelyst og gode vibes!\n\nKursholder Hiwar Nheli er forfatter og illustratør og har utgitt mangaserien Mantikorens Kongerike.\n\nKurset er for ungdom mellom 10 og 20 år.\nKurset holdes i 2. etasje over biblioteket, inngang fra baksiden av bygget. Det serveres pizza fra kl. 15.30 :)\n\nPåmelding via FRISKUS her: https://levanger.friskus.com/events/c9b5d0d1-fe52-4c65-bc8b-e0cad637a6d4\n\nMangakurs: https://sys.ukm.no/2026-levanger-mangakurs/files/2026/12/Design-uten-navn-15-960x1200.png\n\nKontaktpersoner\nSiri Okkenhaug Bævre\nTelefon: 96949811\nE-post: siba@levanger.kommune.no\n\nPåmeldingsfrist – delta: 06.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-levanger-mangakurs",
@@ -17846,5 +17758,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-05T13:27:53.261225+00:00"
+  "generated_at": "2026-12-06T13:39:06.383917+00:00"
 }

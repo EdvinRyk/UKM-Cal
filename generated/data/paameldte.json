@@ -1,7 +1,7 @@
 {
-  "antall_arrangementer": 168,
-  "antall_deltakernavn_i_innslag": 179,
-  "antall_innslag": 557,
+  "antall_arrangementer": 167,
+  "antall_deltakernavn_i_innslag": 183,
+  "antall_innslag": 564,
   "arrangementer": [
     {
       "antall_innslag": 10,
@@ -182,33 +182,6 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9995",
       "navn": "KickOff i Harstad"
-    },
-    {
-      "antall_innslag": 3,
-      "arrangement_id": "10042",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-vang-vang",
-      "innslag": [
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262804",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262853",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "262917",
-          "navn": "Person innslag"
-        }
-      ],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10042",
-      "navn": "Dans og dokumentar: Ta plass i eige liv"
     },
     {
       "antall_innslag": 0,
@@ -862,10 +835,16 @@
       "navn": "Aure og Smøla 2027"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "9901",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-ringebu-ringebu",
       "innslag": [
+        {
+          "beskrivelse": "Jeg er en gitarist på 17 år fra ringebu. Jeg har spilt gitar i 3,5 år. Mine inspirasjoner er John Mayer, Stevie Ray Vaughan og Gary Moore. Jeg spiller ofte innenfor sjangeren blues/rock.",
+          "deltakernavn": [],
+          "id": "261756",
+          "navn": "Musikk innslag"
+        },
         {
           "beskrivelse": "Rå Søskenduo som skal blåse alle av banen",
           "deltakernavn": [],
@@ -1016,7 +995,7 @@
       "navn": "UKM Oppdal 2027"
     },
     {
-      "antall_innslag": 37,
+      "antall_innslag": 38,
       "arrangement_id": "9868",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-asker-asker",
       "innslag": [
@@ -1109,6 +1088,12 @@
           "deltakernavn": [],
           "id": "262580",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Vi er 2 jenter som har likt dans siden vi var rundt 8, og lager egen koregrafi.",
+          "deltakernavn": [],
+          "id": "262934",
+          "navn": "Dans innslag"
         },
         {
           "beskrivelse": "Hei!\nJeg har veldig lyst til å være konferansier på UKM! I fjor var jeg med som deltaker i band, og syntes det var utrolig gøy. Bandet mitt har dessverre blitt oppløst, men jeg hadde fortsatt veldig lyst til å være med på UKM i år. Derfor tenkte jeg at konferansier kunne være en spennende mulighet! Jeg går musikklinjen på Rud og har flere års erfaring med musikal og sceneopptreden. Jeg er veldig glad i skuespill, komedie og formidling, og synes det er gøy å underholde og engasjere andre. Jeg tror derfor konferansierrollen hadde passet meg veldig godt, og hadde syntes det var utrolig gøy å få prøve meg!",
@@ -1519,7 +1504,7 @@
       "navn": "Kvitsøy og Randaberg"
     },
     {
-      "antall_innslag": 3,
+      "antall_innslag": 4,
       "arrangement_id": "10087",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027biblioteketcarbon",
       "innslag": [
@@ -1539,6 +1524,12 @@
           "beskrivelse": "Kunstner",
           "deltakernavn": [],
           "id": "262911",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Engasjert kreativ jente fra Hegra",
+          "deltakernavn": [],
+          "id": "262943",
           "navn": "Utstilling innslag"
         }
       ],
@@ -1895,10 +1886,17 @@
       "navn": "Sola 2027"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "10069",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-stryn-ukmstryn2027",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Vi liker å synge danse osv\nVi liker fotball handball turn",
+          "deltakernavn": [],
+          "id": "262946",
+          "navn": "Musikk innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10069",
       "navn": "UKM Stryn 2027"
     },
@@ -2412,7 +2410,7 @@
       "navn": "Lokalmønstring Levanger"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10037",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-bodo-bodo",
       "innslag": [
@@ -2420,6 +2418,12 @@
           "beskrivelse": "Samsara er et ungt alternativrockband fra Bodø med røtter i punk og metal, store ambisjoner og et sterkt engasjement for levende musikk.",
           "deltakernavn": [],
           "id": "262933",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Vi ska spill gitar og syng, noe vi ikke e sånn sykt god på.",
+          "deltakernavn": [],
+          "id": "262937",
           "navn": "Musikk innslag"
         }
       ],
@@ -3289,10 +3293,18 @@
       "navn": "UKM Namdalseid 2027"
     },
     {
-      "antall_innslag": 5,
+      "antall_innslag": 6,
       "arrangement_id": "9957",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-eigersund-eigersund",
       "innslag": [
+        {
+          "beskrivelse": "Jeg er 14 år og er en selv lært danser siden jeg var 2 og elsker musikk og ting som man kan bruke musikk til det å vise hva jeg mener selv synes jeg er ekstremt viktig",
+          "deltakernavn": [
+            "Synne Adelen Sommer"
+          ],
+          "id": "262938",
+          "navn": "Dans - Synne Adelen Sommer"
+        },
         {
           "beskrivelse": "Jeg er en sjonglør som stadig får bedre erfaring i å gjøre det jeg liker aller best. Jeg har opptrådt hvert år siden 2023, noe som viser min interesse for å stå på scenen og vise hvem jeg er. Har også opptrådt på en rekke andre arrangement",
           "deltakernavn": [
@@ -3657,7 +3669,7 @@
       "navn": "UKM BAMBLE JUNIOR"
     },
     {
-      "antall_innslag": 21,
+      "antall_innslag": 22,
       "arrangement_id": "9910",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante",
       "innslag": [
@@ -3689,6 +3701,12 @@
           "beskrivelse": "Hei! Jeg heter Dilay, er 12 år gammel og har danset K-pop siden 2023. Jeg begynte faktisk å like K-pop på ordentlig i 2025!",
           "deltakernavn": [],
           "id": "262410",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Vi er Starlit – en vennegjeng født i 2014 som har kjent hverandre ganske lenge! Selv om vi kommer fra forskjellige land og har ulike hobbyer, elsker vi alle å danse og vi ser veldig opp til mange K-pop-grupper. I mai begynte hele gjengen vår å komme hit til ISAK sammen, og nå gleder vi oss skikkelig til å vise hva vi har øvd på!",
+          "deltakernavn": [],
+          "id": "262780",
           "navn": "Dans innslag"
         },
         {
@@ -4104,7 +4122,7 @@
       "navn": "Tokke og Vinje"
     },
     {
-      "antall_innslag": 13,
+      "antall_innslag": 16,
       "arrangement_id": "9804",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-balsfjord-ukmbalsfjord2027",
       "innslag": [
@@ -4194,6 +4212,30 @@
             "Vida Reinholdtsen"
           ],
           "id": "261355",
+          "navn": "Vida Reinholdtsen"
+        },
+        {
+          "beskrivelse": "Flink piansit",
+          "deltakernavn": [
+            "Vida Reinholtsen"
+          ],
+          "id": "262939",
+          "navn": "Vida Reinholdtsen"
+        },
+        {
+          "beskrivelse": "Kreativ",
+          "deltakernavn": [
+            "Vida Reinholtsen"
+          ],
+          "id": "262944",
+          "navn": "Vida Reinholdtsen"
+        },
+        {
+          "beskrivelse": "Kreativ",
+          "deltakernavn": [
+            "Vida Reinholtsen"
+          ],
+          "id": "262945",
           "navn": "Vida Reinholdtsen"
         },
         {
@@ -5096,5 +5138,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-05T13:27:53.261225+00:00"
+  "oppdatert": "2026-12-06T13:39:06.383917+00:00"
 }
