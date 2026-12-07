@@ -250,6 +250,24 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10101@ukm-kalendere
+DTSTAMP:20261207T153846Z
+CREATED:20261207T153846Z
+LAST-MODIFIED:20261207T153846Z
+SEQUENCE:0
+DTSTART:20270212T170000Z
+DTEND:20270212T210000Z
+SUMMARY:Ringsaker
+DESCRIPTION:Ringsaker\n\nfredag 12. februar kl. 18:00 - 22:00\n\nhttps://de
+ lta.ukm.no/ukmid/pamelding/3411-10101/\n\nKontaktpersoner\nKaja Aadne Thor
+ esen\nTelefon: 47341626\nE-post: kajthor@ringsaker.kommune.no\n\nArrangeme
+ ntsside: https://www.ukm.no/arrangement/2027-ringsaker-ringsakerukm
+LOCATION:\, Ringsaker
+URL:https://www.ukm.no/arrangement/2027-ringsaker-ringsakerukm
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10018@ukm-kalendere
 DTSTAMP:20261117T051659Z
 CREATED:20261110T051208Z

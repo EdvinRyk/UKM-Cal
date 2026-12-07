@@ -150,6 +150,30 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10099@ukm-kalendere
+DTSTAMP:20261207T153846Z
+CREATED:20261207T153846Z
+LAST-MODIFIED:20261207T153846Z
+SEQUENCE:0
+DTSTART:20270131T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Ålesund 2027 - Parken Kulturhu
+ s
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Ålesund 2027 - P
+ arken Kulturhus.\nPåmeldingsfrist: 31.01.2027 kl. 23:59 (norsk tid).\n\nU
+ KM Ålesund 2027 - Parken Kulturhus\n\nlørdag 20. februar kl. 18:00 - sø
+ ndag 21. februar kl. 21:00\n\nParken kulturhus\n\nÅlesund\n\nhttps://delt
+ a.ukm.no/ukmid/pamelding/1508-10099/\n\nKontaktpersoner\nKarina Sundby\nTe
+ lefon: 95469946\nE-post: karina.sundby@alesund.kommune.no\n\nPåmeldingsfr
+ ist – delta: 07.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen
+ : 31.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2
+ 027-alesund-alesund
+LOCATION:Parken kulturhus\, Ålesund
+URL:https://www.ukm.no/arrangement/2027-alesund-alesund
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10099@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9953@ukm-kalendere
 DTSTAMP:20261114T051029Z
 CREATED:20261025T111128Z
@@ -191,6 +215,51 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10100@ukm-kalendere
+DTSTAMP:20261207T153846Z
+CREATED:20261207T153846Z
+LAST-MODIFIED:20261207T153846Z
+SEQUENCE:0
+DTSTART:20270214T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Ålesund 2027 - Gomerhuset
+DESCRIPTION:Frist for å melde seg på bak scenen til Ålesund 2027 - Gomer
+ huset.\nPåmeldingsfrist: 14.02.2027 kl. 23:59 (norsk tid).\n\nÅlesund 20
+ 27 - Gomerhuset\n\nlørdag 6. mars kl. 18:00 - 21:00\n\nGomerhuset\n\nÅle
+ sund\n\nhttps://delta.ukm.no/ukmid/pamelding/1508-10100/\n\nKontaktpersone
+ r\nKarina Sundby\nTelefon: 95469946\nE-post: karina.sundby@alesund.kommune
+ .no\n\nMay Kristin Skodjevåg\nTelefon: 99157557\nE-post: May.Kristin.Skod
+ jevag@alesund.kommune.no\n\nPåmeldingsfrist – delta: 21.02.2027 kl. 23:
+ 59\nPåmeldingsfrist – bidra bak scenen: 14.02.2027 kl. 23:59\nArrangeme
+ ntsside: https://www.ukm.no/arrangement/2027-alesund-ukmalesund2027-gomerh
+ uset
+LOCATION:Gomerhuset\, Ålesund
+URL:https://www.ukm.no/arrangement/2027-alesund-ukmalesund2027-gomerhuset
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10100@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10099@ukm-kalendere
+DTSTAMP:20261207T153846Z
+CREATED:20261207T153846Z
+LAST-MODIFIED:20261207T153846Z
+SEQUENCE:0
+DTSTART:20270220T170000Z
+DTEND:20270221T200000Z
+SUMMARY:UKM Ålesund 2027 - Parken Kulturhus
+DESCRIPTION:UKM Ålesund 2027 - Parken Kulturhus\n\nlørdag 20. februar kl.
+  18:00 - søndag 21. februar kl. 21:00\n\nParken kulturhus\n\nÅlesund\n\n
+ https://delta.ukm.no/ukmid/pamelding/1508-10099/\n\nKontaktpersoner\nKarin
+ a Sundby\nTelefon: 95469946\nE-post: karina.sundby@alesund.kommune.no\n\nP
+ åmeldingsfrist – delta: 07.02.2027 kl. 23:59\nPåmeldingsfrist – bidr
+ a bak scenen: 31.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/a
+ rrangement/2027-alesund-alesund
+LOCATION:Parken kulturhus\, Ålesund
+URL:https://www.ukm.no/arrangement/2027-alesund-alesund
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10091@ukm-kalendere
 DTSTAMP:20261204T051929Z
 CREATED:20261204T051929Z
@@ -215,6 +284,28 @@ URL:https://www.ukm.no/arrangement/2027-sula-sula
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10091@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10100@ukm-kalendere
+DTSTAMP:20261207T153846Z
+CREATED:20261207T153846Z
+LAST-MODIFIED:20261207T153846Z
+SEQUENCE:0
+DTSTART:20270306T170000Z
+DTEND:20270306T200000Z
+SUMMARY:Ålesund 2027 - Gomerhuset
+DESCRIPTION:Ålesund 2027 - Gomerhuset\n\nlørdag 6. mars kl. 18:00 - 21:00
+ \n\nGomerhuset\n\nÅlesund\n\nhttps://delta.ukm.no/ukmid/pamelding/1508-10
+ 100/\n\nKontaktpersoner\nKarina Sundby\nTelefon: 95469946\nE-post: karina.
+ sundby@alesund.kommune.no\n\nMay Kristin Skodjevåg\nTelefon: 99157557\nE-
+ post: May.Kristin.Skodjevag@alesund.kommune.no\n\nPåmeldingsfrist – del
+ ta: 21.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 14.02.202
+ 7 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-alesund
+ -ukmalesund2027-gomerhuset
+LOCATION:Gomerhuset\, Ålesund
+URL:https://www.ukm.no/arrangement/2027-alesund-ukmalesund2027-gomerhuset
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9923@ukm-kalendere

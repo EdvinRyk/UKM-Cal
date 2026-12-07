@@ -1037,6 +1037,24 @@
     {
       "all_day": false,
       "calendars": [
+        "moreogromsdal"
+      ],
+      "description": "Frist for å melde seg på bak scenen til UKM Ålesund 2027 - Parken Kulturhus.\nPåmeldingsfrist: 31.01.2027 kl. 23:59 (norsk tid).\n\nUKM Ålesund 2027 - Parken Kulturhus\n\nlørdag 20. februar kl. 18:00 - søndag 21. februar kl. 21:00\n\nParken kulturhus\n\nÅlesund\n\nhttps://delta.ukm.no/ukmid/pamelding/1508-10099/\n\nKontaktpersoner\nKarina Sundby\nTelefon: 95469946\nE-post: karina.sundby@alesund.kommune.no\n\nPåmeldingsfrist – delta: 07.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 31.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-alesund-alesund",
+      "end": null,
+      "expires": "2027-02-21T21:00:00+01:00",
+      "id": "10099-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Parken kulturhus, Ålesund",
+      "parent_uid": "ukm-arrangement-10099@ukm-kalendere",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Ålesund 2027 - Parken Kulturhus",
+      "uid": "ukm-bak-scenen-frist-10099@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-alesund-alesund"
+    },
+    {
+      "all_day": false,
+      "calendars": [
         "agder"
       ],
       "description": "Frist for å melde seg på bak scenen til Tvedestrand.\nPåmeldingsfrist: 07.02.2027 kl. 23:59 (norsk tid).\n\nTvedestrand\n\nlørdag 20. februar kl. 18:00 - 21:00\n\nDet blir Tvedestrand UKM i 2027 også!\n\nUKM er for deg mellom 10 – 20 år. Du kan vise frem noe, danse, synge, opptre med band, vise en film, spille musikk, spille en teatersnutt, utstille noe du har laget, sydd, tegnet, skrevet, brodert, skapt.... Det kan være hva som helst!\nOg så trenger vi deg som vil hjelpe bak scenen med å rigge til, ta foto og filme det hele. Hvis du ikke har gjort det før, gjør det ingenting. Du får lære av de som kan det.\n\nBli med og meld deg på!\n\nTvedestrand: https://sys.ukm.no/2027-tvedestrand-tvedestrandukm/files/2026/10/P1228584-3.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4213-9931/\n\nKontaktpersoner\nFranziska Rüttimann Storemyr\nTelefon: 47667687\nE-post: franziska.ruttimann.storemyr@tvedestrand.kommune.no\n\nPåmeldingsfrist – delta: 07.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 07.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-tvedestrand-tvedestrandukm",
@@ -1483,6 +1501,24 @@
       "title": "Påmeldingsfrist bak scenen – Lierne, Namsskogan og Raarvihke - Røyrvik",
       "uid": "ukm-bak-scenen-frist-10083@ukm-kalendere",
       "url": "https://www.ukm.no/arrangement/2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "description": "Frist for å melde seg på bak scenen til Ålesund 2027 - Gomerhuset.\nPåmeldingsfrist: 14.02.2027 kl. 23:59 (norsk tid).\n\nÅlesund 2027 - Gomerhuset\n\nlørdag 6. mars kl. 18:00 - 21:00\n\nGomerhuset\n\nÅlesund\n\nhttps://delta.ukm.no/ukmid/pamelding/1508-10100/\n\nKontaktpersoner\nKarina Sundby\nTelefon: 95469946\nE-post: karina.sundby@alesund.kommune.no\n\nMay Kristin Skodjevåg\nTelefon: 99157557\nE-post: May.Kristin.Skodjevag@alesund.kommune.no\n\nPåmeldingsfrist – delta: 21.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 14.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-alesund-ukmalesund2027-gomerhuset",
+      "end": null,
+      "expires": "2027-03-06T21:00:00+01:00",
+      "id": "10100-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Gomerhuset, Ålesund",
+      "parent_uid": "ukm-arrangement-10100@ukm-kalendere",
+      "start": "2027-02-14T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Ålesund 2027 - Gomerhuset",
+      "uid": "ukm-bak-scenen-frist-10100@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-alesund-ukmalesund2027-gomerhuset"
     },
     {
       "all_day": false,
@@ -2887,94 +2923,6 @@
       "event": {
         "all_day": false,
         "calendars": [
-          "troms"
-        ],
-        "description": "KickOff i Harstad\n\nlørdag 5. desember kl. 11:30 - søndag 6. desember kl. 18:00\n\nHarstad Fritidssenter\n\nHarstad - Hárstták\n\nEt påfyll med inspirasjon til hva du kan melde på UKM 2027!\n\nDette er en glimrende mulighet til å jobbe med innslag til UKM, lære noe nytt, være sosial og utforske nye uttrykk!\n\nDet blir teaterverksted, koreografiverksted og låtskrivekurs. Eller du kan bli med i matgruppa og være med å produsere mat til deltakerne og lage god stemning! Eller du kan lære mer om media, du får opplæring i å lage en nyhetsartikkel.\n\n🎭Teaterverkstedet ledes av skuespiller Alexander Martinsen, som har lang erfaring som både skuespiller, instruktør og regissør. Her får deltakerne utforske karakterarbeid, improvisasjon og utvikle korte scener som kan egne seg for UKM-scenen.\n\n🕺Koreografiverkstedet holdes av Navid Rezvani, profesjonell danser, koreograf og grunnlegger av Orbit Battles. Deltakerne lærer både koreografi og hvordan de selv kan utvikle egne sceniske uttrykk.\n\n🎵Låtskriverkurset ledes av Lisa Skoglund, musiker, komponist og låtskriver med over 20 års erfaring. Kurset gir konkrete verktøy for å skrive tekster, melodier og arrangementer, med fokus på kreativitet og personlig uttrykk.\n\n🗞️Harstad Tidende sin ungdomssatsning HT UNG stiller med mediekurs, hvor de gir opplæring i journalistikk, kildekritikk og det å bruke stemmen sin, deltakerne får gjennom kurset skape en video om UKM.\n\nTid:\nLørdag 5. og søndag 6. desember kl. 11:30-18:30\nMedia og matgruppa møter på fredag 16:00-19:00 for forberedelser.\n\nSted: Harstad Fritidssenter\nPåmeldingsfrist 30. november\n\nArrangementet er gratis og påmelding er bindende. Det er begrenset antall plasser.\nHelgen skjer i samarbeid med HATS som stiller med instruktører, HT UNG som stiller med mediakurs, og med støtte fra UKMs stimuleringsmidler.\n\nKickOff i Harstad: https://sys.ukm.no/2026-harstad-hrsttk-ukmkick-offiharstad/files/2026/10/0BAA783B-736C-40F9-9990-35745536DF15-807x1200.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/5503-9995/\n\nKontaktpersoner\nArne-Sigurd Fagerli\nTelefon: 90967095\nE-post: arne-sigurd.fagerli@harstad.kommune.no\n\nPåmeldingsfrist – delta: 03.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-harstad-hrsttk-ukmkick-offiharstad",
-        "end": "2026-12-06T18:00:00+01:00",
-        "expires": "2026-12-06T18:00:00+01:00",
-        "id": "9995",
-        "location": "Harstad Fritidssenter, Harstad - Hárstták",
-        "start": "2026-12-05T11:30:00+01:00",
-        "status": "CONFIRMED",
-        "title": "KickOff i Harstad",
-        "uid": "ukm-arrangement-9995@ukm-kalendere",
-        "url": "https://www.ukm.no/arrangement/2026-harstad-hrsttk-ukmkick-offiharstad"
-      },
-      "page": {
-        "displayed_times": [
-          "11:30",
-          "18:00"
-        ],
-        "text": "KickOff i Harstad\n\nlørdag 5. desember kl. 11:30 - søndag 6. desember kl. 18:00\n\nHarstad Fritidssenter\n\nHarstad - Hárstták\n\nEt påfyll med inspirasjon til hva du kan melde på UKM 2027!\n\nDette er en glimrende mulighet til å jobbe med innslag til UKM, lære noe nytt, være sosial og utforske nye uttrykk!\n\nDet blir teaterverksted, koreografiverksted og låtskrivekurs. Eller du kan bli med i matgruppa og være med å produsere mat til deltakerne og lage god stemning! Eller du kan lære mer om media, du får opplæring i å lage en nyhetsartikkel.\n\n🎭Teaterverkstedet ledes av skuespiller Alexander Martinsen, som har lang erfaring som både skuespiller, instruktør og regissør. Her får deltakerne utforske karakterarbeid, improvisasjon og utvikle korte scener som kan egne seg for UKM-scenen.\n\n🕺Koreografiverkstedet holdes av Navid Rezvani, profesjonell danser, koreograf og grunnlegger av Orbit Battles. Deltakerne lærer både koreografi og hvordan de selv kan utvikle egne sceniske uttrykk.\n\n🎵Låtskriverkurset ledes av Lisa Skoglund, musiker, komponist og låtskriver med over 20 års erfaring. Kurset gir konkrete verktøy for å skrive tekster, melodier og arrangementer, med fokus på kreativitet og personlig uttrykk.\n\n🗞️Harstad Tidende sin ungdomssatsning HT UNG stiller med mediekurs, hvor de gir opplæring i journalistikk, kildekritikk og det å bruke stemmen sin, deltakerne får gjennom kurset skape en video om UKM.\n\nTid:\nLørdag 5. og søndag 6. desember kl. 11:30-18:30\nMedia og matgruppa møter på fredag 16:00-19:00 for forberedelser.\n\nSted: Harstad Fritidssenter\nPåmeldingsfrist 30. november\n\nArrangementet er gratis og påmelding er bindende. Det er begrenset antall plasser.\nHelgen skjer i samarbeid med HATS som stiller med instruktører, HT UNG som stiller med mediakurs, og med støtte fra UKMs stimuleringsmidler.\n\nKickOff i Harstad: https://sys.ukm.no/2026-harstad-hrsttk-ukmkick-offiharstad/files/2026/10/0BAA783B-736C-40F9-9990-35745536DF15-807x1200.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/5503-9995/\n\nKontaktpersoner\nArne-Sigurd Fagerli\nTelefon: 90967095\nE-post: arne-sigurd.fagerli@harstad.kommune.no",
-        "title": "KickOff i Harstad"
-      },
-      "raw": {
-        "beskrivelse": "Et påfyll med inspirasjon til hva du kan melde på UKM 2027!\r\n\r\nDette er en glimrende mulighet til å jobbe med innslag til UKM, lære noe nytt, være sosial og utforske nye uttrykk!\r\n\r\nDet blir teaterverksted, koreografiverksted og låtskrivekurs. Eller du kan bli med i matgruppa og være med å produsere mat til deltakerne og lage god stemning! Eller du kan lære mer om media, du får opplæring i å lage en nyhetsartikkel.\r\n\r\n🎭Teaterverkstedet ledes av skuespiller Alexander Martinsen, som har lang erfaring som både skuespiller, instruktør og regissør. Her får deltakerne utforske karakterarbeid, improvisasjon og utvikle korte scener som kan egne seg for UKM-scenen.\r\n\r\n🕺Koreografiverkstedet holdes av Navid Rezvani, profesjonell danser, koreograf og grunnlegger av Orbit Battles. Deltakerne lærer både koreografi og hvordan de selv kan utvikle egne sceniske uttrykk.\r\n\r\n🎵Låtskriverkurset ledes av Lisa Skoglund, musiker, komponist og låtskriver med over 20 års erfaring. Kurset gir konkrete verktøy for å skrive tekster, melodier og arrangementer, med fokus på kreativitet og personlig uttrykk.\r\n\r\n🗞️Harstad Tidende sin ungdomssatsning HT UNG stiller med mediekurs, hvor de gir opplæring i journalistikk, kildekritikk og det å bruke stemmen sin, deltakerne får gjennom kurset skape en video om UKM.\r\n\r\nTid:\r\nLørdag 5. og søndag 6. desember kl. 11:30-18:30\r\nMedia og matgruppa møter på fredag 16:00-19:00 for forberedelser.\r\n\r\nSted: Harstad Fritidssenter\r\nPåmeldingsfrist 30. november\r\n\r\nArrangementet er gratis og påmelding er bindende. Det er begrenset antall plasser.\r\nHelgen skjer i samarbeid med HATS som stiller med instruktører, HT UNG som stiller med mediakurs, og med støtte fra UKMs stimuleringsmidler.",
-        "fylke": {
-          "active": true,
-          "attributes": null,
-          "fake": false,
-          "id": 55,
-          "kommuner": {
-            "id": null
-          },
-          "link": "troms",
-          "navn": "Troms - Romsa - Tromssa",
-          "nettverk_omrade": null
-        },
-        "id": 9995,
-        "kommuner": [
-          {
-            "fylke_id": 55,
-            "fylke_navn": "Troms - Romsa - Tromssa",
-            "id": 5503,
-            "navn": "Harstad - Hárstták",
-            "path": "/harstad/"
-          }
-        ],
-        "navn": "KickOff i Harstad",
-        "paamelding_lenker": [
-          {
-            "id": 5503,
-            "lenke": "https://delta.ukm.no/ukmid/pamelding/5503-9995/",
-            "type": "kommune"
-          }
-        ],
-        "paameldingsfrist_1": 1796342340,
-        "paameldingsfrist_1_date": {
-          "date": "2026-12-03 23:59:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "paameldingsfrist_2": 1801316403,
-        "paameldingsfrist_2_date": {
-          "date": "2027-01-30 13:40:03.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "path": "2026-harstad-hrsttk-ukmkick-offiharstad",
-        "start": 1796470200,
-        "start_date": {
-          "date": "2026-12-05 11:30:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "sted": "Harstad Fritidssenter",
-        "stop": 1796580000,
-        "stop_date": {
-          "date": "2026-12-06 18:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "type": "kommune",
-        "url": "https://sys.ukm.no/2026-harstad-hrsttk-ukmkick-offiharstad/",
-        "utvidet_gui": false
-      }
-    },
-    {
-      "event": {
-        "all_day": false,
-        "calendars": [
           "trondelag"
         ],
         "description": "Mangakurs\n\nmandag 7. desember kl. 16:00 - 19:00\n\nLevanger bibliotek\n\nLevanger\n\nVil du lære å tegne manga? Bli med på mangakurs!\n\nDette kurset egner seg perfekt for deg som vil lære mer om mangategning. Kurset åpner med en gjennomgang av mangaens særegne trekk, før du får veiledning og tips til hvordan du kan tegne i manga-stil. Det er ingen krav til deltakernes forkunnskaper, og både erfarne tegnere og nybegynnere er hjertelig velkommen. Kursholderen har med utstyr til bruk under kurset, så du trenger bare å stille med nysgjerrighet, lærelyst og gode vibes!\n\nKursholder Hiwar Nheli er forfatter og illustratør og har utgitt mangaserien Mantikorens Kongerike.\n\nKurset er for ungdom mellom 10 og 20 år.\nKurset holdes i 2. etasje over biblioteket, inngang fra baksiden av bygget. Det serveres pizza fra kl. 15.30 :)\n\nPåmelding via FRISKUS her: https://levanger.friskus.com/events/c9b5d0d1-fe52-4c65-bc8b-e0cad637a6d4\n\nMangakurs: https://sys.ukm.no/2026-levanger-mangakurs/files/2026/12/Design-uten-navn-15-960x1200.png\n\nKontaktpersoner\nSiri Okkenhaug Bævre\nTelefon: 96949811\nE-post: siba@levanger.kommune.no\n\nPåmeldingsfrist – delta: 06.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-levanger-mangakurs",
@@ -3198,9 +3146,9 @@
             "type": "kommune"
           }
         ],
-        "paameldingsfrist_1": 1804463940,
+        "paameldingsfrist_1": 1804550340,
         "paameldingsfrist_1_date": {
-          "date": "2027-03-07 23:59:00.000000",
+          "date": "2027-03-08 23:59:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
@@ -3937,6 +3885,94 @@
       "event": {
         "all_day": false,
         "calendars": [
+          "buskerud"
+        ],
+        "description": "Kreativ Møteplass\n\nmandag 11. januar kl. 18:00 - 22:00\n\nKongsberg\n\nhttps://delta.ukm.no/ukmid/pamelding/3303-10102/\n\nKontaktpersoner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-post: robert.opsahl@kongsberg.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass",
+        "end": "2027-01-11T22:00:00+01:00",
+        "expires": "2027-01-11T22:00:00+01:00",
+        "id": "10102",
+        "location": ", Kongsberg",
+        "start": "2027-01-11T18:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "Kreativ Møteplass",
+        "uid": "ukm-arrangement-10102@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass"
+      },
+      "page": {
+        "displayed_times": [
+          "18:00",
+          "22:00"
+        ],
+        "text": "Kreativ Møteplass\n\nmandag 11. januar kl. 18:00 - 22:00\n\nKongsberg\n\nhttps://delta.ukm.no/ukmid/pamelding/3303-10102/\n\nKontaktpersoner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-post: robert.opsahl@kongsberg.kommune.no",
+        "title": "Kreativ Møteplass"
+      },
+      "raw": {
+        "beskrivelse": "",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 33,
+          "kommuner": {
+            "id": null
+          },
+          "link": "buskerud",
+          "navn": "Buskerud",
+          "nettverk_omrade": null
+        },
+        "id": 10102,
+        "kommuner": [
+          {
+            "fylke_id": 33,
+            "fylke_navn": "Buskerud",
+            "id": 3303,
+            "navn": "Kongsberg",
+            "path": "/kongsberg/"
+          }
+        ],
+        "navn": "Kreativ Møteplass",
+        "paamelding_lenker": [
+          {
+            "id": 3303,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/3303-10102/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1804437010,
+        "paameldingsfrist_1_date": {
+          "date": "2027-03-07 16:30:10.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1804437010,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-07 16:30:10.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-kongsberg-kreativmoteplass",
+        "start": 1799690400,
+        "start_date": {
+          "date": "2027-01-11 18:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "",
+        "stop": 1799704800,
+        "stop_date": {
+          "date": "2027-01-11 22:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-kongsberg-kreativmoteplass/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
           "vestfold"
         ],
         "description": "UKM-festivalen i Vestfold\n\nlørdag 16. januar kl. 12:00 - søndag 17. januar kl. 19:00\n\nHjertnes kino og kulturhus (https://www.google.com/maps/search/?api=1&query=Hjertnes%20kino%20og%20kulturhus)\n\nHjertnes kino og kulturhus\n\nSolosang - band - fiolin - tuba - dans - teater - hekling - kunst - alt hva du tenker at du vil vise andre. Her ser du Milla Grace\n\nKontaktpersoner\nElin Feen\nTelefon: 91176872\nE-post: elin.feen@vestfoldfylke.no\n\nElma Tofte Halvorsen\nAnsvarlig for flerkamera og utstilling\nTelefon: 45905906\nE-post: elmatofte@gmail.com\n\nAndrea Pihl\nProdusent UKM Færder\nTelefon: 45850249\nE-post: andreapihl@icloud.com\n\nNikoline Sivertsen\nProdusent UKM Færder\nTelefon: 92081135\nE-post: sivertsen.nikoline@gmail.com\n\nProgramProgram: https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold/program\n\nPåmeldtePåmeldte: https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold/deltagere\n\nBilder og videoerBilder og videoer: https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold/media\n\nPåmeldingsfrist – delta: 15.01.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/2027-vestfold-ukm-festivalenivestfold/files/2026/11/Milla-Grace-905x1200.jpg",
@@ -4360,6 +4396,94 @@
         },
         "type": "kommune",
         "url": "https://sys.ukm.no/2027-namsos-kick-off/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
+          "buskerud"
+        ],
+        "description": "Workshop om stemmebruk\n\nlørdag 23. januar kl. 10:00 - søndag 24. januar kl. 16:00\n\nØvre Eiker\n\nMer info snart\n\nhttps://delta.ukm.no/ukmid/pamelding/3314-10098/\n\nKontaktpersoner\nAnne Grethe Klunderud\nTelefon: 90220744\nE-post: annegrethe.klunderud@oeiker.no\n\nSebastian Lindland\nTelefon: 48269903\nE-post: SebastianNormannNilsen.Lindland@ovre-eiker.kommune.no\n\nÅsmund Tvinnereim\nTelefon: 40914147\nE-post: asmund.tvinnereim@oeiker.no\n\nPåmeldingsfrist – delta: 15.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-ovreeiker-lardegasnakke",
+        "end": "2027-01-24T16:00:00+01:00",
+        "expires": "2027-01-24T16:00:00+01:00",
+        "id": "10098",
+        "location": ", Øvre Eiker",
+        "start": "2027-01-23T10:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "Workshop om stemmebruk",
+        "uid": "ukm-arrangement-10098@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-ovreeiker-lardegasnakke"
+      },
+      "page": {
+        "displayed_times": [
+          "10:00",
+          "16:00"
+        ],
+        "text": "Workshop om stemmebruk\n\nlørdag 23. januar kl. 10:00 - søndag 24. januar kl. 16:00\n\nØvre Eiker\n\nMer info snart\n\nhttps://delta.ukm.no/ukmid/pamelding/3314-10098/\n\nKontaktpersoner\nAnne Grethe Klunderud\nTelefon: 90220744\nE-post: annegrethe.klunderud@oeiker.no\n\nSebastian Lindland\nTelefon: 48269903\nE-post: SebastianNormannNilsen.Lindland@ovre-eiker.kommune.no\n\nÅsmund Tvinnereim\nTelefon: 40914147\nE-post: asmund.tvinnereim@oeiker.no",
+        "title": "Workshop om stemmebruk"
+      },
+      "raw": {
+        "beskrivelse": "Mer info snart",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 33,
+          "kommuner": {
+            "id": null
+          },
+          "link": "buskerud",
+          "navn": "Buskerud",
+          "nettverk_omrade": null
+        },
+        "id": 10098,
+        "kommuner": [
+          {
+            "fylke_id": 33,
+            "fylke_navn": "Buskerud",
+            "id": 3314,
+            "navn": "Øvre Eiker",
+            "path": "/ovreeiker/"
+          }
+        ],
+        "navn": "Workshop om stemmebruk",
+        "paamelding_lenker": [
+          {
+            "id": 3314,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/3314-10098/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1800057540,
+        "paameldingsfrist_1_date": {
+          "date": "2027-01-15 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1804414675,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-07 10:17:55.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-ovreeiker-lardegasnakke",
+        "start": 1800698400,
+        "start_date": {
+          "date": "2027-01-23 10:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "",
+        "stop": 1800806400,
+        "stop_date": {
+          "date": "2027-01-24 16:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-ovreeiker-lardegasnakke/",
         "utvidet_gui": false
       }
     },
@@ -7097,6 +7221,94 @@
       "event": {
         "all_day": false,
         "calendars": [
+          "innlandet"
+        ],
+        "description": "Ringsaker\n\nfredag 12. februar kl. 18:00 - 22:00\n\nhttps://delta.ukm.no/ukmid/pamelding/3411-10101/\n\nKontaktpersoner\nKaja Aadne Thoresen\nTelefon: 47341626\nE-post: kajthor@ringsaker.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-ringsaker-ringsakerukm",
+        "end": "2027-02-12T22:00:00+01:00",
+        "expires": "2027-02-12T22:00:00+01:00",
+        "id": "10101",
+        "location": ", Ringsaker",
+        "start": "2027-02-12T18:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "Ringsaker",
+        "uid": "ukm-arrangement-10101@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-ringsaker-ringsakerukm"
+      },
+      "page": {
+        "displayed_times": [
+          "18:00",
+          "22:00"
+        ],
+        "text": "Ringsaker\n\nfredag 12. februar kl. 18:00 - 22:00\n\nhttps://delta.ukm.no/ukmid/pamelding/3411-10101/\n\nKontaktpersoner\nKaja Aadne Thoresen\nTelefon: 47341626\nE-post: kajthor@ringsaker.kommune.no",
+        "title": "Ringsaker"
+      },
+      "raw": {
+        "beskrivelse": "",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 34,
+          "kommuner": {
+            "id": null
+          },
+          "link": "innlandet",
+          "navn": "Innlandet",
+          "nettverk_omrade": null
+        },
+        "id": 10101,
+        "kommuner": [
+          {
+            "fylke_id": 34,
+            "fylke_navn": "Innlandet",
+            "id": 3411,
+            "navn": "Ringsaker",
+            "path": "/ringsaker/"
+          }
+        ],
+        "navn": "Ringsaker",
+        "paamelding_lenker": [
+          {
+            "id": 3411,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/3411-10101/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1804434392,
+        "paameldingsfrist_1_date": {
+          "date": "2027-03-07 15:46:32.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1804434392,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-07 15:46:32.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-ringsaker-ringsakerukm",
+        "start": 1802455200,
+        "start_date": {
+          "date": "2027-02-12 18:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "",
+        "stop": 1802469600,
+        "stop_date": {
+          "date": "2027-02-12 22:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-ringsaker-ringsakerukm/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
           "trondelag"
         ],
         "description": "UKM Inderøy 2027\n\nlørdag 13. februar kl. 10:00 - søndag 14. februar kl. 18:00\n\nInderøy kulturhus AS\n\nInderøy\n\nhttps://delta.ukm.no/ukmid/pamelding/5053-10094/\n\nKontaktpersoner\nSteffen Flasnes\nTelefon: 97518234\nE-post: steffen.flasnes@inderoy.kommune.no\n\nPåmeldingsfrist – delta: 07.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 31.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-inderoy-ukminderoy2027",
@@ -9056,6 +9268,92 @@
         },
         "type": "kommune",
         "url": "https://sys.ukm.no/2027-bardu-ukmbardu2027/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
+          "moreogromsdal"
+        ],
+        "description": "UKM Ålesund 2027 - Parken Kulturhus\n\nlørdag 20. februar kl. 18:00 - søndag 21. februar kl. 21:00\n\nParken kulturhus\n\nÅlesund\n\nhttps://delta.ukm.no/ukmid/pamelding/1508-10099/\n\nKontaktpersoner\nKarina Sundby\nTelefon: 95469946\nE-post: karina.sundby@alesund.kommune.no\n\nPåmeldingsfrist – delta: 07.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 31.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-alesund-alesund",
+        "end": "2027-02-21T21:00:00+01:00",
+        "expires": "2027-02-21T21:00:00+01:00",
+        "id": "10099",
+        "location": "Parken kulturhus, Ålesund",
+        "start": "2027-02-20T18:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "UKM Ålesund 2027 - Parken Kulturhus",
+        "uid": "ukm-arrangement-10099@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-alesund-alesund"
+      },
+      "page": {
+        "displayed_times": [
+          "18:00",
+          "21:00"
+        ],
+        "text": "UKM Ålesund 2027 - Parken Kulturhus\n\nlørdag 20. februar kl. 18:00 - søndag 21. februar kl. 21:00\n\nParken kulturhus\n\nÅlesund\n\nhttps://delta.ukm.no/ukmid/pamelding/1508-10099/\n\nKontaktpersoner\nKarina Sundby\nTelefon: 95469946\nE-post: karina.sundby@alesund.kommune.no",
+        "title": "UKM Ålesund 2027 - Parken Kulturhus"
+      },
+      "raw": {
+        "beskrivelse": "",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 15,
+          "kommuner": null,
+          "link": "moreogromsdal",
+          "navn": "Møre og Romsdal",
+          "nettverk_omrade": null
+        },
+        "id": 10099,
+        "kommuner": [
+          {
+            "fylke_id": 15,
+            "fylke_navn": "Møre og Romsdal",
+            "id": 1508,
+            "navn": "Ålesund",
+            "path": "/alesund/"
+          }
+        ],
+        "navn": "UKM Ålesund 2027 - Parken Kulturhus",
+        "paamelding_lenker": [
+          {
+            "id": 1508,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/1508-10099/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1802044740,
+        "paameldingsfrist_1_date": {
+          "date": "2027-02-07 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1801439940,
+        "paameldingsfrist_2_date": {
+          "date": "2027-01-31 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-alesund-alesund",
+        "start": 1803146400,
+        "start_date": {
+          "date": "2027-02-20 18:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "Parken kulturhus",
+        "stop": 1803243600,
+        "stop_date": {
+          "date": "2027-02-21 21:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-alesund-alesund/",
         "utvidet_gui": false
       }
     },
@@ -11398,6 +11696,92 @@
         },
         "type": "kommune",
         "url": "https://sys.ukm.no/2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
+          "moreogromsdal"
+        ],
+        "description": "Ålesund 2027 - Gomerhuset\n\nlørdag 6. mars kl. 18:00 - 21:00\n\nGomerhuset\n\nÅlesund\n\nhttps://delta.ukm.no/ukmid/pamelding/1508-10100/\n\nKontaktpersoner\nKarina Sundby\nTelefon: 95469946\nE-post: karina.sundby@alesund.kommune.no\n\nMay Kristin Skodjevåg\nTelefon: 99157557\nE-post: May.Kristin.Skodjevag@alesund.kommune.no\n\nPåmeldingsfrist – delta: 21.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 14.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-alesund-ukmalesund2027-gomerhuset",
+        "end": "2027-03-06T21:00:00+01:00",
+        "expires": "2027-03-06T21:00:00+01:00",
+        "id": "10100",
+        "location": "Gomerhuset, Ålesund",
+        "start": "2027-03-06T18:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "Ålesund 2027 - Gomerhuset",
+        "uid": "ukm-arrangement-10100@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-alesund-ukmalesund2027-gomerhuset"
+      },
+      "page": {
+        "displayed_times": [
+          "18:00",
+          "21:00"
+        ],
+        "text": "Ålesund 2027 - Gomerhuset\n\nlørdag 6. mars kl. 18:00 - 21:00\n\nGomerhuset\n\nÅlesund\n\nhttps://delta.ukm.no/ukmid/pamelding/1508-10100/\n\nKontaktpersoner\nKarina Sundby\nTelefon: 95469946\nE-post: karina.sundby@alesund.kommune.no\n\nMay Kristin Skodjevåg\nTelefon: 99157557\nE-post: May.Kristin.Skodjevag@alesund.kommune.no",
+        "title": "Ålesund 2027 - Gomerhuset"
+      },
+      "raw": {
+        "beskrivelse": "",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 15,
+          "kommuner": null,
+          "link": "moreogromsdal",
+          "navn": "Møre og Romsdal",
+          "nettverk_omrade": null
+        },
+        "id": 10100,
+        "kommuner": [
+          {
+            "fylke_id": 15,
+            "fylke_navn": "Møre og Romsdal",
+            "id": 1508,
+            "navn": "Ålesund",
+            "path": "/alesund/"
+          }
+        ],
+        "navn": "Ålesund 2027 - Gomerhuset",
+        "paamelding_lenker": [
+          {
+            "id": 1508,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/1508-10100/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1803254340,
+        "paameldingsfrist_1_date": {
+          "date": "2027-02-21 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1802649540,
+        "paameldingsfrist_2_date": {
+          "date": "2027-02-14 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-alesund-ukmalesund2027-gomerhuset",
+        "start": 1804356000,
+        "start_date": {
+          "date": "2027-03-06 18:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "Gomerhuset",
+        "stop": 1804366800,
+        "stop_date": {
+          "date": "2027-03-06 21:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-alesund-ukmalesund2027-gomerhuset/",
         "utvidet_gui": false
       }
     },
@@ -17758,5 +18142,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-06T13:39:06.383917+00:00"
+  "generated_at": "2026-12-07T15:38:46.148846+00:00"
 }

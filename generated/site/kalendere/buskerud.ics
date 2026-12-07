@@ -122,6 +122,25 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10102@ukm-kalendere
+DTSTAMP:20261207T153846Z
+CREATED:20261207T153846Z
+LAST-MODIFIED:20261207T153846Z
+SEQUENCE:0
+DTSTART:20270111T170000Z
+DTEND:20270111T210000Z
+SUMMARY:Kreativ Møteplass
+DESCRIPTION:Kreativ Møteplass\n\nmandag 11. januar kl. 18:00 - 22:00\n\nKo
+ ngsberg\n\nhttps://delta.ukm.no/ukmid/pamelding/3303-10102/\n\nKontaktpers
+ oner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-post: robert.opsahl@kongs
+ berg.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-k
+ ongsberg-kreativmoteplass
+LOCATION:\, Kongsberg
+URL:https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9815@ukm-kalendere
 DTSTAMP:20261126T135909Z
 CREATED:20261025T121149Z
@@ -214,6 +233,29 @@ URL:https://www.ukm.no/arrangement/2027-ovreeiker-ovreeikersukmfestival2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9982@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10098@ukm-kalendere
+DTSTAMP:20261207T153846Z
+CREATED:20261207T153846Z
+LAST-MODIFIED:20261207T153846Z
+SEQUENCE:0
+DTSTART:20270123T090000Z
+DTEND:20270124T150000Z
+SUMMARY:Workshop om stemmebruk
+DESCRIPTION:Workshop om stemmebruk\n\nlørdag 23. januar kl. 10:00 - sønda
+ g 24. januar kl. 16:00\n\nØvre Eiker\n\nMer info snart\n\nhttps://delta.u
+ km.no/ukmid/pamelding/3314-10098/\n\nKontaktpersoner\nAnne Grethe Klunderu
+ d\nTelefon: 90220744\nE-post: annegrethe.klunderud@oeiker.no\n\nSebastian 
+ Lindland\nTelefon: 48269903\nE-post: SebastianNormannNilsen.Lindland@ovre-
+ eiker.kommune.no\n\nÅsmund Tvinnereim\nTelefon: 40914147\nE-post: asmund.
+ tvinnereim@oeiker.no\n\nPåmeldingsfrist – delta: 15.01.2027 kl. 23:59\n
+ Arrangementsside: https://www.ukm.no/arrangement/2027-ovreeiker-lardegasna
+ kke
+LOCATION:\, Øvre Eiker
+URL:https://www.ukm.no/arrangement/2027-ovreeiker-lardegasnakke
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9992@ukm-kalendere
