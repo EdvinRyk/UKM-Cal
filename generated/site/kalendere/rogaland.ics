@@ -8,33 +8,6 @@ X-WR-TIMEZONE:Europe/Oslo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-9828@ukm-kalendere
-DTSTAMP:20261205T132753Z
-CREATED:20261025T121149Z
-LAST-MODIFIED:20261205T132753Z
-SEQUENCE:1
-DTSTART:20261130T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – UKM Karmøy 2027
-DESCRIPTION:Frist for å melde seg på bak scenen til UKM Karmøy 2027.\nP
- åmeldingsfrist: 30.11.2026 kl. 23:59 (norsk tid).\n\nUKM Karmøy 2027\n\n
- lørdag 27. februar kl. 12:00 - 18:00\n\nKarmøy kulturhus\n\nKarmøy\n\nU
- KM Karmøy inviterer til en inspirerende dag på Karmøy kulturhus\, fylt 
- med kreativitet\, kunst og sterke unge uttrykk. Her får du oppleve hva un
- gdom i kommunen skaper innen kunst\, musikk\, scene og kultur.\n\nLørdag 
- 27.februar\nProgram kommer\n\nArrangementet er åpent for alle! Familie\, 
- venner og nysgjerrige publikummere. Velkommen til en dag som feirer unges 
- skaperglede!\n\nhttps://delta.ukm.no/ukmid/pamelding/1149-9828/\n\nKontakt
- personer\nGlenn Roger Mardal\nTelefon: 45728947\nE-post: grm01@karmoy.komm
- une.no\n\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfri
- st – bidra bak scenen: 30.11.2026 kl. 23:59\nArrangementsside: https://w
- ww.ukm.no/arrangement/2027-karmoy-ukmkarmoy
-LOCATION:Karmøy kulturhus
-URL:https://www.ukm.no/arrangement/2027-karmoy-ukmkarmoy
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9828@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9875@ukm-kalendere
 DTSTAMP:20261025T121149Z
 CREATED:20261025T121149Z
@@ -144,6 +117,28 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9940@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10128@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270128T160000Z
+DTEND:20270128T190000Z
+SUMMARY:BOKN - KICK OFF 2027
+DESCRIPTION:BOKN - KICK OFF 2027\n\ntorsdag 28. januar kl. 17:00 - 20:00\n\
+ nBoknatunvegen 3\n\nBokn\n\nKva er di greie?\n\nMusikk • Dans • Kunst 
+ • Foto • Film • Teater\nGaming • Design • Lyd & lys – og mykje
+  meir!\n\nBli kjend med UKM\, prøv noko nytt og ver med på å forma UKM 
+ i Bokn!\n\nKontaktpersoner\nAnne Tove Øvrebø\nTelefon: 90031518\nE-post:
+  anne.tove.ovrebo@bokn.kommune.no\n\nPåmeldingsfrist – delta: 21.01.202
+ 7 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-bokn-uk
+ mbokn-kickoff2027
+LOCATION:Boknatunvegen 3
+URL:https://www.ukm.no/arrangement/2027-bokn-ukmbokn-kickoff2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9980@ukm-kalendere
 DTSTAMP:20261124T052517Z
 CREATED:20261027T045222Z
@@ -176,6 +171,33 @@ LOCATION:Varen Randaberg kulturscene\, Kvitsøy
 URL:https://www.ukm.no/arrangement/2027-kvitsoy-randaberkvitsoyograndaberg
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-9828@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261025T121149Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:2
+DTSTART:20270130T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Karmøy 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Karmøy 2027.\nP
+ åmeldingsfrist: 30.01.2027 kl. 23:59 (norsk tid).\n\nUKM Karmøy 2027\n\n
+ lørdag 27. februar kl. 12:00 - 18:00\n\nKarmøy kulturhus\n\nKarmøy\n\nU
+ KM Karmøy inviterer til en inspirerende dag på Karmøy kulturhus\, fylt 
+ med kreativitet\, kunst og sterke unge uttrykk. Her får du oppleve hva un
+ gdom i kommunen skaper innen kunst\, musikk\, scene og kultur.\n\nLørdag 
+ 27.februar\nProgram kommer\n\nArrangementet er åpent for alle! Familie\, 
+ venner og nysgjerrige publikummere. Velkommen til en dag som feirer unges 
+ skaperglede!\n\nhttps://delta.ukm.no/ukmid/pamelding/1149-9828/\n\nKontakt
+ personer\nGlenn Roger Mardal\nTelefon: 45728947\nE-post: grm01@karmoy.komm
+ une.no\n\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfri
+ st – bidra bak scenen: 30.01.2027 kl. 23:59\nArrangementsside: https://w
+ ww.ukm.no/arrangement/2027-karmoy-ukmkarmoy
+LOCATION:Karmøy kulturhus
+URL:https://www.ukm.no/arrangement/2027-karmoy-ukmkarmoy
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9828@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9973@ukm-kalendere
@@ -263,6 +285,38 @@ LOCATION:Storstova\, Hå\, Gjesdal\, Klepp\, Time
 URL:https://www.ukm.no/arrangement/2027-gjesdal-ha-kleppukmjaren2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10117@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270205T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Vindafjord og Etne - Påmelding
+  frå Vindafjord
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Vindafjord og Etn
+ e - Påmelding frå Vindafjord.\nPåmeldingsfrist: 05.02.2027 kl. 23:59 (n
+ orsk tid).\n\nUKM Vindafjord og Etne - Påmelding frå Vindafjord\n\nfreda
+ g 26. februar kl. 17:30 - 20:30\n\nØlen Kulturhus\n\nVindafjord\n\nMe inv
+ iterer til ein inspirerande kveld på Ølen kulturhus\, der unge frå Vind
+ afjord og Etne viser fram kreativiteten sin gjennom kunst\, musikk og scen
+ eopptredenar.\n\nFredag 26. februar\nProgram kjem.\n\nArrangementet er ope
+  for alle – familie\, vener og andre som er nysgjerrige. Velkomen til ei
+  feiring av unge si skaparglede!\n\nhttps://delta.ukm.no/ukmid/pamelding/1
+ 160-10117/\n\nKontaktpersoner\nDorota Cieslar\nTelefon: 45263425\nE-post: 
+ Dorota.Cieslar@vindafjord.kommune.no\n\nNorunn Helland\nTelefon: 95411242\
+ nE-post: norunn.helland@vindafjord.kommune.no\n\nTorbjørn Tveita Reiso\nT
+ elefon: 97792685\n\nPåmeldingsfrist – delta: 22.02.2027 kl. 23:59\nPåm
+ eldingsfrist – bidra bak scenen: 05.02.2027 kl. 23:59\nArrangementsside:
+  https://www.ukm.no/arrangement/2027-vindafjord-ukmetneogvindafjord-pameld
+ ingfravindafjo
+LOCATION:Ølen Kulturhus\, Vindafjord
+URL:https://www.ukm.no/arrangement/2027-vindafjord-ukmetneogvindafjord-pame
+ ldingfravindafjo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10117@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9973@ukm-kalendere
@@ -414,6 +468,35 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9874@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10117@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270226T163000Z
+DTEND:20270226T193000Z
+SUMMARY:UKM Vindafjord og Etne - Påmelding frå Vindafjord
+DESCRIPTION:UKM Vindafjord og Etne - Påmelding frå Vindafjord\n\nfredag 2
+ 6. februar kl. 17:30 - 20:30\n\nØlen Kulturhus\n\nVindafjord\n\nMe invite
+ rer til ein inspirerande kveld på Ølen kulturhus\, der unge frå Vindafj
+ ord og Etne viser fram kreativiteten sin gjennom kunst\, musikk og sceneop
+ ptredenar.\n\nFredag 26. februar\nProgram kjem.\n\nArrangementet er ope fo
+ r alle – familie\, vener og andre som er nysgjerrige. Velkomen til ei fe
+ iring av unge si skaparglede!\n\nhttps://delta.ukm.no/ukmid/pamelding/1160
+ -10117/\n\nKontaktpersoner\nDorota Cieslar\nTelefon: 45263425\nE-post: Dor
+ ota.Cieslar@vindafjord.kommune.no\n\nNorunn Helland\nTelefon: 95411242\nE-
+ post: norunn.helland@vindafjord.kommune.no\n\nTorbjørn Tveita Reiso\nTele
+ fon: 97792685\n\nPåmeldingsfrist – delta: 22.02.2027 kl. 23:59\nPåmeld
+ ingsfrist – bidra bak scenen: 05.02.2027 kl. 23:59\nArrangementsside: ht
+ tps://www.ukm.no/arrangement/2027-vindafjord-ukmetneogvindafjord-pamelding
+ fravindafjo
+LOCATION:Ølen Kulturhus\, Vindafjord
+URL:https://www.ukm.no/arrangement/2027-vindafjord-ukmetneogvindafjord-pame
+ ldingfravindafjo
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9875@ukm-kalendere
 DTSTAMP:20261025T111629Z
 CREATED:20261025T111128Z
@@ -439,10 +522,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9828@ukm-kalendere
-DTSTAMP:20261205T132753Z
+DTSTAMP:20261213T224627Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261205T132753Z
-SEQUENCE:2
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:3
 DTSTART:20270227T110000Z
 DTEND:20270227T170000Z
 SUMMARY:UKM Karmøy 2027
@@ -455,7 +538,7 @@ DESCRIPTION:UKM Karmøy 2027\n\nlørdag 27. februar kl. 12:00 - 18:00\n\nKa
  en til en dag som feirer unges skaperglede!\n\nhttps://delta.ukm.no/ukmid/
  pamelding/1149-9828/\n\nKontaktpersoner\nGlenn Roger Mardal\nTelefon: 4572
  8947\nE-post: grm01@karmoy.kommune.no\n\nPåmeldingsfrist – delta: 01.02
- .2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 30.11.2026 kl. 23:
+ .2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 30.01.2027 kl. 23:
  59\nArrangementsside: https://www.ukm.no/arrangement/2027-karmoy-ukmkarmoy
 LOCATION:Karmøy kulturhus
 URL:https://www.ukm.no/arrangement/2027-karmoy-ukmkarmoy

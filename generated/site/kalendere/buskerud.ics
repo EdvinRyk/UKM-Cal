@@ -8,50 +8,6 @@ X-WR-TIMEZONE:Europe/Oslo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
-UID:ukm-arrangement-10039@ukm-kalendere
-DTSTAMP:20261117T051659Z
-CREATED:20261114T051029Z
-LAST-MODIFIED:20261117T051659Z
-SEQUENCE:1
-DTSTART:20261212T110000Z
-DTEND:20261212T160000Z
-SUMMARY:Klar for et eventyr? Bli med på Dungeons & Dragons!
-DESCRIPTION:Klar for et eventyr? Bli med på Dungeons & Dragons!\n\nlørdag
-  12. desember kl. 12:00 - 17:00\n\nNymoens Torg 3\n\nKongsberg\n\nHar du n
- oen gang hatt lyst til å prøve Dungeons & Dragons (D&D)\, eller har du s
- pilt før og har lyst på et nytt eventyr? Da er dette kurset for deg!\n\n
- Bli med på 5 timer fylt med fantasi\, eventyr og terningkast! Kurset pass
- er både for deg som aldri har spilt før\, og deg som allerede har litt e
- rfaring med D&D.\n\nHva skal vi gjøre?\n\nLære om D&D: Hva er Dungeons &
-  Dragons\, hvordan fungerer spillet\, og hva trenger du for å spille?\n\n
- Velg din karakter: Du får velge mellom ferdiglagde karakterer fra D&Ds 12
-  klassiske klasser. Vil du være en mektig trollmann\, en modig kriger ell
- er kanskje en snikende tyv?\n\nSammen spiller vi en one-shot\, et kort D&D
- -eventyr med en begynnelse og en avslutning som kan spilles på én samlin
- g.\n\nLær å spille på egen hånd: Du får tips og kunnskap om hvordan d
- u kan starte din egen D&D-gruppe med venner.\n\nMålet er at du skal sitte
-  igjen med ny kunnskap\, gode opplevelser og inspirasjon til å fortsette 
- eventyret på egen hånd – uansett hvor mye D&D du har spilt tidligere!\
- n\nPraktisk informasjon\n\nAlder: 13–18 år\n\nVarighet: 5 timer\n\nAnta
- ll plasser: 5 deltakere\n\nErfaring: Både nybegynnere og erfarne spillere
-  er velkomne!\n\nServering: Enkel servering er inkludert\n\nHvem leder kur
- set?\n\nAdrian Medalen Østvold er 17 år og har spilt Dungeons & Dragons 
- i 5 år og har erfaring som Dungeon Master (spilleder) for to lengre kampa
- njer og mange one-shots.\n\nHan guider deltakerne gjennom spillets regler\
- , hjelper dem med å forstå karakterene sine og tar gruppen med på et sp
- ennende eventyr!\n\nKlar for et eventyr? Bli med på Dungeons & Dragons!: 
- https://sys.ukm.no/2027-kongsberg-kongsberg/files/2026/11/timothy-dykes-j8
- KGYXsOczQ-unsplash-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/33
- 03-10039/\n\nKontaktpersoner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-p
- ost: robert.opsahl@kongsberg.kommune.no\n\nPåmeldingsfrist – delta: 11.
- 12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-k
- ongsberg-kongsberg
-LOCATION:Nymoens Torg 3\, Kongsberg
-URL:https://www.ukm.no/arrangement/2027-kongsberg-kongsberg
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-arrangement-10017@ukm-kalendere
 DTSTAMP:20261204T051929Z
 CREATED:20261107T050755Z
@@ -83,118 +39,80 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9988@ukm-kalendere
-DTSTAMP:20261114T051029Z
+DTSTAMP:20261213T224627Z
 CREATED:20261030T050327Z
-LAST-MODIFIED:20261114T051029Z
-SEQUENCE:2
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:3
 DTSTART:20270109T120000Z
 DTEND:20270109T160000Z
 SUMMARY:Lær å streame – fra scratch!
 DESCRIPTION:Lær å streame – fra scratch!\n\nlørdag 9. januar kl. 13:00
-  - 17:00\n\nNymoens Torg 3\n\nKongsberg\n\nHar du noen gang hatt lyst til 
- å begynne å streame\, men vært usikker på hvordan du kommer i gang? Da
-  er denne workshoppen for deg!\n\nPå denne workshoppen lærer du hvordan 
- du setter opp din egen stream helt fra bunnen av! Vi går gjennom alt du t
- renger å vite for å komme i gang\, enten du vil streame gaming\, kreativ
- t innhold eller noe helt annet.\n\nDette lærer du:\n\n- Hvilket utstyr du
-  trenger\, og hva som er kjekt å ha.\n\n- Hvordan du laster ned og instal
- lerer programmer for streaming.\n\n- Hvordan du setter opp og tilpasser di
- n egen stream.\n\n- Hvordan du kobler deg til en streamingplattform.\n\n- 
- Hvordan du gjør deg klar til å gå live!\n\nDu trenger ingen erfaring me
- d streaming fra før. Vi tar det steg for steg!\n\n!!VIKTIG!! Ta med en e-
- postadresse du har tilgang til\, og som du kjenner passordet til. Du kan f
- å bruk for den når vi skal opprette kontoer og sette opp streamingplattf
- ormen.\n\nWorkshoppen ledes av Tord Moe Wendelborg\, som går i 9. klasse.
-  Tord har allerede mye praktisk erfaring med teknologi og IT. Han har blan
- t annet holdt workshop under sommerskolen og satt opp en Minecraft-turneri
- ngsserver for over 80 deltakere! Nå gleder han seg til å dele kunnskapen
-  sin og hjelpe deg med å komme i gang med streaming.\n\nAlder: 12–18 å
- r\nAntall plasser: 10\nPåmelding: via UKM systemet.\n\nLær å streame 
- – fra scratch!: https://sys.ukm.no/2026-kongsberg-workshopistreaming/fil
- es/2026/11/ella-don-s3cSol6Y6eY-unsplash-1200x801.jpg\n\nhttps://delta.ukm
- .no/ukmid/pamelding/3303-9988/\n\nKontaktpersoner\nRobert Omholt Opsahl\nT
- elefon: 99102606\nE-post: robert.opsahl@kongsberg.kommune.no\n\nPåmelding
- sfrist – delta: 08.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.
- no/arrangement/2026-kongsberg-workshopistreaming
-LOCATION:Nymoens Torg 3\, Kongsberg
+  - 17:00\n\nSitronpressa/Gamle Kongsberg Kino\n\nKongsberg\n\nHar du noen 
+ gang hatt lyst til å begynne å streame\, men vært usikker på hvordan d
+ u kommer i gang? Da er denne workshoppen for deg!\n\nPå denne workshoppen
+  lærer du hvordan du setter opp din egen stream helt fra bunnen av! Vi g
+ år gjennom alt du trenger å vite for å komme i gang\, enten du vil stre
+ ame gaming\, kreativt innhold eller noe helt annet.\n\nDette lærer du:\n\
+ n- Hvilket utstyr du trenger\, og hva som er kjekt å ha.\n\n- Hvordan du 
+ laster ned og installerer programmer for streaming.\n\n- Hvordan du setter
+  opp og tilpasser din egen stream.\n\n- Hvordan du kobler deg til en strea
+ mingplattform.\n\n- Hvordan du gjør deg klar til å gå live!\n\nDu treng
+ er ingen erfaring med streaming fra før. Vi tar det steg for steg!\n\n!!V
+ IKTIG!! Ta med en e-postadresse du har tilgang til\, og som du kjenner pas
+ sordet til. Du kan få bruk for den når vi skal opprette kontoer og sette
+  opp streamingplattformen.\n\nWorkshoppen ledes av Tord Moe Wendelborg\, s
+ om går i 9. klasse. Tord har allerede mye praktisk erfaring med teknologi
+  og IT. Han har blant annet holdt workshop under sommerskolen og satt opp 
+ en Minecraft-turneringsserver for over 80 deltakere! Nå gleder han seg ti
+ l å dele kunnskapen sin og hjelpe deg med å komme i gang med streaming.\
+ n\nAlder: 13–20 år\nAntall plasser: 10\nPåmelding: via UKM systemet.\n
+ \nLær å streame – fra scratch!: https://sys.ukm.no/2026-kongsberg-work
+ shopistreaming/files/2026/11/ella-don-s3cSol6Y6eY-unsplash-1200x801.jpg\n\
+ nhttps://delta.ukm.no/ukmid/pamelding/3303-9988/\n\nKontaktpersoner\nRober
+ t Omholt Opsahl\nTelefon: 99102606\nE-post: robert.opsahl@kongsberg.kommun
+ e.no\n\nPåmeldingsfrist – delta: 08.01.2027 kl. 23:59\nArrangementsside
+ : https://www.ukm.no/arrangement/2026-kongsberg-workshopistreaming
+LOCATION:Sitronpressa/Gamle Kongsberg Kino
 URL:https://www.ukm.no/arrangement/2026-kongsberg-workshopistreaming
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10102@ukm-kalendere
-DTSTAMP:20261207T153846Z
+DTSTAMP:20261213T224627Z
 CREATED:20261207T153846Z
-LAST-MODIFIED:20261207T153846Z
-SEQUENCE:0
-DTSTART:20270111T170000Z
-DTEND:20270111T210000Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:1
+DTSTART:20270111T160000Z
+DTEND:20270111T190000Z
 SUMMARY:Kreativ Møteplass
-DESCRIPTION:Kreativ Møteplass\n\nmandag 11. januar kl. 18:00 - 22:00\n\nKo
- ngsberg\n\nhttps://delta.ukm.no/ukmid/pamelding/3303-10102/\n\nKontaktpers
- oner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-post: robert.opsahl@kongs
- berg.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-k
- ongsberg-kreativmoteplass
-LOCATION:\, Kongsberg
+DESCRIPTION:Kreativ Møteplass\n\nmandag 11. januar kl. 17:00 - 20:00\n\nSi
+ tronpressa/Gamle Kongsberg Kino\n\nKongsberg\n\nHar du lyst til å tegne\,
+  male og være kreativ sammen med andre? Vi inviterer til et hyggelig og s
+ osialt verksted hvor du kan utforske kreativiteten din og bli kjent med an
+ dre som deler din interesse. Kanskje det du lager ender opp som et bidrag 
+ til UKM?\n\nVerkstedet passer både for deg som har erfaring\, og for deg 
+ som bare har lyst til å prøve noe nytt. Vi stiller med tegne- og maleuts
+ tyr\, musikk\, snacks og drikke.\n\nVerkstedet ledes av ungdommer:\n\nAna 
+ Elise Kjos – UKM-deltaker med erfaring innen illustrasjon\, illustrasjon
+ skreditering i «Gatenær» og noe bestillingsarbeid.\n\nVictoria Ostergaa
+ rd – har drevet med maling i tre år og har stor interesse for kreativt 
+ arbeid.\n\nHer er det sosiale og skapergleden som står i fokus. Du kan he
+ nte inspirasjon fra andre\, dele ideer og utvikle dine egne kreative uttry
+ kk.\n\nKom som du er\, og bli med på noen hyggelige og kreative samlinger
+ . Dette er samling 1 av 4\, men du trenger ikke å delta på alle. Du blir
+  med når det passer for deg. Husk påmelding!\n\nKreativ Møteplass: http
+ s://sys.ukm.no/2027-kongsberg-kreativmoteplass/files/2026/12/pexels-jonath
+ anborba-6834794-1200x1800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3303
+ -10102/\n\nKontaktpersoner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-pos
+ t: robert.opsahl@kongsberg.kommune.no\n\nArrangementsbilde: https://sys.uk
+ m.no/2027-kongsberg-kreativmoteplass/files/2026/12/pexels-jonathanborba-68
+ 34794-800x1200.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-
+ kongsberg-kreativmoteplass
+LOCATION:Sitronpressa/Gamle Kongsberg Kino
 URL:https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-9815@ukm-kalendere
-DTSTAMP:20261126T135909Z
-CREATED:20261025T121149Z
-LAST-MODIFIED:20261126T135909Z
-SEQUENCE:2
-DTSTART:20270117T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – Hole\, Modum og Ringerike
-DESCRIPTION:Frist for å melde seg på bak scenen til Hole\, Modum og Ringe
- rike.\nPåmeldingsfrist: 17.01.2027 kl. 23:59 (norsk tid).\n\nHole\, Modum
-  og Ringerike\n\nlørdag 20. februar kl. 10:30 - 21:00\n\nAlles Kulturhus\
- n\nHole\, Modum\, Ringerike\n\nVERDENS BESTE lokale UKM-festival er å fin
- ne på Alles Kulturhus i Hønefoss helgen 19.-20.februar 2027.\nVi har all
- tid UKM-festivalen vår i uke 7 - så hold av den helgen - hvert år \;)\n
- Melder du deg på\, så må du holde av hele lørdag 20.februar: 1030-2100
- .\n\nUKM 2027 VIL INNEHOLDE:\n- Hang out: Gaming\, strikke/sy/fikse-hjørn
- e\, mingling\, spill og moro... (Bli med som arrangør - og vær med å be
- stemme innholdet!)\n- Digg mat\n- Workshops\n- Kunstutstilling med verniss
- asje\n- Sceneshow\nALT ER GRATIS FOR UNGDOM I ALDEREN 13-20 ÅR.\n\nDet g
- år an å være med på UKM uten å ha et scene-bidrag eller kunstverk. Vi
- ktigste er at du melder deg på - slik at vi får bestilt inn nok mat til 
- alle som ønsker å delta!\n\nDu har to muligheter:\n1) Melde deg på som 
- en som jobber på arrangementet (ung arrangør). Da velger du mellom rolle
- ne: KONFERANSIER\, MEDIA eller ARRANGØR ved påmeldingen (Disse må holde
-  av 19.februar for forberedelser og selvsagt 20.februar).\nVelger du ARRAN
- GØR får du også opp ulike valg: lyd\, lys\, artist-vert\, scenearbeider
- \, info og koordinator. Kryss av det som er aktuelt for deg.\n2) Melde deg
-  på en WORKSHOP eller å være sosial i HANGOUT-området. (Disse deltar s
- om tilskuere på vernissasje og sceneshow - og holder av lørdag 20.februa
- r).\n\nOPPSKRIFT PÅMELDING WORKSHOP/HANGOUT:\n1) Velg: NOE ANNET PÅ EN S
- CENE\n2) OM DEG DERE: Skriv navnet ditt under artistnavn\, en funfact om d
- eg selv\, og under SJANGER: skriv hangout eller ønsket workshop (du kan v
- elge ulikt før og etter lunsj om du vil).\n3) ROLLE I GRUPPA: Deltaker ha
- ngout / workshop\n4) INNSLAG/TEKNISKE BEHOV: Skriv hvilken kommune du er f
- ra (Modum\, Hole eller Ringerike). Tekniske behov: Ingen.\n\nPS: Er påmel
- dingen din uferdig\, tar vi kontakt med deg for å hjelpe å fullføre den
-  eller slette den.\n\nHole\, Modum og Ringerike: https://sys.ukm.no/2027-h
- ole-modum-ringeholemodumogringerike/files/2026/11/DSC02273-MagnusSorensen-
- 260620-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3310-9815/\n\n
- Kontaktpersoner\nEndre Solhjem Knutsen\nTelefon: 95795973\nE-post: endre.s
- olhjem.knutsen@ringerike.kommune.no\n\nIne Strand Caspersen\nTelefon: 9018
- 9575\nE-post: ine.strand.caspersen@modum.kommune.no\n\nMarthe Haugan Bekke
- moen\nTelefon: 90946737\nE-post: marthe.bekkemoen@hole.kommune.no\n\nOle K
- ristian Breili\nTelefon: 41557741\nE-post: ole.breili@hole.kommune.no\n\nP
- åmelding – Modum: https://delta.ukm.no/ukmid/pamelding/3316-9815/\nPåm
- elding – Ringerike: https://delta.ukm.no/ukmid/pamelding/3305-9815/\nPå
- meldingsfrist – delta: 07.02.2027 kl. 23:59\nPåmeldingsfrist – bidra 
- bak scenen: 17.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arr
- angement/2027-hole-modum-ringeholemodumogringerike
-LOCATION:Alles Kulturhus\, Hole\, Modum\, Ringerike
-URL:https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerik
- e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9815@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9982@ukm-kalendere
@@ -258,31 +176,90 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10103@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270125T160000Z
+DTEND:20270125T190000Z
+SUMMARY:Kreativ Møteplass
+DESCRIPTION:Kreativ Møteplass\n\nmandag 25. januar kl. 17:00 - 20:00\n\nSi
+ tronpressa/Gamle Kongsberg Kino\n\nKongsberg\n\nHar du lyst til å tegne\,
+  male og være kreativ sammen med andre? Vi inviterer til et hyggelig og s
+ osialt verksted hvor du kan utforske kreativiteten din og bli kjent med an
+ dre som deler din interesse. Kanskje det du lager ender opp som et bidrag 
+ til UKM?\n\nVerkstedet passer både for deg som har erfaring\, og for deg 
+ som bare har lyst til å prøve noe nytt. Vi stiller med tegne- og maleuts
+ tyr\, musikk\, snacks og drikke.\n\nVerkstedet ledes av ungdommer:\n\nAna 
+ Elise Kjos – UKM-deltaker med erfaring innen illustrasjon\, illustrasjon
+ skreditering i «Gatenær» og noe bestillingsarbeid.\n\nVictoria Ostergaa
+ rd – har drevet med maling i tre år og har stor interesse for kreativt 
+ arbeid.\n\nHer er det sosiale og skapergleden som står i fokus. Du kan he
+ nte inspirasjon fra andre\, dele ideer og utvikle dine egne kreative uttry
+ kk.\n\nKom som du er\, og bli med på noen hyggelige og kreative samlinger
+ . Dette er samling 2 av 4\, men du trenger ikke å delta på alle. Du blir
+  med når det passer for deg. Husk påmelding!\n\nKreativ Møteplass: http
+ s://sys.ukm.no/2027-kongsberg-kreativmoteplass2/files/2026/12/pexels-jonat
+ hanborba-6834794-800x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3303
+ -10103/\n\nKontaktpersoner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-pos
+ t: robert.opsahl@kongsberg.kommune.no\n\nArrangementsside: https://www.ukm
+ .no/arrangement/2027-kongsberg-kreativmoteplass2
+LOCATION:Sitronpressa/Gamle Kongsberg Kino
+URL:https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9992@ukm-kalendere
-DTSTAMP:20261103T051258Z
+DTSTAMP:20261213T224627Z
 CREATED:20261030T050327Z
-LAST-MODIFIED:20261103T051258Z
-SEQUENCE:1
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:2
 DTSTART:20270129T184623Z
 SUMMARY:Påmeldingsfrist bak scenen – Workshop i Improvisasjonsteater
 DESCRIPTION:Frist for å melde seg på bak scenen til Workshop i Improvisas
  jonsteater.\nPåmeldingsfrist: 29.01.2027 kl. 19:46 (norsk tid).\n\nWorksh
- op i Improvisasjonsteater\n\nlørdag 6. februar kl. 13:00 - 17:00\n\nNymoe
- ns Torg 3\n\nKongsberg\n\nWorkshopen ledes av Sebastian Sommerstad. Mer in
- formasjon om innhold og program kommer snart!\n\nWorkshop i Improvisasjons
- teater: https://sys.ukm.no/2026-kongsberg-workshopiimprovisasjonsteater/fi
- les/2026/11/yiran-ding-TmvSImvV7vA-unsplash-1200x800.jpg\n\nhttps://delta.
- ukm.no/ukmid/pamelding/3303-9992/\n\nKontaktpersoner\nRobert Omholt Opsahl
- \nTelefon: 99102606\nE-post: robert.opsahl@kongsberg.kommune.no\n\nPåmeld
- ingsfrist – delta: 05.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak 
- scenen: 29.01.2027 kl. 19:46\nArrangementsside: https://www.ukm.no/arrange
- ment/2026-kongsberg-workshopiimprovisasjonsteater
-LOCATION:Nymoens Torg 3\, Kongsberg
+ op i Improvisasjonsteater\n\nlørdag 6. februar kl. 13:00 - 17:00\n\nSitro
+ npressa/Gamle Kongsberg Kino\n\nKongsberg\n\nWorkshopen ledes av Sebastian
+  Sommerstad. Mer informasjon om innhold og program kommer snart!\n\nWorksh
+ op i Improvisasjonsteater: https://sys.ukm.no/2026-kongsberg-workshopiimpr
+ ovisasjonsteater/files/2026/11/yiran-ding-TmvSImvV7vA-unsplash-1200x800.jp
+ g\n\nhttps://delta.ukm.no/ukmid/pamelding/3303-9992/\n\nKontaktpersoner\nR
+ obert Omholt Opsahl\nTelefon: 99102606\nE-post: robert.opsahl@kongsberg.ko
+ mmune.no\n\nPåmeldingsfrist – delta: 05.02.2027 kl. 23:59\nPåmeldingsf
+ rist – bidra bak scenen: 29.01.2027 kl. 19:46\nArrangementsside: https:/
+ /www.ukm.no/arrangement/2026-kongsberg-workshopiimprovisasjonsteater
+LOCATION:Sitronpressa/Gamle Kongsberg Kino
 URL:https://www.ukm.no/arrangement/2026-kongsberg-workshopiimprovisasjonste
  ater
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9992@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10124@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270131T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Numedal
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Numedal.\nPåmeld
+ ingsfrist: 31.01.2027 kl. 23:59 (norsk tid).\n\nUKM Numedal\n\nfredag 5. f
+ ebruar kl. 17:00 - 19:00\n\nVeggli skole\n\nNore og Uvdal\, Rollag\n\nhttp
+ s://delta.ukm.no/ukmid/pamelding/3338-10124/\n\nKontaktpersoner\nAnne Lise
+  Eriksen\nTelefon: 90040631\nE-post: anne.lise.eriksen@nore-og-uvdal.kommu
+ ne.no\n\nGry Christensen\nTelefon: 90729810\nE-post: gry.christensen@rolla
+ g.kommune.no\n\nPåmelding – Rollag: https://delta.ukm.no/ukmid/pameldin
+ g/3336-10124/\nPåmeldingsfrist – delta: 17.01.2027 kl. 23:59\nPåmeldin
+ gsfrist – bidra bak scenen: 31.01.2027 kl. 23:59\nArrangementsside: http
+ s://www.ukm.no/arrangement/2027-noreoguvdal-rollukmnumedal
+LOCATION:Veggli skole\, Nore og Uvdal\, Rollag
+URL:https://www.ukm.no/arrangement/2027-noreoguvdal-rollukmnumedal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10124@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10027@ukm-kalendere
@@ -309,6 +286,29 @@ DESCRIPTION:Jazzimpro for blåsere med Petter Anton Næss\n\nonsdag 3. febr
 LOCATION:Hokksund ungdomsskole (HUS)\, Øvre Eiker
 URL:https://www.ukm.no/arrangement/2027-ovreeiker-jazzimproforblaseremedpet
  terantonnass
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10124@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270205T160000Z
+DTEND:20270205T180000Z
+SUMMARY:UKM Numedal
+DESCRIPTION:UKM Numedal\n\nfredag 5. februar kl. 17:00 - 19:00\n\nVeggli sk
+ ole\n\nNore og Uvdal\, Rollag\n\nhttps://delta.ukm.no/ukmid/pamelding/3338
+ -10124/\n\nKontaktpersoner\nAnne Lise Eriksen\nTelefon: 90040631\nE-post: 
+ anne.lise.eriksen@nore-og-uvdal.kommune.no\n\nGry Christensen\nTelefon: 90
+ 729810\nE-post: gry.christensen@rollag.kommune.no\n\nPåmelding – Rollag
+ : https://delta.ukm.no/ukmid/pamelding/3336-10124/\nPåmeldingsfrist – d
+ elta: 17.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 31.01.2
+ 027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-noreo
+ guvdal-rollukmnumedal
+LOCATION:Veggli skole\, Nore og Uvdal\, Rollag
+URL:https://www.ukm.no/arrangement/2027-noreoguvdal-rollukmnumedal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -369,26 +369,120 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10000@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9992@ukm-kalendere
-DTSTAMP:20261103T051258Z
+DTSTAMP:20261213T224627Z
 CREATED:20261030T050327Z
-LAST-MODIFIED:20261103T051258Z
-SEQUENCE:1
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:2
 DTSTART:20270206T120000Z
 DTEND:20270206T160000Z
 SUMMARY:Workshop i Improvisasjonsteater
 DESCRIPTION:Workshop i Improvisasjonsteater\n\nlørdag 6. februar kl. 13:00
-  - 17:00\n\nNymoens Torg 3\n\nKongsberg\n\nWorkshopen ledes av Sebastian S
- ommerstad. Mer informasjon om innhold og program kommer snart!\n\nWorkshop
-  i Improvisasjonsteater: https://sys.ukm.no/2026-kongsberg-workshopiimprov
- isasjonsteater/files/2026/11/yiran-ding-TmvSImvV7vA-unsplash-1200x800.jpg\
- n\nhttps://delta.ukm.no/ukmid/pamelding/3303-9992/\n\nKontaktpersoner\nRob
- ert Omholt Opsahl\nTelefon: 99102606\nE-post: robert.opsahl@kongsberg.komm
- une.no\n\nPåmeldingsfrist – delta: 05.02.2027 kl. 23:59\nPåmeldingsfri
- st – bidra bak scenen: 29.01.2027 kl. 19:46\nArrangementsside: https://w
- ww.ukm.no/arrangement/2026-kongsberg-workshopiimprovisasjonsteater
-LOCATION:Nymoens Torg 3\, Kongsberg
+  - 17:00\n\nSitronpressa/Gamle Kongsberg Kino\n\nKongsberg\n\nWorkshopen l
+ edes av Sebastian Sommerstad. Mer informasjon om innhold og program kommer
+  snart!\n\nWorkshop i Improvisasjonsteater: https://sys.ukm.no/2026-kongsb
+ erg-workshopiimprovisasjonsteater/files/2026/11/yiran-ding-TmvSImvV7vA-uns
+ plash-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3303-9992/\n\nK
+ ontaktpersoner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-post: robert.op
+ sahl@kongsberg.kommune.no\n\nPåmeldingsfrist – delta: 05.02.2027 kl. 23
+ :59\nPåmeldingsfrist – bidra bak scenen: 29.01.2027 kl. 19:46\nArrangem
+ entsside: https://www.ukm.no/arrangement/2026-kongsberg-workshopiimprovisa
+ sjonsteater
+LOCATION:Sitronpressa/Gamle Kongsberg Kino
 URL:https://www.ukm.no/arrangement/2026-kongsberg-workshopiimprovisasjonste
  ater
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-9815@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261025T121149Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:3
+DTSTART:20270207T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Hole\, Modum og Ringerike
+DESCRIPTION:Frist for å melde seg på bak scenen til Hole\, Modum og Ringe
+ rike.\nPåmeldingsfrist: 07.02.2027 kl. 23:59 (norsk tid).\n\nHole\, Modum
+  og Ringerike\n\nlørdag 20. februar kl. 10:30 - 21:00\n\nAlles Kulturhus\
+ n\nHole\, Modum\, Ringerike\n\nVERDENS BESTE lokale UKM-festival er å fin
+ ne på Alles Kulturhus i Hønefoss helgen 19.-20.februar 2027.\nVi har all
+ tid UKM-festivalen vår i uke 7 - så hold av den helgen - hvert år \;)\n
+ Melder du deg på\, så må du holde av hele lørdag 20.februar: 1030-2100
+ .\n\nUKM 2027 VIL INNEHOLDE:\n- Hang out: Gaming\, strikke/sy/fikse-hjørn
+ e\, mingling\, spill og moro... (Bli med som arrangør - og vær med å be
+ stemme innholdet!)\n- Digg mat\n- Workshops\n- Kunstutstilling med verniss
+ asje\n- Sceneshow\nALT ER GRATIS FOR UNGDOM I ALDEREN 13-20 ÅR.\n\nDet g
+ år an å være med på UKM uten å ha et scene-bidrag eller kunstverk. Vi
+ ktigste er at du melder deg på - slik at vi får bestilt inn nok mat til 
+ alle som ønsker å delta!\n\nDu har to muligheter:\n1) Melde deg på som 
+ en som jobber på arrangementet (ung arrangør). Da velger du mellom rolle
+ ne: KONFERANSIER\, MEDIA eller ARRANGØR ved påmeldingen (Disse må holde
+  av 19.februar for forberedelser og selvsagt 20.februar).\nVelger du ARRAN
+ GØR får du også opp ulike valg: lyd\, lys\, artist-vert\, scenearbeider
+ \, info og koordinator. Kryss av det som er aktuelt for deg.\n2) Melde deg
+  på en WORKSHOP eller å være sosial i HANGOUT-området. (Disse deltar s
+ om tilskuere på vernissasje og sceneshow - og holder av lørdag 20.februa
+ r).\n\nOPPSKRIFT PÅMELDING WORKSHOP/HANGOUT:\n1) Velg: NOE ANNET PÅ EN S
+ CENE\n2) OM DEG DERE: Skriv navnet ditt under artistnavn\, en funfact om d
+ eg selv\, og under SJANGER: skriv hangout eller ønsket workshop (du kan v
+ elge ulikt før og etter lunsj om du vil).\n3) ROLLE I GRUPPA: Deltaker ha
+ ngout / workshop\n4) INNSLAG/TEKNISKE BEHOV: Skriv hvilken kommune du er f
+ ra (Modum\, Hole eller Ringerike). Tekniske behov: Ingen.\n\nPS: Er påmel
+ dingen din uferdig\, tar vi kontakt med deg for å hjelpe å fullføre den
+  eller slette den.\n\nHole\, Modum og Ringerike: https://sys.ukm.no/2027-h
+ ole-modum-ringeholemodumogringerike/files/2026/11/DSC02273-MagnusSorensen-
+ 260620-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3310-9815/\n\n
+ Kontaktpersoner\nEndre Solhjem Knutsen\nTelefon: 95795973\nE-post: endre.s
+ olhjem.knutsen@ringerike.kommune.no\n\nIne Strand Caspersen\nTelefon: 9018
+ 9575\nE-post: ine.strand.caspersen@modum.kommune.no\n\nMarthe Haugan Bekke
+ moen\nTelefon: 90946737\nE-post: marthe.bekkemoen@hole.kommune.no\n\nOle K
+ ristian Breili\nTelefon: 41557741\nE-post: ole.breili@hole.kommune.no\n\nP
+ åmelding – Modum: https://delta.ukm.no/ukmid/pamelding/3316-9815/\nPåm
+ elding – Ringerike: https://delta.ukm.no/ukmid/pamelding/3305-9815/\nPå
+ meldingsfrist – delta: 07.02.2027 kl. 23:59\nPåmeldingsfrist – bidra 
+ bak scenen: 07.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arr
+ angement/2027-hole-modum-ringeholemodumogringerike
+LOCATION:Alles Kulturhus\, Hole\, Modum\, Ringerike
+URL:https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerik
+ e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9815@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10104@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270208T160000Z
+DTEND:20270208T190000Z
+SUMMARY:Kreativ Møteplass
+DESCRIPTION:Kreativ Møteplass\n\nmandag 8. februar kl. 17:00 - 20:00\n\nSi
+ tronpressa/Gamle Kongsberg Kino\n\nKongsberg\n\nHar du lyst til å tegne\,
+  male og være kreativ sammen med andre? Vi inviterer til et hyggelig og s
+ osialt verksted hvor du kan utforske kreativiteten din og bli kjent med an
+ dre som deler din interesse. Kanskje det du lager ender opp som et bidrag 
+ til UKM?\n\nVerkstedet passer både for deg som har erfaring\, og for deg 
+ som bare har lyst til å prøve noe nytt. Vi stiller med tegne- og maleuts
+ tyr\, musikk\, snacks og drikke.\n\nVerkstedet ledes av ungdommer:\n\nAna 
+ Elise Kjos – UKM-deltaker med erfaring innen illustrasjon\, illustrasjon
+ skreditering i «Gatenær» og noe bestillingsarbeid.\n\nVictoria Ostergaa
+ rd – har drevet med maling i tre år og har stor interesse for kreativt 
+ arbeid.\n\nHer er det sosiale og skapergleden som står i fokus. Du kan he
+ nte inspirasjon fra andre\, dele ideer og utvikle dine egne kreative uttry
+ kk.\n\nKom som du er\, og bli med på noen hyggelige og kreative samlinger
+ . Dette er samling 3 av 4\, men du trenger ikke å delta på alle. Du blir
+  med når det passer for deg. Husk påmelding!\n\nKreativ Møteplass: http
+ s://sys.ukm.no/2027-kongsberg-kreativmoteplass3/files/2026/12/pexels-jonat
+ hanborba-6834794-1200x1800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/330
+ 3-10104/\n\nKontaktpersoner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-po
+ st: robert.opsahl@kongsberg.kommune.no\n\nArrangementsbilde: https://sys.u
+ km.no/2027-kongsberg-kreativmoteplass3/files/2026/12/pexels-jonathanborba-
+ 6834794-800x1200.jpg\nArrangementsside: https://www.ukm.no/arrangement/202
+ 7-kongsberg-kreativmoteplass3
+LOCATION:Sitronpressa/Gamle Kongsberg Kino
+URL:https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -486,10 +580,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9815@ukm-kalendere
-DTSTAMP:20261126T135909Z
+DTSTAMP:20261213T224627Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261126T135909Z
-SEQUENCE:3
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:4
 DTSTART:20270220T093000Z
 DTEND:20270220T200000Z
 SUMMARY:Hole\, Modum og Ringerike
@@ -530,7 +624,7 @@ DESCRIPTION:Hole\, Modum og Ringerike\n\nlørdag 20. februar kl. 10:30 - 21
  i@hole.kommune.no\n\nPåmelding – Modum: https://delta.ukm.no/ukmid/pame
  lding/3316-9815/\nPåmelding – Ringerike: https://delta.ukm.no/ukmid/pam
  elding/3305-9815/\nPåmeldingsfrist – delta: 07.02.2027 kl. 23:59\nPåme
- ldingsfrist – bidra bak scenen: 17.01.2027 kl. 23:59\nArrangementsside: 
+ ldingsfrist – bidra bak scenen: 07.02.2027 kl. 23:59\nArrangementsside: 
  https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerike
 LOCATION:Alles Kulturhus\, Hole\, Modum\, Ringerike
 URL:https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerik
@@ -610,6 +704,41 @@ URL:https://www.ukm.no/arrangement/2026-kongsberg-kongsberg
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9913@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10105@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270222T160000Z
+DTEND:20270222T190000Z
+SUMMARY:Kreativ Møteplass
+DESCRIPTION:Kreativ Møteplass\n\nmandag 22. februar kl. 17:00 - 20:00\n\nS
+ itronpressa/Gamle Kongsberg Kino\n\nKongsberg\n\nHar du lyst til å tegne\
+ , male og være kreativ sammen med andre? Vi inviterer til et hyggelig og 
+ sosialt verksted hvor du kan utforske kreativiteten din og bli kjent med a
+ ndre som deler din interesse. Kanskje det du lager ender opp som et bidrag
+  til UKM?\n\nVerkstedet passer både for deg som har erfaring\, og for deg
+  som bare har lyst til å prøve noe nytt. Vi stiller med tegne- og maleut
+ styr\, musikk\, snacks og drikke.\n\nVerkstedet ledes av ungdommer:\n\nAna
+  Elise Kjos – UKM-deltaker med erfaring innen illustrasjon\, illustrasjo
+ nskreditering i «Gatenær» og noe bestillingsarbeid.\n\nVictoria Osterga
+ ard – har drevet med maling i tre år og har stor interesse for kreativt
+  arbeid.\n\nHer er det sosiale og skapergleden som står i fokus. Du kan h
+ ente inspirasjon fra andre\, dele ideer og utvikle dine egne kreative uttr
+ ykk.\n\nKom som du er\, og bli med på noen hyggelige og kreative samlinge
+ r. Dette er samling 4 av 4\, men du trenger ikke å delta på alle. Du bli
+ r med når det passer for deg. Husk påmelding!\n\nKreativ Møteplass: htt
+ ps://sys.ukm.no/2027-kongsberg-kreativmoteplass4/files/2026/12/pexels-jona
+ thanborba-6834794-800x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/330
+ 3-10105/\n\nKontaktpersoner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-po
+ st: robert.opsahl@kongsberg.kommune.no\n\nArrangementsside: https://www.uk
+ m.no/arrangement/2027-kongsberg-kreativmoteplass4
+LOCATION:Sitronpressa/Gamle Kongsberg Kino
+URL:https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9913@ukm-kalendere

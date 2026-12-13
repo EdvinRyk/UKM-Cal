@@ -78,30 +78,28 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9951@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10055@ukm-kalendere
-DTSTAMP:20261121T051351Z
+DTSTAMP:20261213T224627Z
 CREATED:20261120T052112Z
-LAST-MODIFIED:20261121T051351Z
-SEQUENCE:1
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:2
 DTSTART:20270129T170000Z
 DTEND:20270129T190000Z
-SUMMARY:Kunst & kulturverksted på Holmlia Kulturhavn
-DESCRIPTION:Kunst & kulturverksted på Holmlia Kulturhavn\n\nfredag 29. jan
- uar kl. 18:00 - 20:00\n\nHolmlia Kulturhavn\n\nSøndre Nordstrand\n\nHolml
- ia Kulturhavn arrangerer to verksted innenfor kunst og kultur for ungdom i
-  alderen 13 - 20 år. Verkstedene holdes i løpet av februar 2027\, datoer
-  publiseres i løpet av kort tid.\nAlle som deltar på verkstedene vil ogs
- å få mulighet til å melde seg på hovedarrangementet UKM-festivalen i S
- øndre Nordstrand\, som arrangeres på Holmlia Kulturhavn søndag 14. mars
-  2027.\nMeld gjerne din interesse allerede nå!\n\nKunst & kulturverksted 
- på Holmlia Kulturhavn: https://sys.ukm.no/2027-sondrenordstrand-kunstkult
- urverkstedpaholmliakulturhavn/files/2026/11/DSC03021-1200x800.jpg\n\nhttps
- ://delta.ukm.no/ukmid/pamelding/309-10055/\n\nKontaktpersoner\nEspransa Ab
- ou Zeid\nProsjektleder for UKM på Holmlia Kulturhavn\nTelefon: 46352221\n
- E-post: espransa@holmliakulturhavn.no\n\nEinar Eidsvåg\nProsjektleder på
-  Holmlia Kulturhavn\nTelefon: 40232497\nE-post: einar@holmliakulturhavn.no
- \n\nPåmeldingsfrist – delta: 24.01.2027 kl. 23:59\nArrangementsside: ht
- tps://www.ukm.no/arrangement/2027-sondrenordstrand-kunstkulturverkstedpaho
- lmliakulturhavn
+SUMMARY:Workshop i hennamaling på Holmlia Kulturhavn
+DESCRIPTION:Workshop i hennamaling på Holmlia Kulturhavn\n\nfredag 29. jan
+ uar kl. 18:00 - 20:00\n\nHolmlia Kulturhavn\n\nSøndre Nordstrand\n\nVi in
+ viterer til en kreativ og hyggelig henna-workshop for ungdom mellom 13 og 
+ 20 år! Her får du muligheten til å utforske kunsten bak hennamaling\, p
+ røve ulike mønstre og uttrykke din egen kreativitet. Ingen forkunnskaper
+  trengs – bare møt opp og bli med!\nHelt gratis å delta!\nVelkommen!\n
+ \nWorkshop i hennamaling på Holmlia Kulturhavn: https://sys.ukm.no/2027-s
+ ondrenordstrand-kunstkulturverkstedpaholmliakulturhavn/files/2026/12/Tript
+ ych-of-Elegant-Henna-Designs-1200x675.png\n\nhttps://delta.ukm.no/ukmid/pa
+ melding/309-10055/\n\nKontaktpersoner\nEspransa Abou Zeid\nProsjektleder f
+ or UKM på Holmlia Kulturhavn\nTelefon: 46352221\nE-post: espransa@holmlia
+ kulturhavn.no\n\nEinar Eidsvåg\nProsjektleder på Holmlia Kulturhavn\nTel
+ efon: 40232497\nE-post: einar@holmliakulturhavn.no\n\nPåmeldingsfrist –
+  delta: 08.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrange
+ ment/2027-sondrenordstrand-kunstkulturverkstedpaholmliakulturhavn
 LOCATION:Holmlia Kulturhavn\, Søndre Nordstrand
 URL:https://www.ukm.no/arrangement/2027-sondrenordstrand-kunstkulturverkste
  dpaholmliakulturhavn
@@ -162,6 +160,49 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10114@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270212T163000Z
+DTEND:20270212T210000Z
+SUMMARY:UKM-LAB
+DESCRIPTION:UKM-LAB\n\nfredag 12. februar kl. 17:30 - 22:00\n\nØstensjø\n
+ \nVelkommen til Workshops!\nMer info kommer! Følg med!\n\nhttps://delta.u
+ km.no/ukmid/pamelding/313-10114/\n\nKontaktpersoner\nJan-Inge Rydgren\nTel
+ efon: 96043727\nE-post: jan-inge.rydgren@bos.oslo.kommune.no\n\nSofie Widd
+ al\nTelefon: 48122524\nE-post: sofie.widdal@bos.oslo.kommune.no\n\nArrange
+ mentsside: https://www.ukm.no/arrangement/2027-ostensjo-ukm-lab
+LOCATION:\, Østensjø
+URL:https://www.ukm.no/arrangement/2027-ostensjo-ukm-lab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10116@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Alna
+DESCRIPTION:Frist for å melde seg på bak scenen til Alna.\nPåmeldingsfri
+ st: 15.02.2027 kl. 23:59 (norsk tid).\n\nAlna\n\nlørdag 13. mars kl. 12:0
+ 0 - søndag 14. mars kl. 16:00\n\nLindeberg skole\n\nUKM Alna 2027\nLørda
+ g 13. mars blir det Workshop \,lydprøver og sosialt samvær.\nSøndag 14.
+  mars blir det forestilling kl. 14.00.\n\nhttps://delta.ukm.no/ukmid/pamel
+ ding/316-10116/\n\nKontaktpersoner\nTove Dal\nTelefon: 90199035\nE-post: t
+ ove.dal@bal.oslo.kommune.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 
+ 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrang
+ ementsside: https://www.ukm.no/arrangement/2027-alna-alna
+LOCATION:Lindeberg skole\, Alna
+URL:https://www.ukm.no/arrangement/2027-alna-alna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10116@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10048@ukm-kalendere
 DTSTAMP:20261118T051959Z
 CREATED:20261118T051959Z
@@ -220,30 +261,33 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9937@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10054@ukm-kalendere
-DTSTAMP:20261121T051351Z
+DTSTAMP:20261213T224627Z
 CREATED:20261120T052112Z
-LAST-MODIFIED:20261121T051351Z
-SEQUENCE:1
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:2
 DTSTART:20270219T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – UKM Søndre Nordstrand
 DESCRIPTION:Frist for å melde seg på bak scenen til UKM Søndre Nordstran
  d.\nPåmeldingsfrist: 19.02.2027 kl. 23:59 (norsk tid).\n\nUKM Søndre Nor
  dstrand\n\nsøndag 14. mars kl. 14:00 - 19:00\n\nHolmlia Kulturhavn\n\nSø
- ndre Nordstrand\n\n14. mars 2027 blir det UKM på Søndre Nordstrand igjen
- !\n\nEr du mellom 13 og 20 år\, og har lyst til å vise frem noe på scen
- e eller utstilling? Ungdom fra bydelen kan nå melde seg på med sceneinns
- lag og utstilling til å vise fram på UKM Søndre Nordstrand\, alle kultu
- ruttrykk er velkomne.\nMeld deg på innen 1. mars eller ta kontakt med oss
-  hvis du har spørsmål.\n\nUKM Søndre Nordstrand: https://sys.ukm.no/202
- 7-sondrenordstrand-ukmsondrenordstrand/files/2026/11/336893046_22786024313
- 7538_3286954656812404837_n-1200x799.jpeg\n\nhttps://delta.ukm.no/ukmid/pam
- elding/309-10054/\n\nKontaktpersoner\nEspransa Abou Zeid\nProsjektleder fo
- r UKM på Holmlia Kulturhavn\nTelefon: 46352221\nE-post: espransa@holmliak
- ulturhavn.no\n\nEinar Eidsvåg\nProsjektleder på Holmlia Kulturhavn\nTele
- fon: 40232497\nE-post: einar@holmliakulturhavn.no\n\nPåmeldingsfrist – 
- delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 19.02.
- 2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-sond
- renordstrand-ukmsondrenordstrand
+ ndre Nordstrand\n\n14. mars 2027 er UKM tilbake på Søndre Nordstrand!\n\
+ nEr du mellom 13 og 20 år\, og har lyst til å vise frem noe du er stolt 
+ av? Da vil vi gjerne ha deg med!\n\nEnten du vil stå på scenen eller vis
+ e frem noe på en utstilling\, er dette din mulighet til å dele kreativit
+ eten og talentet ditt med andre.\n\nVi ønsker alle slags kulturuttrykk ve
+ lkommen – sang\, dans\, musikk\, teater\, kunst\, foto\, film og mye mer
+ ! Her er det plass til alle. Helt gratis å delta!\n\nMeld deg på innen 1
+ . mars 2027!\n\nHar du spørsmål? Ta gjerne kontakt med oss.\n\nVi gleder
+  oss til å se hva DU har å vise frem!\n\nUKM Søndre Nordstrand: https:/
+ /sys.ukm.no/2027-sondrenordstrand-ukmsondrenordstrand/files/2026/11/336893
+ 046_227860243137538_3286954656812404837_n-1200x799.jpeg\n\nhttps://delta.u
+ km.no/ukmid/pamelding/309-10054/\n\nKontaktpersoner\nEspransa Abou Zeid\nP
+ rosjektleder for UKM på Holmlia Kulturhavn\nTelefon: 46352221\nE-post: es
+ pransa@holmliakulturhavn.no\n\nEinar Eidsvåg\nProsjektleder på Holmlia K
+ ulturhavn\nTelefon: 40232497\nE-post: einar@holmliakulturhavn.no\n\nPåmel
+ dingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak
+  scenen: 19.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrang
+ ement/2027-sondrenordstrand-ukmsondrenordstrand
 LOCATION:Holmlia Kulturhavn\, Søndre Nordstrand
 URL:https://www.ukm.no/arrangement/2027-sondrenordstrand-ukmsondrenordstran
  d
@@ -400,6 +444,28 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10116@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270313T110000Z
+DTEND:20270314T150000Z
+SUMMARY:Alna
+DESCRIPTION:Alna\n\nlørdag 13. mars kl. 12:00 - søndag 14. mars kl. 16:00
+ \n\nLindeberg skole\n\nUKM Alna 2027\nLørdag 13. mars blir det Workshop \
+ ,lydprøver og sosialt samvær.\nSøndag 14. mars blir det forestilling kl
+ . 14.00.\n\nhttps://delta.ukm.no/ukmid/pamelding/316-10116/\n\nKontaktpers
+ oner\nTove Dal\nTelefon: 90199035\nE-post: tove.dal@bal.oslo.kommune.no\n\
+ nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bi
+ dra bak scenen: 15.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no
+ /arrangement/2027-alna-alna
+LOCATION:Lindeberg skole\, Alna
+URL:https://www.ukm.no/arrangement/2027-alna-alna
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9937@ukm-kalendere
 DTSTAMP:20261201T224734Z
 CREATED:20261025T111128Z
@@ -455,34 +521,60 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10054@ukm-kalendere
-DTSTAMP:20261121T051351Z
+DTSTAMP:20261213T224627Z
 CREATED:20261120T052112Z
-LAST-MODIFIED:20261121T051351Z
-SEQUENCE:1
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:2
 DTSTART:20270314T130000Z
 DTEND:20270314T180000Z
 SUMMARY:UKM Søndre Nordstrand
 DESCRIPTION:UKM Søndre Nordstrand\n\nsøndag 14. mars kl. 14:00 - 19:00\n\
- nHolmlia Kulturhavn\n\nSøndre Nordstrand\n\n14. mars 2027 blir det UKM p
- å Søndre Nordstrand igjen!\n\nEr du mellom 13 og 20 år\, og har lyst ti
- l å vise frem noe på scene eller utstilling? Ungdom fra bydelen kan nå 
- melde seg på med sceneinnslag og utstilling til å vise fram på UKM Søn
- dre Nordstrand\, alle kulturuttrykk er velkomne.\nMeld deg på innen 1. ma
- rs eller ta kontakt med oss hvis du har spørsmål.\n\nUKM Søndre Nordstr
- and: https://sys.ukm.no/2027-sondrenordstrand-ukmsondrenordstrand/files/20
- 26/11/336893046_227860243137538_3286954656812404837_n-1200x799.jpeg\n\nhtt
- ps://delta.ukm.no/ukmid/pamelding/309-10054/\n\nKontaktpersoner\nEspransa 
- Abou Zeid\nProsjektleder for UKM på Holmlia Kulturhavn\nTelefon: 46352221
- \nE-post: espransa@holmliakulturhavn.no\n\nEinar Eidsvåg\nProsjektleder p
- å Holmlia Kulturhavn\nTelefon: 40232497\nE-post: einar@holmliakulturhavn.
- no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist 
- – bidra bak scenen: 19.02.2027 kl. 23:59\nArrangementsside: https://www.
- ukm.no/arrangement/2027-sondrenordstrand-ukmsondrenordstrand
+ nHolmlia Kulturhavn\n\nSøndre Nordstrand\n\n14. mars 2027 er UKM tilbake 
+ på Søndre Nordstrand!\n\nEr du mellom 13 og 20 år\, og har lyst til å 
+ vise frem noe du er stolt av? Da vil vi gjerne ha deg med!\n\nEnten du vil
+  stå på scenen eller vise frem noe på en utstilling\, er dette din muli
+ ghet til å dele kreativiteten og talentet ditt med andre.\n\nVi ønsker a
+ lle slags kulturuttrykk velkommen – sang\, dans\, musikk\, teater\, kuns
+ t\, foto\, film og mye mer! Her er det plass til alle. Helt gratis å delt
+ a!\n\nMeld deg på innen 1. mars 2027!\n\nHar du spørsmål? Ta gjerne kon
+ takt med oss.\n\nVi gleder oss til å se hva DU har å vise frem!\n\nUKM S
+ øndre Nordstrand: https://sys.ukm.no/2027-sondrenordstrand-ukmsondrenords
+ trand/files/2026/11/336893046_227860243137538_3286954656812404837_n-1200x7
+ 99.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/309-10054/\n\nKontaktperso
+ ner\nEspransa Abou Zeid\nProsjektleder for UKM på Holmlia Kulturhavn\nTel
+ efon: 46352221\nE-post: espransa@holmliakulturhavn.no\n\nEinar Eidsvåg\nP
+ rosjektleder på Holmlia Kulturhavn\nTelefon: 40232497\nE-post: einar@holm
+ liakulturhavn.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåm
+ eldingsfrist – bidra bak scenen: 19.02.2027 kl. 23:59\nArrangementsside:
+  https://www.ukm.no/arrangement/2027-sondrenordstrand-ukmsondrenordstrand
 LOCATION:Holmlia Kulturhavn\, Søndre Nordstrand
 URL:https://www.ukm.no/arrangement/2027-sondrenordstrand-ukmsondrenordstran
  d
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10077@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261201T224734Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:1
+DTSTART:20270315T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Grorud
+DESCRIPTION:Frist for å melde seg på bak scenen til Grorud.\nPåmeldingsf
+ rist: 15.03.2027 kl. 23:59 (norsk tid).\n\nGrorud\n\nfredag 2. april kl. 1
+ 9:00 - 22:00\n\nAmmerudklubben\n\nGrorud: https://sys.ukm.no/2027-grorud-g
+ rorud/files/2026/11/Georgia-800x1200.jpeg\n\nhttps://delta.ukm.no/ukmid/pa
+ melding/319-10077/\n\nKontaktpersoner\nMaria Eva Orieta\nTelefon: 94166849
+ \nE-post: maria.eva.orieta@bgr.oslo.kommune.no\n\nPåmeldingsfrist – del
+ ta: 22.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.03.202
+ 7 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-grorud-
+ grorud
+LOCATION:Ammerudklubben\, Grorud
+URL:https://www.ukm.no/arrangement/2027-grorud-grorud
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10077@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10052@ukm-kalendere
@@ -590,47 +682,22 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9883@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-10077@ukm-kalendere
-DTSTAMP:20261201T224734Z
-CREATED:20261201T224734Z
-LAST-MODIFIED:20261201T224734Z
-SEQUENCE:0
-DTSTART:20270331T215900Z
-SUMMARY:Påmeldingsfrist bak scenen – Grorud
-DESCRIPTION:Frist for å melde seg på bak scenen til Grorud.\nPåmeldingsf
- rist: 31.03.2027 kl. 23:59 (norsk tid).\n\nGrorud\n\nfredag 9. april kl. 1
- 9:00 - 22:00\n\nGrorud: https://sys.ukm.no/2027-grorud-grorud/files/2026/1
- 1/Georgia-1200x1800.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/319-10077
- /\n\nKontaktpersoner\nMaria Eva Orieta\nTelefon: 94166849\nE-post: maria.e
- va.orieta@bgr.oslo.kommune.no\n\nPåmeldingsfrist – delta: 01.04.2027 kl
- . 23:59\nPåmeldingsfrist – bidra bak scenen: 31.03.2027 kl. 23:59\nArra
- ngementsbilde: https://sys.ukm.no/2027-grorud-grorud/files/2026/11/Georgia
- -800x1200.jpeg\nArrangementsside: https://www.ukm.no/arrangement/2027-gror
- ud-grorud
-LOCATION:\, Grorud
-URL:https://www.ukm.no/arrangement/2027-grorud-grorud
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10077@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-arrangement-10077@ukm-kalendere
-DTSTAMP:20261201T224734Z
+DTSTAMP:20261213T224627Z
 CREATED:20261201T224734Z
-LAST-MODIFIED:20261201T224734Z
-SEQUENCE:0
-DTSTART:20270409T170000Z
-DTEND:20270409T200000Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:1
+DTSTART:20270402T170000Z
+DTEND:20270402T200000Z
 SUMMARY:Grorud
-DESCRIPTION:Grorud\n\nfredag 9. april kl. 19:00 - 22:00\n\nGrorud: https://
- sys.ukm.no/2027-grorud-grorud/files/2026/11/Georgia-1200x1800.jpeg\n\nhttp
- s://delta.ukm.no/ukmid/pamelding/319-10077/\n\nKontaktpersoner\nMaria Eva 
- Orieta\nTelefon: 94166849\nE-post: maria.eva.orieta@bgr.oslo.kommune.no\n\
- nPåmeldingsfrist – delta: 01.04.2027 kl. 23:59\nPåmeldingsfrist – bi
- dra bak scenen: 31.03.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.n
- o/2027-grorud-grorud/files/2026/11/Georgia-800x1200.jpeg\nArrangementsside
- : https://www.ukm.no/arrangement/2027-grorud-grorud
-LOCATION:\, Grorud
+DESCRIPTION:Grorud\n\nfredag 2. april kl. 19:00 - 22:00\n\nAmmerudklubben\n
+ \nGrorud: https://sys.ukm.no/2027-grorud-grorud/files/2026/11/Georgia-800x
+ 1200.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/319-10077/\n\nKontaktper
+ soner\nMaria Eva Orieta\nTelefon: 94166849\nE-post: maria.eva.orieta@bgr.o
+ slo.kommune.no\n\nPåmeldingsfrist – delta: 22.03.2027 kl. 23:59\nPåmel
+ dingsfrist – bidra bak scenen: 15.03.2027 kl. 23:59\nArrangementsside: h
+ ttps://www.ukm.no/arrangement/2027-grorud-grorud
+LOCATION:Ammerudklubben\, Grorud
 URL:https://www.ukm.no/arrangement/2027-grorud-grorud
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

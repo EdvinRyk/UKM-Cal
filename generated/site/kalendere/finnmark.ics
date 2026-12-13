@@ -153,6 +153,54 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10040@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10125@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270301T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Lokalfestivalen 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til Lokalfestivalen 2027.
+ \nPåmeldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nLokalfestivalen 2
+ 027\n\nlørdag 6. mars kl. 14:00 - 17:00\n\nHammerfest - Hámmerfeasta\n\n
+ https://delta.ukm.no/ukmid/pamelding/5603-10125/\n\nKontaktpersoner\nLasse
+  Stenersen\nTelefon: 92169456\nE-post: Lasse.Edvard.Stenersen@hammerfest.k
+ ommune.no\n\nTrine Nilsen\nTelefon: 90885384\nE-post: trine.nilsen@hammerf
+ est.kommune.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmel
+ dingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: h
+ ttps://www.ukm.no/arrangement/2027-hammerfest-hmmerfeasta-lokalfestivalen2
+ 027
+LOCATION:\, Hammerfest - Hámmerfeasta
+URL:https://www.ukm.no/arrangement/2027-hammerfest-hmmerfeasta-lokalfestiva
+ len2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10125@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10125@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270306T130000Z
+DTEND:20270306T160000Z
+SUMMARY:Lokalfestivalen 2027
+DESCRIPTION:Lokalfestivalen 2027\n\nlørdag 6. mars kl. 14:00 - 17:00\n\nHa
+ mmerfest - Hámmerfeasta\n\nhttps://delta.ukm.no/ukmid/pamelding/5603-1012
+ 5/\n\nKontaktpersoner\nLasse Stenersen\nTelefon: 92169456\nE-post: Lasse.E
+ dvard.Stenersen@hammerfest.kommune.no\n\nTrine Nilsen\nTelefon: 90885384\n
+ E-post: trine.nilsen@hammerfest.kommune.no\n\nPåmeldingsfrist – delta: 
+ 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl
+ . 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-hammerfest-
+ hmmerfeasta-lokalfestivalen2027
+LOCATION:\, Hammerfest - Hámmerfeasta
+URL:https://www.ukm.no/arrangement/2027-hammerfest-hmmerfeasta-lokalfestiva
+ len2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9794@ukm-kalendere
 DTSTAMP:20261025T121149Z
 CREATED:20261025T121149Z

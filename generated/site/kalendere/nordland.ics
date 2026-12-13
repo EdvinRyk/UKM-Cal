@@ -31,6 +31,38 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9793@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10119@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270115T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Tjeldsund og Evenes
+DESCRIPTION:Frist for å melde seg på bak scenen til Tjeldsund og Evenes.\
+ nPåmeldingsfrist: 15.01.2027 kl. 23:59 (norsk tid).\n\nTjeldsund og Evene
+ s\n\nfredag 12. mars kl. 18:00 - søndag 14. mars kl. 19:00\n\nEveneshalle
+ n\n\nDielddanuorri - Tjeldsund\, Evenes - Evenášši\n\nVelkommen til UKM
+  i Tjeldsund og Evenes.\nI 2027 samles vi i Eveneshallen\, Liland.\nBli me
+ d på ei innholdsrik helg!\n\nTjeldsund og Evenes: https://sys.ukm.no/2027
+ -dielddanuorri-tjeldsund-tjeldsundogevenes/files/2026/12/Chess-1800x1172.j
+ pg\n\nhttps://delta.ukm.no/ukmid/pamelding/5512-10119/\n\nKontaktpersoner\
+ nBirgitte Rørvik Bruun\nTelefon: 97054142\nE-post: birgitte.r.bruun@evene
+ s.kommune.no\n\nJonas Joakimsen\nTelefon: 90129944\nE-post: jj@ets-kulturs
+ kole.no\n\nLinn-Eva Sæter\nTelefon: 97611443\nE-post: linn-eva.seter@tjel
+ dsund.kommune.no\n\nPåmelding – Evenes - Evenášši: https://delta.ukm
+ .no/ukmid/pamelding/1853-10119/\nPåmeldingsfrist – delta: 01.03.2027 kl
+ . 23:59\nPåmeldingsfrist – bidra bak scenen: 15.01.2027 kl. 23:59\nArra
+ ngementsbilde: https://sys.ukm.no/2027-dielddanuorri-tjeldsund-tjeldsundog
+ evenes/files/2026/12/Chess-1200x781.jpg\nArrangementsside: https://www.ukm
+ .no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundogevenes
+LOCATION:Eveneshallen\, Dielddanuorri - Tjeldsund\, Evenes - Evenášši
+URL:https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundog
+ evenes
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10119@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10037@ukm-kalendere
 DTSTAMP:20261205T132753Z
 CREATED:20261114T051029Z
@@ -240,6 +272,37 @@ DESCRIPTION:UKM Alstahaug\n\nsøndag 7. mars kl. 12:00 - 15:00\n\nKulturbad
  alstahaug-alstahaug
 LOCATION:Kulturbadet Sandnessjøen\, Alstahaug
 URL:https://www.ukm.no/arrangement/2027-alstahaug-alstahaug
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10119@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270312T170000Z
+DTEND:20270314T180000Z
+SUMMARY:Tjeldsund og Evenes
+DESCRIPTION:Tjeldsund og Evenes\n\nfredag 12. mars kl. 18:00 - søndag 14. 
+ mars kl. 19:00\n\nEveneshallen\n\nDielddanuorri - Tjeldsund\, Evenes - Eve
+ nášši\n\nVelkommen til UKM i Tjeldsund og Evenes.\nI 2027 samles vi i E
+ veneshallen\, Liland.\nBli med på ei innholdsrik helg!\n\nTjeldsund og Ev
+ enes: https://sys.ukm.no/2027-dielddanuorri-tjeldsund-tjeldsundogevenes/fi
+ les/2026/12/Chess-1800x1172.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/55
+ 12-10119/\n\nKontaktpersoner\nBirgitte Rørvik Bruun\nTelefon: 97054142\nE
+ -post: birgitte.r.bruun@evenes.kommune.no\n\nJonas Joakimsen\nTelefon: 901
+ 29944\nE-post: jj@ets-kulturskole.no\n\nLinn-Eva Sæter\nTelefon: 97611443
+ \nE-post: linn-eva.seter@tjeldsund.kommune.no\n\nPåmelding – Evenes - E
+ venášši: https://delta.ukm.no/ukmid/pamelding/1853-10119/\nPåmeldingsf
+ rist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scene
+ n: 15.01.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/2027-dieldd
+ anuorri-tjeldsund-tjeldsundogevenes/files/2026/12/Chess-1200x781.jpg\nArra
+ ngementsside: https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-
+ tjeldsundogevenes
+LOCATION:Eveneshallen\, Dielddanuorri - Tjeldsund\, Evenes - Evenášši
+URL:https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundog
+ evenes
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

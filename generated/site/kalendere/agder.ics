@@ -56,32 +56,6 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9986@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-arrangement-10088@ukm-kalendere
-DTSTAMP:20261204T051929Z
-CREATED:20261204T051929Z
-LAST-MODIFIED:20261204T051929Z
-SEQUENCE:0
-DTSTART:20261207T173000Z
-DTEND:20261207T200000Z
-SUMMARY:Arendal
-DESCRIPTION:Arendal\n\nmandag 7. desember kl. 18:30 - 21:00\n\nUKM Arendal 
- er delt opp i flere deler denne gangen. Første del er visningsuka til Kul
- turskolen fra 7-10 desember for Kulturskolens elever.\n\nhttps://delta.ukm
- .no/ukmid/pamelding/4203-10088/\n\nKontaktpersoner\nBenjamin Pyke-Lindtvei
- t\nTelefon: 47050091\nE-post: benjamin.pyke-lindtveit@arendal.kommune.no\n
- \nBård Torstensen\nTelefon: 94162363\nE-post: bard.sverre.torstensen@aren
- dal.kommune.no\n\nHarald A. Halvorsen\nTelefon: 46624824\nE-post: harald.a
- .halvorsen@arendal.kommune.no\n\nMarte Ekhougen\nTelefon: 90572353\nE-post
- : Marte.Johanne.Ekhougen@arendal.kommune.no\n\nSimen Lyngroth\nTelefon: 91
- 692392\nE-post: simen.lyngroth@arendal.kommune.no\n\nTove Bendiktsen\nTele
- fon: 98869595\nE-post: tove.bendiktsen@arendal.kommune.no\n\nArrangementss
- ide: https://www.ukm.no/arrangement/2026-arendal-arendal
-LOCATION:\, Arendal
-URL:https://www.ukm.no/arrangement/2026-arendal-arendal
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9887@ukm-kalendere
 DTSTAMP:20261025T121149Z
 CREATED:20261025T121149Z
@@ -158,6 +132,40 @@ URL:https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesl
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10082@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10113@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270108T150000Z
+DTEND:20270108T160000Z
+SUMMARY:Foto Workshop med Petter Wikøren
+DESCRIPTION:Foto Workshop med Petter Wikøren\n\nfredag 8. januar kl. 16:00
+  - 17:00\n\nFokus Næringsselskap AS\n\nSirdal\n\n📸 Fotoworkshop med Pe
+ tter Emil Wikøren\nHar du lyst til å bli flinkere til å ta bilder? Bli 
+ med på workshop med Petter Emil Wikøren\, tidligere journalist og nå ko
+ mmunikasjonsrådgiver. Han har lang erfaring med bilder som skal fortelle 
+ en historie\, og nå deler han tipsene sine med deg.\nDu lærer både å t
+ a gode bilder og å redigere dem etterpå. Du trenger ingen erfaring. Mobi
+ len holder fint\, men har du kamera\, tar du det med!\n\nFredag 8. januar 
+ kl. 16–17 – Teori\nVi går gjennom det grunnleggende: lys\, komposisjo
+ n\, vinkler og hva som gjør et bilde interessant å se på.\n\nLørdag 9.
+  januar kl. 10–13 – Praksis og redigering\nNå er det din tur. Vi går
+  ut og fotograferer\, og etterpå lærer du å redigere bildene dine så d
+ e får det lille ekstra.\n\n📍 Sted: Tonstad Fritidsklubb - Kjeller på 
+ Fokusbygget.\n🎒 Ta med: Mobil eller kamera (fulladet!)\, gjerne laptop 
+ eller nettbrett hvis du har\n💸 Gratis!\n\nhttps://delta.ukm.no/ukmid/pa
+ melding/4228-10113/\n\nKontaktpersoner\nDan Olaf Søgård Solberg\nTelefon
+ : 98849594\nE-post: dan.olaf.sogard.solberg@sirdal.kommune.no\n\nMarianne 
+ Tjørhom\nTelefon: 46668566\nE-post: marianne.tjorhom@sirdal.kommune.no\n\
+ nPåmeldingsfrist – delta: 05.01.2027 kl. 23:59\nArrangementsside: https
+ ://www.ukm.no/arrangement/2027-sirdal-fotoworkshopmedpetterwikoren
+LOCATION:Fokus Næringsselskap AS\, Sirdal
+URL:https://www.ukm.no/arrangement/2027-sirdal-fotoworkshopmedpetterwikoren
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9942@ukm-kalendere

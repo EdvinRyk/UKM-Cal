@@ -35,34 +35,6 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9909@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-9908@ukm-kalendere
-DTSTAMP:20261025T121149Z
-CREATED:20261025T121149Z
-LAST-MODIFIED:20261025T121149Z
-SEQUENCE:0
-DTSTART:20270102T095916Z
-SUMMARY:Påmeldingsfrist bak scenen – Askøy og Øygarden 2027
-DESCRIPTION:Frist for å melde seg på bak scenen til Askøy og Øygarden 2
- 027.\nPåmeldingsfrist: 02.01.2027 kl. 10:59 (norsk tid).\n\nAskøy og Øy
- garden 2027\n\nlørdag 13. februar kl. 18:00 - 22:00\n\nAskøy\n\nhttps://
- delta.ukm.no/ukmid/pamelding/4627-9908/\n\nKontaktpersoner\nBjørn Anderse
- n\nTelefon: 90656836\nE-post: bjorn.andersen@oygarden.kommune.no\n\nHilde 
- Kristin Egeland\nTelefon: 97585142\nE-post: hilde.egeland@oygarden.kommune
- .no\n\nKaja Linder Henriksen\nTelefon: 97051880\nE-post: kaja.linder.henri
- ksen@askoy.kommune.no\n\nKikkis Holmås\nTelefon: 41143144\nE-post: kikkis
- .holmas@askoy.kommune.no\n\nNina Mathisen\nTelefon: 90538791\nE-post: nina
- .mathisen@askoy.kommune.no\n\nKushtrim Aliu\nFullstack utvikler\nTelefon: 
- 46516256\nE-post: kushtrim@ukm.no\n\nPåmeldingsfrist – delta: 02.01.202
- 7 kl. 10:59\nPåmeldingsfrist – bidra bak scenen: 02.01.2027 kl. 10:59\n
- Arrangementsside: https://www.ukm.no/arrangement/2027-askoy-ukmaskoyogoyga
- rden2027
-LOCATION:\, Askøy
-URL:https://www.ukm.no/arrangement/2027-askoy-ukmaskoyogoygarden2027
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9908@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-arrangement-9961@ukm-kalendere
 DTSTAMP:20261117T051659Z
 CREATED:20261117T051659Z
@@ -211,6 +183,32 @@ URL:https://www.ukm.no/arrangement/2027-stryn-ukmstryn2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10069@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10112@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270129T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Kvam 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til Kvam 2027.\nPåmeldin
+ gsfrist: 29.01.2027 kl. 23:59 (norsk tid).\n\nKvam 2027\n\nsøndag 7. febr
+ uar kl. 17:00 - 19:30\n\nNorheimsund idrettshall\n\nKvam\n\nVelkomen til l
+ okalmønstring for Kvam 2027!\nNorheimsund idrettshall sundag 7. februar k
+ l. 17.00.\nUKM er for ungdom 13 - 20 år (du kan delta frå det året du f
+ yller 13 år).\nHer kan du delta med bl.a. song\, musikk\, dans\, film\, f
+ oto eller kunst\n- eller som konferansiér eller teknikar!\n\nPåmeldingsf
+ rist er 29. januar!\n\nhttps://delta.ukm.no/ukmid/pamelding/4622-10112/\n\
+ nKontaktpersoner\nVidar Sangolt\nTelefon: 92444897\nE-post: vidsan@kvam.ko
+ mmune.no\n\nPåmeldingsfrist – delta: 29.01.2027 kl. 23:59\nPåmeldingsf
+ rist – bidra bak scenen: 29.01.2027 kl. 23:59\nArrangementsside: https:/
+ /www.ukm.no/arrangement/2027-kvam-kvam2027
+LOCATION:Norheimsund idrettshall\, Kvam
+URL:https://www.ukm.no/arrangement/2027-kvam-kvam2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10112@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9987@ukm-kalendere
@@ -546,6 +544,31 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10112@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270207T160000Z
+DTEND:20270207T183000Z
+SUMMARY:Kvam 2027
+DESCRIPTION:Kvam 2027\n\nsøndag 7. februar kl. 17:00 - 19:30\n\nNorheimsun
+ d idrettshall\n\nKvam\n\nVelkomen til lokalmønstring for Kvam 2027!\nNorh
+ eimsund idrettshall sundag 7. februar kl. 17.00.\nUKM er for ungdom 13 - 2
+ 0 år (du kan delta frå det året du fyller 13 år).\nHer kan du delta me
+ d bl.a. song\, musikk\, dans\, film\, foto eller kunst\n- eller som konfer
+ ansiér eller teknikar!\n\nPåmeldingsfrist er 29. januar!\n\nhttps://delt
+ a.ukm.no/ukmid/pamelding/4622-10112/\n\nKontaktpersoner\nVidar Sangolt\nTe
+ lefon: 92444897\nE-post: vidsan@kvam.kommune.no\n\nPåmeldingsfrist – de
+ lta: 29.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 29.01.20
+ 27 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-kvam-k
+ vam2027
+LOCATION:Norheimsund idrettshall\, Kvam
+URL:https://www.ukm.no/arrangement/2027-kvam-kvam2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9909@ukm-kalendere
 DTSTAMP:20261205T132753Z
 CREATED:20261025T111128Z
@@ -600,32 +623,6 @@ DESCRIPTION:UKM Kinn 2027\n\nlørdag 13. februar kl. 14:00 - 18:00\n\nGate
  entsside: https://www.ukm.no/arrangement/2027-kinn-ukmkinn2027
 LOCATION:Gate 1 121\, Kinn
 URL:https://www.ukm.no/arrangement/2027-kinn-ukmkinn2027
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-arrangement-9908@ukm-kalendere
-DTSTAMP:20261025T111629Z
-CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
-DTSTART:20270213T170000Z
-DTEND:20270213T210000Z
-SUMMARY:Askøy og Øygarden 2027
-DESCRIPTION:Askøy og Øygarden 2027\n\nlørdag 13. februar kl. 18:00 - 22:
- 00\n\nAskøy\n\nhttps://delta.ukm.no/ukmid/pamelding/4627-9908/\n\nKontakt
- personer\nBjørn Andersen\nTelefon: 90656836\nE-post: bjorn.andersen@oygar
- den.kommune.no\n\nHilde Kristin Egeland\nTelefon: 97585142\nE-post: hilde.
- egeland@oygarden.kommune.no\n\nKaja Linder Henriksen\nTelefon: 97051880\nE
- -post: kaja.linder.henriksen@askoy.kommune.no\n\nKikkis Holmås\nTelefon: 
- 41143144\nE-post: kikkis.holmas@askoy.kommune.no\n\nNina Mathisen\nTelefon
- : 90538791\nE-post: nina.mathisen@askoy.kommune.no\n\nKushtrim Aliu\nFulls
- tack utvikler\nTelefon: 46516256\nE-post: kushtrim@ukm.no\n\nPåmeldingsfr
- ist – delta: 02.01.2027 kl. 10:59\nPåmeldingsfrist – bidra bak scenen
- : 02.01.2027 kl. 10:59\nArrangementsside: https://www.ukm.no/arrangement/2
- 027-askoy-ukmaskoyogoygarden2027
-LOCATION:\, Askøy
-URL:https://www.ukm.no/arrangement/2027-askoy-ukmaskoyogoygarden2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

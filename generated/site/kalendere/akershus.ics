@@ -50,15 +50,15 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9732@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10015@ukm-kalendere
-DTSTAMP:20261106T051654Z
+DTSTAMP:20261213T224627Z
 CREATED:20261106T051654Z
-LAST-MODIFIED:20261106T051654Z
-SEQUENCE:0
-DTSTART:20270116T170000Z
-DTEND:20270116T210000Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:1
+DTSTART:20270116T090000Z
+DTEND:20270116T170000Z
 SUMMARY:Workshops og kurs i Lillestrøm!
-DESCRIPTION:Workshops og kurs i Lillestrøm!\n\nlørdag 16. januar kl. 18:0
- 0 - 22:00\n\nLillestrøm kulturskole\n\nLillestrøm\n\nVi arrangerer masse
+DESCRIPTION:Workshops og kurs i Lillestrøm!\n\nlørdag 16. januar kl. 10:0
+ 0 - 18:00\n\nLillestrøm kulturskole\n\nLillestrøm\n\nVi arrangerer masse
   kule kurs og workshops lørdag 16. januar! Hold av datoen. Mer info komme
  r\n\nWorkshops og kurs i Lillestrøm!: https://sys.ukm.no/2027-lillestrom-
  workshopsogkursilillestrom/files/2026/11/pexels-pavel-danilyuk-7802616-801
@@ -389,6 +389,69 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10011@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10126@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270226T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Ullensaker
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Ullensaker.\nPåm
+ eldingsfrist: 26.02.2027 kl. 23:59 (norsk tid).\n\nUKM Ullensaker\n\nsønd
+ ag 7. mars kl. 14:00 - 17:00\n\nUllensaker kulturhus\n\nUllensaker\n\nPåm
+ elding åpen! Mer info om arrangementet kommer.\n\nUKM Ullensaker: https:/
+ /sys.ukm.no/2027-ullensaker-ukmullensaker/files/2026/12/ukm2025-63-1200x80
+ 0.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3209-10126/\n\nKontaktperson
+ er\nVilde Semb\nTelefon: 46852390\nE-post: vilde.sofie.elstad.semb@ullensa
+ ker.kommune.no\n\nPåmeldingsfrist – delta: 26.02.2027 kl. 23:59\nPåmel
+ dingsfrist – bidra bak scenen: 26.02.2027 kl. 23:59\nArrangementsside: h
+ ttps://www.ukm.no/arrangement/2027-ullensaker-ukmullensaker
+LOCATION:Ullensaker kulturhus
+URL:https://www.ukm.no/arrangement/2027-ullensaker-ukmullensaker
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10126@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10118@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270228T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Aurskog-Høland
+DESCRIPTION:Frist for å melde seg på bak scenen til Aurskog-Høland.\nPå
+ meldingsfrist: 28.02.2027 kl. 23:59 (norsk tid).\n\nAurskog-Høland\n\nlø
+ rdag 13. mars kl. 14:00 - 17:00\n\nKulturArena Aurskog-Høland\n\n💥Ung 
+ Kultur - mellom 13 og 20 år - Møtes💥\n- på KulturArena sin scene på
+  Bjørkelangen skole!\nNå kan ungdommen melde seg på UKM!🎤💃🎨
+ 🎬\nPå UKM kan du gjøre akkurat det DU vil. Musikk\, dans\, teater\, c
+ osplay\, kunst\, film\, foto\, skriving\, rigg\, lys\, lyd\, programleder\
+ , backstage\, produksjon – eller noe helt annet du brenner for. Kort sag
+ t: UKM er stedet der du kan være deg selv og gjøre det du digger!\nUKM e
+ r en landsdekkende kulturfestival for alle mellom 13 og 20 år. Her får u
+ ngdom profesjonelle rammer\, et sterkt fellesskap\, en møteplass å skinn
+ e på\, et publikum som lytter\, og muligheten til å ta reelle roller bå
+ de som utøvere og arrangører. UKM er til stede i kommuner og fylker over
+  hele landet.\n13. mars møtes ungdommer fra Aurskog-Høland på Bjørkela
+ ngen skole for å skinne! ✨\nMeld deg på\, alene eller sammen med noen\
+ , slipp løs kreativiteten - kun fantasien setter grenser!\n13. mars er Au
+ rskog-Høland-ungdommene sin dag! 🏆\n👉Påmeldingsfrist: 7. mars 2027
+ \n\nAurskog-Høland: https://sys.ukm.no/2027-aurskog-holand-aurskog-holand
+ /files/2026/12/18--1800x1138.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3
+ 226-10118/\n\nKontaktpersoner\nGabi Valentien\nTelefon: 99738226\nE-post: 
+ gabriele.valentien@ahk.no\n\nPåmeldingsfrist – delta: 07.03.2027 kl. 23
+ :59\nPåmeldingsfrist – bidra bak scenen: 28.02.2027 kl. 23:59\nArrangem
+ entsbilde: https://sys.ukm.no/2027-aurskog-holand-aurskog-holand/files/202
+ 6/12/18--1200x759.jpg\nArrangementsside: https://www.ukm.no/arrangement/20
+ 27-aurskog-holand-aurskog-holand
+LOCATION:KulturArena Aurskog-Høland
+URL:https://www.ukm.no/arrangement/2027-aurskog-holand-aurskog-holand
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10118@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10070@ukm-kalendere
 DTSTAMP:20261127T135817Z
 CREATED:20261127T135817Z
@@ -578,6 +641,29 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10126@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270307T130000Z
+DTEND:20270307T160000Z
+SUMMARY:UKM Ullensaker
+DESCRIPTION:UKM Ullensaker\n\nsøndag 7. mars kl. 14:00 - 17:00\n\nUllensak
+ er kulturhus\n\nUllensaker\n\nPåmelding åpen! Mer info om arrangementet 
+ kommer.\n\nUKM Ullensaker: https://sys.ukm.no/2027-ullensaker-ukmullensake
+ r/files/2026/12/ukm2025-63-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pame
+ lding/3209-10126/\n\nKontaktpersoner\nVilde Semb\nTelefon: 46852390\nE-pos
+ t: vilde.sofie.elstad.semb@ullensaker.kommune.no\n\nPåmeldingsfrist – d
+ elta: 26.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 26.02.2
+ 027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-ullen
+ saker-ukmullensaker
+LOCATION:Ullensaker kulturhus
+URL:https://www.ukm.no/arrangement/2027-ullensaker-ukmullensaker
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-10097@ukm-kalendere
 DTSTAMP:20261205T132753Z
 CREATED:20261205T132753Z
@@ -697,6 +783,43 @@ DESCRIPTION:Enebakk\n\nlørdag 13. mars kl. 12:00 - 15:00\n\nEnebakk Kultur
  sside: https://www.ukm.no/arrangement/2027-enebakk-enebakk
 LOCATION:Enebakk Kultursal
 URL:https://www.ukm.no/arrangement/2027-enebakk-enebakk
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10118@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270313T130000Z
+DTEND:20270313T160000Z
+SUMMARY:Aurskog-Høland
+DESCRIPTION:Aurskog-Høland\n\nlørdag 13. mars kl. 14:00 - 17:00\n\nKultur
+ Arena Aurskog-Høland\n\n💥Ung Kultur - mellom 13 og 20 år - Møtes💥
+ \n- på KulturArena sin scene på Bjørkelangen skole!\nNå kan ungdommen 
+ melde seg på UKM!🎤💃🎨🎬\nPå UKM kan du gjøre akkurat det DU v
+ il. Musikk\, dans\, teater\, cosplay\, kunst\, film\, foto\, skriving\, ri
+ gg\, lys\, lyd\, programleder\, backstage\, produksjon – eller noe helt 
+ annet du brenner for. Kort sagt: UKM er stedet der du kan være deg selv o
+ g gjøre det du digger!\nUKM er en landsdekkende kulturfestival for alle m
+ ellom 13 og 20 år. Her får ungdom profesjonelle rammer\, et sterkt felle
+ sskap\, en møteplass å skinne på\, et publikum som lytter\, og mulighet
+ en til å ta reelle roller både som utøvere og arrangører. UKM er til s
+ tede i kommuner og fylker over hele landet.\n13. mars møtes ungdommer fra
+  Aurskog-Høland på Bjørkelangen skole for å skinne! ✨\nMeld deg på\
+ , alene eller sammen med noen\, slipp løs kreativiteten - kun fantasien s
+ etter grenser!\n13. mars er Aurskog-Høland-ungdommene sin dag! 🏆\n👉
+ Påmeldingsfrist: 7. mars 2027\n\nAurskog-Høland: https://sys.ukm.no/2027
+ -aurskog-holand-aurskog-holand/files/2026/12/18--1800x1138.jpg\n\nhttps://
+ delta.ukm.no/ukmid/pamelding/3226-10118/\n\nKontaktpersoner\nGabi Valentie
+ n\nTelefon: 99738226\nE-post: gabriele.valentien@ahk.no\n\nPåmeldingsfris
+ t – delta: 07.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 
+ 28.02.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/2027-aurskog-h
+ oland-aurskog-holand/files/2026/12/18--1200x759.jpg\nArrangementsside: htt
+ ps://www.ukm.no/arrangement/2027-aurskog-holand-aurskog-holand
+LOCATION:KulturArena Aurskog-Høland
+URL:https://www.ukm.no/arrangement/2027-aurskog-holand-aurskog-holand
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

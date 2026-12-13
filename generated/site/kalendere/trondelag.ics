@@ -9,10 +9,10 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9706@ukm-kalendere
-DTSTAMP:20261204T051929Z
+DTSTAMP:20261213T224627Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261204T051929Z
-SEQUENCE:1
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:2
 DTSTART:20261101T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – UKM Malvik 2027
 DESCRIPTION:Frist for å melde seg på bak scenen til UKM Malvik 2027.\nPå
@@ -30,13 +30,12 @@ DESCRIPTION:Frist for å melde seg på bak scenen til UKM Malvik 2027.\nPå
   best. Du trenger bare å ha lyst til å være med! Meld deg på!\n\nHar d
  u noen spørsmål til arrangementet? Ta kontakt med kontaktpersoner under!
  \n\nUKM Malvik 2027: https://sys.ukm.no/2027-malvik-ukmmalvik2027/files/20
- 26/12/buttonsup_Adrians_260621_1-2-1200x1800.jpg\n\nhttps://delta.ukm.no/u
- kmid/pamelding/5031-9706/\n\nKontaktpersoner\nIngunn Granli\nTelefon: 9306
- 8849\nE-post: ingunn.granli@malvik.kommune.no\n\nPåmeldingsfrist – bidr
- a bak scenen: 01.11.2026 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/
- 2027-malvik-ukmmalvik2027/files/2026/12/buttonsup_Adrians_260621_1-2-800x1
- 200.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-malvik-ukmm
- alvik2027
+ 26/12/buttonsup_Adrians_260621_1-2-800x1200.jpg\n\nhttps://delta.ukm.no/uk
+ mid/pamelding/5031-9706/\n\nKontaktpersoner\nIngunn Granli\nTelefon: 93068
+ 849\nE-post: ingunn.granli@malvik.kommune.no\n\nPåmeldingsfrist – delta
+ : 25.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.11.2026 
+ kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-malvik-uk
+ mmalvik2027
 LOCATION:Vikhammer ungdomsskole\, Malvik
 URL:https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027
 STATUS:CONFIRMED
@@ -44,55 +43,22 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9706@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-arrangement-10031@ukm-kalendere
-DTSTAMP:20261201T224734Z
-CREATED:20261112T051936Z
-LAST-MODIFIED:20261201T224734Z
-SEQUENCE:1
-DTSTART:20261207T150000Z
-DTEND:20261207T180000Z
-SUMMARY:Mangakurs
-DESCRIPTION:Mangakurs\n\nmandag 7. desember kl. 16:00 - 19:00\n\nLevanger b
- ibliotek\n\nLevanger\n\nVil du lære å tegne manga? Bli med på mangakurs
- !\n\nDette kurset egner seg perfekt for deg som vil lære mer om mangategn
- ing. Kurset åpner med en gjennomgang av mangaens særegne trekk\, før du
-  får veiledning og tips til hvordan du kan tegne i manga-stil. Det er ing
- en krav til deltakernes forkunnskaper\, og både erfarne tegnere og nybegy
- nnere er hjertelig velkommen. Kursholderen har med utstyr til bruk under k
- urset\, så du trenger bare å stille med nysgjerrighet\, lærelyst og god
- e vibes!\n\nKursholder Hiwar Nheli er forfatter og illustratør og har utg
- itt mangaserien Mantikorens Kongerike.\n\nKurset er for ungdom mellom 10 o
- g 20 år.\nKurset holdes i 2. etasje over biblioteket\, inngang fra baksid
- en av bygget. Det serveres pizza fra kl. 15.30 :)\n\nPåmelding via FRISKU
- S her: https://levanger.friskus.com/events/c9b5d0d1-fe52-4c65-bc8b-e0cad63
- 7a6d4\n\nMangakurs: https://sys.ukm.no/2026-levanger-mangakurs/files/2026/
- 12/Design-uten-navn-15-960x1200.png\n\nKontaktpersoner\nSiri Okkenhaug Bæ
- vre\nTelefon: 96949811\nE-post: siba@levanger.kommune.no\n\nPåmeldingsfri
- st – delta: 06.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/a
- rrangement/2026-levanger-mangakurs
-LOCATION:Levanger bibliotek
-URL:https://www.ukm.no/arrangement/2026-levanger-mangakurs
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9917@ukm-kalendere
-DTSTAMP:20261105T051723Z
+DTSTAMP:20261213T224627Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261105T051723Z
-SEQUENCE:1
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:2
 DTSTART:20261210T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – Torsdagsscenen 17. desember 2026
 DESCRIPTION:Frist for å melde seg på bak scenen til Torsdagsscenen 17. de
  sember 2026.\nPåmeldingsfrist: 10.12.2026 kl. 23:59 (norsk tid).\n\nTorsd
  agsscenen 17. desember 2026\n\ntorsdag 17. desember kl. 18:30 - 20:00\n\nM
- elhus\n\nhttps://delta.ukm.no/ukmid/pamelding/5028-9917/\n\nKontaktpersone
- r\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jeanette.Paulsen@melhus.ko
- mmune.no\n\nPatryk Henryk Polanski\nTelefon: 96839575\nE-post: patryk.henr
- yk.polanski@melhus.kommune.no\n\nPåmeldingsfrist – delta: 10.12.2026 kl
- . 23:59\nPåmeldingsfrist – bidra bak scenen: 10.12.2026 kl. 23:59\nArra
- ngementsside: https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17d
- esember2026
+ elhus\n\nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jea
+ nette.Paulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\nTelefon: 968395
+ 75\nE-post: patryk.henryk.polanski@melhus.kommune.no\n\nPåmeldingsfrist 
+ – delta: 10.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 10
+ .12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-
+ melhus-torsdagsscenen17desember2026
 LOCATION:\, Melhus
 URL:https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17desember2026
 STATUS:CONFIRMED
@@ -101,21 +67,20 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9917@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9917@ukm-kalendere
-DTSTAMP:20261105T051723Z
+DTSTAMP:20261213T224627Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261105T051723Z
-SEQUENCE:2
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:3
 DTSTART:20261217T173000Z
 DTEND:20261217T190000Z
 SUMMARY:Torsdagsscenen 17. desember 2026
 DESCRIPTION:Torsdagsscenen 17. desember 2026\n\ntorsdag 17. desember kl. 18
- :30 - 20:00\n\nMelhus\n\nhttps://delta.ukm.no/ukmid/pamelding/5028-9917/\n
- \nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jeanette.P
- aulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\nTelefon: 96839575\nE-p
- ost: patryk.henryk.polanski@melhus.kommune.no\n\nPåmeldingsfrist – delt
- a: 10.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 10.12.2026
-  kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-melhus-t
- orsdagsscenen17desember2026
+ :30 - 20:00\n\nMelhus\n\nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975
+ 591\nE-post: Jeanette.Paulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\
+ nTelefon: 96839575\nE-post: patryk.henryk.polanski@melhus.kommune.no\n\nP
+ åmeldingsfrist – delta: 10.12.2026 kl. 23:59\nPåmeldingsfrist – bidr
+ a bak scenen: 10.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/a
+ rrangement/2026-melhus-torsdagsscenen17desember2026
 LOCATION:\, Melhus
 URL:https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17desember2026
 STATUS:CONFIRMED
@@ -215,6 +180,36 @@ URL:https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9910@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10120@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270110T100000Z
+DTEND:20270110T140000Z
+SUMMARY:Workshop i NEGLEDESIGN
+DESCRIPTION:Workshop i NEGLEDESIGN\n\nsøndag 10. januar kl. 11:00 - 15:00\
+ n\nForandringshuset Levanger\n\nLevanger\n\nHar du lyst å lage perfekte n
+ egler? Er du mellom 13 - 16 år? Bli med på workshop i negledesign. Kursh
+ older er Torill Kristiansen fra Salong Frøken Strøken. Torill stiller me
+ d alt av utstyr og gleder seg til å møte dere. NB! Det er maks 10 plasse
+ r så her er det førstemann til mølla! Det blir sendt en bekreftelse på
+  de som får plass rett på nyåret. Får du beskjed om at det er fullt n
+ år du melder deg på\, send da oss en mail for å komme på en venteliste
+ . Mail til Eva-Gunn: ege@levanger.kommune.no (mailto:ege@levanger.kommune.
+ no). Dette gleder vi oss til!\n\nWorkshop i NEGLEDESIGN: https://sys.ukm.n
+ o/2027-levanger-levanger/files/2026/12/Workshop-negledesign-800x1200.png\n
+ \nhttps://delta.ukm.no/ukmid/pamelding/5037-10120/\n\nKontaktpersoner\nEva
+  Gunn Eide\nTelefon: 90077139\nE-post: ege@levanger.kommune.no\n\nMarius E
+ ide Stjern\nTelefon: 47864662\nE-post: marius.stjern@levanger.kommune.no\n
+ \nPåmeldingsfrist – delta: 07.01.2027 kl. 23:59\nArrangementsside: http
+ s://www.ukm.no/arrangement/2027-levanger-levanger
+LOCATION:Forandringshuset Levanger
+URL:https://www.ukm.no/arrangement/2027-levanger-levanger
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9960@ukm-kalendere
@@ -625,10 +620,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9706@ukm-kalendere
-DTSTAMP:20261204T051929Z
+DTSTAMP:20261213T224627Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261204T051929Z
-SEQUENCE:2
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:3
 DTSTART:20270206T170000Z
 DTEND:20270206T210000Z
 SUMMARY:UKM Malvik 2027
@@ -645,13 +640,12 @@ DESCRIPTION:UKM Malvik 2027\n\nlørdag 6. februar kl. 18:00 - 22:00\n\nVikh
  evelser.\n\nDu trenger ikke være best. Du trenger bare å ha lyst til å 
  være med! Meld deg på!\n\nHar du noen spørsmål til arrangementet? Ta k
  ontakt med kontaktpersoner under!\n\nUKM Malvik 2027: https://sys.ukm.no/2
- 027-malvik-ukmmalvik2027/files/2026/12/buttonsup_Adrians_260621_1-2-1200x1
- 800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/5031-9706/\n\nKontaktperso
- ner\nIngunn Granli\nTelefon: 93068849\nE-post: ingunn.granli@malvik.kommun
- e.no\n\nPåmeldingsfrist – bidra bak scenen: 01.11.2026 kl. 23:59\nArran
- gementsbilde: https://sys.ukm.no/2027-malvik-ukmmalvik2027/files/2026/12/b
- uttonsup_Adrians_260621_1-2-800x1200.jpg\nArrangementsside: https://www.uk
- m.no/arrangement/2027-malvik-ukmmalvik2027
+ 027-malvik-ukmmalvik2027/files/2026/12/buttonsup_Adrians_260621_1-2-800x12
+ 00.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/5031-9706/\n\nKontaktperson
+ er\nIngunn Granli\nTelefon: 93068849\nE-post: ingunn.granli@malvik.kommune
+ .no\n\nPåmeldingsfrist – delta: 25.01.2027 kl. 23:59\nPåmeldingsfrist 
+ – bidra bak scenen: 01.11.2026 kl. 23:59\nArrangementsside: https://www.
+ ukm.no/arrangement/2027-malvik-ukmmalvik2027
 LOCATION:Vikhammer ungdomsskole\, Malvik
 URL:https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027
 STATUS:CONFIRMED
@@ -941,33 +935,6 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10022@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-10021@ukm-kalendere
-DTSTAMP:20261203T035655Z
-CREATED:20261117T051659Z
-LAST-MODIFIED:20261203T035655Z
-SEQUENCE:1
-DTSTART:20270301T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – UKM Lokalfestival Jøa 2027
-DESCRIPTION:Frist for å melde seg på bak scenen til UKM Lokalfestival Jø
- a 2027.\nPåmeldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nUKM Lokalf
- estival Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:00\n\nDunavegen 550\n\
- nNamsos\n\nPÅMELDINGEN ER ÅPEN!\nSøndag 7. mars 2027 braker det løs\, 
- med UKM lokalfestival på Jøa!\n\nVi trenger innslag til scenen\, til uts
- tillingen og konferansierer.\nØnsker du å hjelpe til med rigging\, lyd- 
- og lys\, eller å filme/fotografere kan du melde deg på med det også.\n\
- nLa oss vise hva barna og ungdommen på Jøa har å by på\, og meld deg p
- å nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10021/\n\nKontaktpers
- oner\nGuri Tranås\nTelefon: 91777604\nE-post: guri.tranas@mnsk.no\n\nPåm
- eldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra b
- ak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arra
- ngement/2027-namsos-ukmjoalokalfestival2027
-LOCATION:Dunavegen 550\, Namsos
-URL:https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10021@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10071@ukm-kalendere
 DTSTAMP:20261129T133024Z
 CREATED:20261129T133024Z
@@ -1061,6 +1028,33 @@ URL:https://www.ukm.no/arrangement/2027-trondelag-trndelage-ukmregionfestiv
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9976@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10021@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261117T051659Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:2
+DTSTART:20270302T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Jøa 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Jøa 2027.\nPåme
+ ldingsfrist: 02.03.2027 kl. 23:59 (norsk tid).\n\nUKM Jøa 2027\n\nsøndag
+  7. mars kl. 14:00 - 16:00\n\nDunavegen 550\n\nNamsos\n\nPÅMELDINGEN ER 
+ ÅPEN!\nSøndag 7. mars 2027 braker det løs\, med UKM lokalfestival på J
+ øa!\n\nVi trenger innslag til scenen\, til utstillingen og konferansierer
+ .\nØnsker du å hjelpe til med rigging\, lyd- og lys\, eller å filme/fot
+ ografere kan du melde deg på med det også.\n\nLa oss vise hva barna og u
+ ngdommen på Jøa har å by på\, og meld deg på nå!\n\nhttps://delta.uk
+ m.no/ukmid/pamelding/5007-10021/\n\nKontaktpersoner\nGuri Tranås\nTelefon
+ : 91777604\nE-post: guri.tranas@mnsk.no\n\nPåmeldingsfrist – delta: 02.
+ 03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 02.03.2027 kl. 2
+ 3:59\nArrangementsside: https://www.ukm.no/arrangement/2027-namsos-ukmjoal
+ okalfestival2027
+LOCATION:Dunavegen 550\, Namsos
+URL:https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10021@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10083@ukm-kalendere
@@ -1224,24 +1218,24 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10021@ukm-kalendere
-DTSTAMP:20261203T035655Z
+DTSTAMP:20261213T224627Z
 CREATED:20261117T051659Z
-LAST-MODIFIED:20261203T035655Z
-SEQUENCE:1
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:2
 DTSTART:20270307T130000Z
 DTEND:20270307T150000Z
-SUMMARY:UKM Lokalfestival Jøa 2027
-DESCRIPTION:UKM Lokalfestival Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:0
- 0\n\nDunavegen 550\n\nNamsos\n\nPÅMELDINGEN ER ÅPEN!\nSøndag 7. mars 20
- 27 braker det løs\, med UKM lokalfestival på Jøa!\n\nVi trenger innslag
-  til scenen\, til utstillingen og konferansierer.\nØnsker du å hjelpe ti
- l med rigging\, lyd- og lys\, eller å filme/fotografere kan du melde deg 
- på med det også.\n\nLa oss vise hva barna og ungdommen på Jøa har å b
- y på\, og meld deg på nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-
- 10021/\n\nKontaktpersoner\nGuri Tranås\nTelefon: 91777604\nE-post: guri.t
- ranas@mnsk.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeld
- ingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: ht
- tps://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027
+SUMMARY:UKM Jøa 2027
+DESCRIPTION:UKM Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:00\n\nDunavegen
+  550\n\nNamsos\n\nPÅMELDINGEN ER ÅPEN!\nSøndag 7. mars 2027 braker det 
+ løs\, med UKM lokalfestival på Jøa!\n\nVi trenger innslag til scenen\, 
+ til utstillingen og konferansierer.\nØnsker du å hjelpe til med rigging\
+ , lyd- og lys\, eller å filme/fotografere kan du melde deg på med det og
+ så.\n\nLa oss vise hva barna og ungdommen på Jøa har å by på\, og mel
+ d deg på nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10021/\n\nKont
+ aktpersoner\nGuri Tranås\nTelefon: 91777604\nE-post: guri.tranas@mnsk.no\
+ n\nPåmeldingsfrist – delta: 02.03.2027 kl. 23:59\nPåmeldingsfrist – 
+ bidra bak scenen: 02.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.
+ no/arrangement/2027-namsos-ukmjoalokalfestival2027
 LOCATION:Dunavegen 550\, Namsos
 URL:https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027
 STATUS:CONFIRMED

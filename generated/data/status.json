@@ -3,49 +3,49 @@
   "calendar_count": 16,
   "calendars": {
     "agder": 28,
-    "akershus": 27,
-    "buskerud": 27,
-    "finnmark": 8,
-    "innlandet": 22,
-    "moreogromsdal": 12,
+    "akershus": 31,
+    "buskerud": 31,
+    "finnmark": 10,
+    "innlandet": 24,
+    "moreogromsdal": 16,
     "nasjonalt": 2,
-    "nordland": 12,
-    "oslo": 25,
-    "ostfold": 20,
-    "rogaland": 24,
+    "nordland": 14,
+    "oslo": 28,
+    "ostfold": 18,
+    "rogaland": 27,
     "telemark": 18,
-    "troms": 14,
+    "troms": 18,
     "trondelag": 50,
     "vestfold": 1,
     "vestland": 31
   },
   "deadline_calendars": {
     "agder": 13,
-    "akershus": 13,
-    "buskerud": 10,
-    "finnmark": 4,
-    "innlandet": 10,
-    "moreogromsdal": 6,
+    "akershus": 15,
+    "buskerud": 11,
+    "finnmark": 5,
+    "innlandet": 11,
+    "moreogromsdal": 8,
     "nasjonalt": 1,
-    "nordland": 6,
-    "oslo": 11,
+    "nordland": 7,
+    "oslo": 12,
     "ostfold": 9,
-    "rogaland": 12,
+    "rogaland": 13,
     "telemark": 9,
-    "troms": 7,
+    "troms": 9,
     "trondelag": 23,
     "vestfold": 0,
     "vestland": 15
   },
-  "deadline_count": 148,
-  "entry_count": 319,
-  "event_count": 171,
-  "last_success": "2026-12-07T15:38:46.148846+00:00",
+  "deadline_count": 159,
+  "entry_count": 343,
+  "event_count": 184,
+  "last_success": "2026-12-13T22:46:27.997868+00:00",
   "sources": {
-    "checked_detail_pages": 171,
+    "checked_detail_pages": 186,
     "search": {
       "complete": true,
-      "hits": 681,
+      "hits": 699,
       "index": "events_prod",
       "pages": 7
     },
@@ -57,8 +57,16 @@
       {
         "id": 9905,
         "reason": "UKM markerer fylket som fake"
+      },
+      {
+        "id": 10111,
+        "reason": "Arrangement 10111 slutter før det starter"
+      },
+      {
+        "id": 10108,
+        "reason": "Arrangement 10108 slutter før det starter"
       }
     ],
-    "upcoming_api_count": 173
+    "upcoming_api_count": 188
   }
 }

@@ -192,6 +192,27 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9998@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10122@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270202T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Os
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Os.\nPåmeldingsf
+ rist: 02.02.2027 kl. 23:59 (norsk tid).\n\nUKM Os\n\ntirsdag 9. februar kl
+ . 18:00 - 22:00\n\nOshallen\n\nOs\n\nhttps://delta.ukm.no/ukmid/pamelding/
+ 3430-10122/\n\nKontaktpersoner\nJan Røe\nTelefon: 93681717\nE-post: jan.r
+ oe@os.kommune.no\n\nPåmeldingsfrist – delta: 02.02.2027 kl. 23:59\nPåm
+ eldingsfrist – bidra bak scenen: 02.02.2027 kl. 23:59\nArrangementsside:
+  https://www.ukm.no/arrangement/2027-os-ukmos
+LOCATION:Oshallen
+URL:https://www.ukm.no/arrangement/2027-os-ukmos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10122@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-10089@ukm-kalendere
 DTSTAMP:20261204T051929Z
 CREATED:20261204T051929Z
@@ -250,6 +271,26 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10122@ukm-kalendere
+DTSTAMP:20261213T224627Z
+CREATED:20261213T224627Z
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:0
+DTSTART:20270209T170000Z
+DTEND:20270209T210000Z
+SUMMARY:UKM Os
+DESCRIPTION:UKM Os\n\ntirsdag 9. februar kl. 18:00 - 22:00\n\nOshallen\n\nO
+ s\n\nhttps://delta.ukm.no/ukmid/pamelding/3430-10122/\n\nKontaktpersoner\n
+ Jan Røe\nTelefon: 93681717\nE-post: jan.roe@os.kommune.no\n\nPåmeldingsf
+ rist – delta: 02.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scene
+ n: 02.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/
+ 2027-os-ukmos
+LOCATION:Oshallen
+URL:https://www.ukm.no/arrangement/2027-os-ukmos
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-10101@ukm-kalendere
 DTSTAMP:20261207T153846Z
 CREATED:20261207T153846Z
@@ -269,10 +310,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10018@ukm-kalendere
-DTSTAMP:20261117T051659Z
+DTSTAMP:20261213T224627Z
 CREATED:20261110T051208Z
-LAST-MODIFIED:20261117T051659Z
-SEQUENCE:2
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:3
 DTSTART:20270215T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – UKM Stange 2027
 DESCRIPTION:Frist for å melde seg på bak scenen til UKM Stange 2027.\nPå
@@ -289,26 +330,26 @@ DESCRIPTION:Frist for å melde seg på bak scenen til UKM Stange 2027.\nPå
  s\, driver med fotballtriksing\, fotograferer\, ulike brettspill\, skriver
   debattinnlegg\, spikker eller lager motorsagskulpturer\, bygger modellfly
  \, maler Warhammer eller har en annen hobby så er dette festivalen for ak
- kurat deg! Det har ingen ting å si om du er med i en stor gruppe på 30 p
- ersoner eller stiller du alene? På UKM Stange er det UANSETT plass til de
- g!💚\n\nPå UKM Stange kan du vise fram det du driver med ved enten å s
- tå på scenen\, stille ut i galleriet eller vise det via film på storskj
- erm. Vi finner løsninger som passer best for akkurat det du driver med. D
- u kan melde deg på uansett om du har holdt på med noe i mange år eller 
- akkurat har begynt. Det du driver med og din historie er interessant uanse
- tt! 🎤 Så er du usikker på om det du driver med passer inn? Meld deg p
- å likevel\, så finner vi ut av hvordan vi kan løse det sammen! 💚💚
-  Bli en del av det kreative fellesskapet og meld deg på årets festivalpr
- ogram!🔥🎉\n\nUKM Stange 2027: https://sys.ukm.no/2027-stange-ukmstang
- e2027/files/2026/11/Sugercoat_TeodorEES_260622-4-874x1200.jpg\n\nhttps://d
- elta.ukm.no/ukmid/pamelding/3413-10018/\n\nKontaktpersoner\nBjørn Hagen\n
- Telefon: 97076177\nE-post: ellien_cynicon@hotmail.com\n\nElise Havn\nTelef
- on: 47484221\nE-post: elise.langseth.havn@stange.kommune.no\n\nGaute Søda
- l Skullerud\nTelefon: 98038564\nE-post: gaute.sodal.skullerud@stor-elvdal.
- kommune.no\n\nPål Andre Moen\nE-post: Pal.Andre.Moen@stange.kommune.no\n\
- nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåmeldingsfrist – bi
- dra bak scenen: 15.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no
- /arrangement/2027-stange-ukmstange2027
+ kurat deg! Man kan melde seg på som en stor gruppe på 30 personer eller 
+ alene. På UKM Stange er det plass til alle ungdommer som har noe de ønsk
+ er å dele med verden!💚\n\nPå UKM Stange kan du vise fram det du drive
+ r med ved enten å stå på scenen\, stille ut i galleriet eller vise det 
+ via film på storskjerm. Vi finner løsninger som passer best for akkurat 
+ det du driver med. Du kan melde deg på uansett om du har holdt på med no
+ e i mange år eller om du nylig har begynt. Det du driver med og din histo
+ rie er interessant uansett!🎤 Så er du usikker på om det du driver med
+  passer inn? Meld deg på likevel\, så finner vi ut av hvordan vi kan lø
+ se det sammen! 💚💚 Bli en del av det kreative fellesskapet og meld de
+ g på årets festivalprogram!🔥🎉\n\nUKM Stange 2027: https://sys.ukm.
+ no/2027-stange-ukmstange2027/files/2026/11/Sugercoat_TeodorEES_260622-4-87
+ 4x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3413-10018/\n\nKontaktp
+ ersoner\nBjørn Hagen\nTelefon: 97076177\nE-post: ellien_cynicon@hotmail.c
+ om\n\nElise Havn\nTelefon: 47484221\nE-post: elise.langseth.havn@stange.ko
+ mmune.no\n\nGaute Sødal Skullerud\nTelefon: 98038564\nE-post: gaute.sodal
+ .skullerud@stor-elvdal.kommune.no\n\nPål Andre Moen\nE-post: Pal.Andre.Mo
+ en@stange.kommune.no\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\n
+ Påmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementss
+ ide: https://www.ukm.no/arrangement/2027-stange-ukmstange2027
 LOCATION:Ottestad Ungdomshuset\, Stange
 URL:https://www.ukm.no/arrangement/2027-stange-ukmstange2027
 STATUS:CONFIRMED
@@ -1998,10 +2039,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10018@ukm-kalendere
-DTSTAMP:20261117T051659Z
+DTSTAMP:20261213T224627Z
 CREATED:20261110T051208Z
-LAST-MODIFIED:20261117T051659Z
-SEQUENCE:2
+LAST-MODIFIED:20261213T224627Z
+SEQUENCE:3
 DTSTART:20270313T160000Z
 DTEND:20270313T180000Z
 SUMMARY:UKM Stange 2027
@@ -2017,26 +2058,27 @@ DESCRIPTION:UKM Stange 2027\n\nlørdag 13. mars kl. 17:00 - 19:00\n\nOttest
  ykkel\, skriver dikt\, lager beats\, driver med fotballtriksing\, fotograf
  erer\, ulike brettspill\, skriver debattinnlegg\, spikker eller lager moto
  rsagskulpturer\, bygger modellfly\, maler Warhammer eller har en annen hob
- by så er dette festivalen for akkurat deg! Det har ingen ting å si om du
-  er med i en stor gruppe på 30 personer eller stiller du alene? På UKM S
- tange er det UANSETT plass til deg!💚\n\nPå UKM Stange kan du vise fram
-  det du driver med ved enten å stå på scenen\, stille ut i galleriet el
- ler vise det via film på storskjerm. Vi finner løsninger som passer best
-  for akkurat det du driver med. Du kan melde deg på uansett om du har hol
- dt på med noe i mange år eller akkurat har begynt. Det du driver med og 
- din historie er interessant uansett! 🎤 Så er du usikker på om det du 
- driver med passer inn? Meld deg på likevel\, så finner vi ut av hvordan 
- vi kan løse det sammen! 💚💚 Bli en del av det kreative fellesskapet 
- og meld deg på årets festivalprogram!🔥🎉\n\nUKM Stange 2027: https:
- //sys.ukm.no/2027-stange-ukmstange2027/files/2026/11/Sugercoat_TeodorEES_2
- 60622-4-874x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3413-10018/\n
- \nKontaktpersoner\nBjørn Hagen\nTelefon: 97076177\nE-post: ellien_cynicon
- @hotmail.com\n\nElise Havn\nTelefon: 47484221\nE-post: elise.langseth.havn
- @stange.kommune.no\n\nGaute Sødal Skullerud\nTelefon: 98038564\nE-post: g
- aute.sodal.skullerud@stor-elvdal.kommune.no\n\nPål Andre Moen\nE-post: Pa
- l.Andre.Moen@stange.kommune.no\n\nPåmeldingsfrist – delta: 15.02.2027 k
- l. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArr
- angementsside: https://www.ukm.no/arrangement/2027-stange-ukmstange2027
+ by så er dette festivalen for akkurat deg! Man kan melde seg på som en s
+ tor gruppe på 30 personer eller alene. På UKM Stange er det plass til al
+ le ungdommer som har noe de ønsker å dele med verden!💚\n\nPå UKM Sta
+ nge kan du vise fram det du driver med ved enten å stå på scenen\, stil
+ le ut i galleriet eller vise det via film på storskjerm. Vi finner løsni
+ nger som passer best for akkurat det du driver med. Du kan melde deg på u
+ ansett om du har holdt på med noe i mange år eller om du nylig har begyn
+ t. Det du driver med og din historie er interessant uansett!🎤 Så er du
+  usikker på om det du driver med passer inn? Meld deg på likevel\, så f
+ inner vi ut av hvordan vi kan løse det sammen! 💚💚 Bli en del av det
+  kreative fellesskapet og meld deg på årets festivalprogram!🔥🎉\n\n
+ UKM Stange 2027: https://sys.ukm.no/2027-stange-ukmstange2027/files/2026/1
+ 1/Sugercoat_TeodorEES_260622-4-874x1200.jpg\n\nhttps://delta.ukm.no/ukmid/
+ pamelding/3413-10018/\n\nKontaktpersoner\nBjørn Hagen\nTelefon: 97076177\
+ nE-post: ellien_cynicon@hotmail.com\n\nElise Havn\nTelefon: 47484221\nE-po
+ st: elise.langseth.havn@stange.kommune.no\n\nGaute Sødal Skullerud\nTelef
+ on: 98038564\nE-post: gaute.sodal.skullerud@stor-elvdal.kommune.no\n\nPål
+  Andre Moen\nE-post: Pal.Andre.Moen@stange.kommune.no\n\nPåmeldingsfrist 
+ – delta: 15.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15
+ .02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-
+ stange-ukmstange2027
 LOCATION:Ottestad Ungdomshuset\, Stange
 URL:https://www.ukm.no/arrangement/2027-stange-ukmstange2027
 STATUS:CONFIRMED
