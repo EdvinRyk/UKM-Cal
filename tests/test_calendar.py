@@ -4,10 +4,11 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
+from unittest.mock import patch
 
-from ukm_calendar.calendar import (OSLO, backstage_deadline, cancelled, county_memberships, is_test_county,
-                                   make_calendar, normalize, revisions, source_date)
-from ukm_calendar.publish import build
+from ukm_calendar.calendar import (OSLO, InvalidEventDates, backstage_deadline, cancelled, county_memberships,
+                                   is_test_county, make_calendar, normalize, revisions, source_date)
+from ukm_calendar.publish import build, load
 from ukm_calendar.source import SourceError, event_page, search_all
 
 try:
@@ -93,6 +94,41 @@ class SourceTests(unittest.TestCase):
             event_page('<main><h2>404</h2></main>', 'https://www.ukm.no/arrangement/missing')
 
 
+class PublishTests(unittest.TestCase):
+    def test_invalid_event_date_is_skipped_and_reported(self):
+        valid, page = fixture()
+        invalid = deepcopy(valid)
+        invalid["id"] = 10111
+        invalid["path"] = "invalid-event"
+        invalid["stop_date"]["date"] = "2026-10-27 15:00:00"
+        counties = [{**county, "active": True, "fake": False} for county in COUNTIES]
+
+        class Client:
+            def api(self, method, **params):
+                if method == "alle_fylker":
+                    return counties
+                if method == "alle_kommende_arrangementer":
+                    return [valid, invalid]
+                if method == "arrangement_innslag":
+                    return []
+                raise AssertionError(f"Unexpected API method: {method}")
+
+            def text(self, url):
+                return "<main><h1>Arrangement</h1></main>"
+
+        progress = []
+        with patch("ukm_calendar.publish.search_credentials", return_value=("app", "key")), \
+             patch("ukm_calendar.publish.search_all", return_value=([], {"pages": 1, "hits": 0, "complete": True})), \
+             patch("ukm_calendar.publish.event_page", return_value=page):
+            _, records, metadata = load(Client(), NOW, progress=progress.append)
+
+        self.assertEqual([record["event"]["id"] for record in records], ["9902"])
+        self.assertEqual(metadata["skipped"], [
+            {"id": 10111, "reason": "Arrangement 10111 slutter før det starter"}
+        ])
+        self.assertTrue(any("10111" in message and "utelates" in message for message in progress))
+
+
 class CalendarTests(unittest.TestCase):
     def test_real_clock_is_16_oslo_not_17(self):
         value = event()
@@ -146,6 +182,12 @@ class CalendarTests(unittest.TestCase):
         raw.pop("stop_date")
         raw["stop"] = 0
         self.assertIsNone(normalize(raw, page, COUNTIES)["end"])
+
+    def test_end_before_start_is_a_skippable_source_error(self):
+        raw, page = fixture()
+        raw["stop_date"]["date"] = "2026-10-27 15:00:00"
+        with self.assertRaises(InvalidEventDates):
+            normalize(raw, page, COUNTIES)
 
     def test_wrong_visible_clock_fails(self):
         raw, page = fixture()

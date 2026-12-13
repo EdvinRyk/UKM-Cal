@@ -11,7 +11,8 @@ from datetime import UTC, datetime, time
 from pathlib import Path
 from urllib.parse import quote, urljoin, urlparse
 
-from .calendar import OSLO, backstage_deadline, is_test_county, make_calendar, normalize, revisions, short_name
+from .calendar import (OSLO, InvalidEventDates, backstage_deadline, is_test_county, make_calendar, normalize,
+                       revisions, short_name)
 from .registrations import public_entries, snapshot as registration_snapshot
 from .source import Client, Document, SourceError, WEB, event_page, search_all, search_credentials
 
@@ -81,7 +82,10 @@ def load(client, now, workers=4, progress=print):
             return None, {"id": raw["id"], "reason": "UKM markerer fylket som fake"}
         # Fetch all candidate pages, including extended festival layouts.
         page = event_page(client.text(WEB + "/arrangement/" + quote(path)), WEB + "/arrangement/" + path)
-        normalized = normalize(raw, page, counties, hit_by_path.get(path))
+        try:
+            normalized = normalize(raw, page, counties, hit_by_path.get(path))
+        except InvalidEventDates as error:
+            return None, {"id": raw["id"], "reason": str(error)}
         if datetime.fromisoformat(normalized["expires"]) <= now:
             return None, {"id": raw["id"], "reason": "avsluttet"}
         entries = public_entries(client.api("arrangement_innslag", arrangement_id=raw["id"]), normalized["url"])
@@ -94,6 +98,8 @@ def load(client, now, workers=4, progress=print):
                 records.append(record)
             if skip:
                 skipped.append(skip)
+                if skip["reason"] != "UKM markerer fylket som fake":
+                    progress(f"Advarsel: arrangement {skip['id']} utelates: {skip['reason']}")
     ids = [r["event"]["id"] for r in records]
     if len(ids) != len(set(ids)):
         raise SourceError("Samme arrangements-ID har flere aktive sider")

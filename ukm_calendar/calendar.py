@@ -12,6 +12,10 @@ from .source import SourceError, clean, html_text, safe_url, WEB
 OSLO = ZoneInfo("Europe/Oslo")
 
 
+class InvalidEventDates(SourceError):
+    pass
+
+
 def utc_stamp(value):
     return value.astimezone(UTC).strftime("%Y%m%dT%H%M%SZ")
 
@@ -103,7 +107,7 @@ def normalize(raw, page, counties, hit=None):
     if start is None:
         raise SourceError(f"Arrangement {identity} mangler startdato")
     if end and end < start:
-        raise SourceError(f"Arrangement {identity} slutter før det starter")
+        raise InvalidEventDates(f"Arrangement {identity} slutter før det starter")
     shown = set(page.get("displayed_times", []))
     for value in (start, end):
         if value and shown and value.strftime("%H:%M") not in shown:
