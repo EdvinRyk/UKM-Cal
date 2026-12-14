@@ -9,13 +9,13 @@
     "innlandet": 24,
     "moreogromsdal": 16,
     "nasjonalt": 2,
-    "nordland": 14,
+    "nordland": 18,
     "oslo": 28,
     "ostfold": 18,
     "rogaland": 27,
     "telemark": 18,
-    "troms": 18,
-    "trondelag": 50,
+    "troms": 20,
+    "trondelag": 53,
     "vestfold": 1,
     "vestland": 31
   },
@@ -27,27 +27,27 @@
     "innlandet": 11,
     "moreogromsdal": 8,
     "nasjonalt": 1,
-    "nordland": 7,
+    "nordland": 8,
     "oslo": 12,
     "ostfold": 9,
     "rogaland": 13,
     "telemark": 9,
-    "troms": 9,
-    "trondelag": 23,
+    "troms": 10,
+    "trondelag": 24,
     "vestfold": 0,
     "vestland": 15
   },
-  "deadline_count": 159,
-  "entry_count": 343,
-  "event_count": 184,
-  "last_success": "2026-12-13T22:46:27.997868+00:00",
+  "deadline_count": 162,
+  "entry_count": 352,
+  "event_count": 190,
+  "last_success": "2026-12-14T21:06:14.129424+00:00",
   "sources": {
-    "checked_detail_pages": 186,
+    "checked_detail_pages": 192,
     "search": {
       "complete": true,
-      "hits": 699,
+      "hits": 705,
       "index": "events_prod",
-      "pages": 7
+      "pages": 8
     },
     "skipped": [
       {
@@ -67,6 +67,6 @@
         "reason": "Arrangement 10108 slutter før det starter"
       }
     ],
-    "upcoming_api_count": 188
+    "upcoming_api_count": 194
   }
 }

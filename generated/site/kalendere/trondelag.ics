@@ -115,6 +115,34 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10131@ukm-kalendere
+DTSTAMP:20261214T210614Z
+CREATED:20261214T210614Z
+LAST-MODIFIED:20261214T210614Z
+SEQUENCE:0
+DTSTART:20261221T130000Z
+DTEND:20261221T170000Z
+SUMMARY:Workshop i vinyltrykk
+DESCRIPTION:Workshop i vinyltrykk\n\nmandag 21. desember kl. 14:00 - 18:00\
+ n\nLevanger Ungdomshus\n\nLevanger\n\nLag din egen T-skjorte med ditt eget
+  design. Du bestemmer motivet\, og vi hjelper deg med å få det på T-skj
+ orta.\n\nVi har alt du trenger. Du trenger ingen erfaring.\n\nBegrenset me
+ d plasser – meld deg på!\n\nLenke til påmelding:\nhttps://levanger.fri
+ skus.com/events/7efa27f8-fa2c-4d5e-9f2a-02bcd6caa625\n\nWorkshop i vinyltr
+ ykk: https://sys.ukm.no/2026-levanger-workshopivinyltrykk/files/2026/12/UK
+ M-verksted-med-avantgardistisk-T-skjorteprint-1800x600.png\n\nKontaktperso
+ ner\nHåvard Ness\nTelefon: 90033683\nE-post: haanes@levanger.kommune.no\n
+ \nMarius Eide Stjern\nTelefon: 47864662\nE-post: marius.stjern@levanger.ko
+ mmune.no\n\nArrangementsbilde: https://sys.ukm.no/2026-levanger-workshopiv
+ inyltrykk/files/2026/12/UKM-verksted-med-avantgardistisk-T-skjorteprint-12
+ 00x400.png\nArrangementsside: https://www.ukm.no/arrangement/2026-levanger
+ -workshopivinyltrykk
+LOCATION:Levanger Ungdomshus
+URL:https://www.ukm.no/arrangement/2026-levanger-workshopivinyltrykk
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9889@ukm-kalendere
 DTSTAMP:20261125T052713Z
 CREATED:20261025T121149Z
@@ -903,6 +931,50 @@ URL:https://www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9891@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10129@ukm-kalendere
+DTSTAMP:20261214T210614Z
+CREATED:20261214T210614Z
+LAST-MODIFIED:20261214T210614Z
+SEQUENCE:0
+DTSTART:20270221T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Holtålen 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Holtålen 2027.\n
+ Påmeldingsfrist: 21.02.2027 kl. 23:59 (norsk tid).\n\nUKM Holtålen 2027\
+ n\ntorsdag 25. februar kl. 18:00 - 22:00\n\nHovet\n\nHoltålen\n\nhttps://
+ delta.ukm.no/ukmid/pamelding/5026-10129/\n\nKontaktpersoner\nMia Skogås\n
+ Telefon: 95894765\nE-post: mia.skogas@holtalen.kommune.no\n\nSiri Hegseth\
+ nTelefon: 95894784\nE-post: siri.hegseth@holtalen.kommune.no\n\nPåmelding
+ sfrist – delta: 21.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak sce
+ nen: 21.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangemen
+ t/2027-holtalen-ukmholtalen2027
+LOCATION:Hovet\, Holtålen
+URL:https://www.ukm.no/arrangement/2027-holtalen-ukmholtalen2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10129@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10129@ukm-kalendere
+DTSTAMP:20261214T210614Z
+CREATED:20261214T210614Z
+LAST-MODIFIED:20261214T210614Z
+SEQUENCE:0
+DTSTART:20270225T170000Z
+DTEND:20270225T210000Z
+SUMMARY:UKM Holtålen 2027
+DESCRIPTION:UKM Holtålen 2027\n\ntorsdag 25. februar kl. 18:00 - 22:00\n\n
+ Hovet\n\nHoltålen\n\nhttps://delta.ukm.no/ukmid/pamelding/5026-10129/\n\n
+ Kontaktpersoner\nMia Skogås\nTelefon: 95894765\nE-post: mia.skogas@holtal
+ en.kommune.no\n\nSiri Hegseth\nTelefon: 95894784\nE-post: siri.hegseth@hol
+ talen.kommune.no\n\nPåmeldingsfrist – delta: 21.02.2027 kl. 23:59\nPåm
+ eldingsfrist – bidra bak scenen: 21.02.2027 kl. 23:59\nArrangementsside:
+  https://www.ukm.no/arrangement/2027-holtalen-ukmholtalen2027
+LOCATION:Hovet\, Holtålen
+URL:https://www.ukm.no/arrangement/2027-holtalen-ukmholtalen2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10022@ukm-kalendere

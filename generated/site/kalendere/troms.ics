@@ -106,6 +106,41 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10115@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10130@ukm-kalendere
+DTSTAMP:20261214T210614Z
+CREATED:20261214T210614Z
+LAST-MODIFIED:20261214T210614Z
+SEQUENCE:0
+DTSTART:20270131T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Storfjord - Omasvuotna - Omasvuono
+DESCRIPTION:Frist for å melde seg på bak scenen til Storfjord - Omasvuotn
+ a - Omasvuono.\nPåmeldingsfrist: 31.01.2027 kl. 23:59 (norsk tid).\n\nSto
+ rfjord - Omasvuotna - Omasvuono\n\nlørdag 13. mars kl. 10:00 - 20:00\n\nS
+ kibotn\n\nPåmeldingen er åpnet og UKM 2027 er i gang! I år blir UKM Sto
+ rfjord på Skibotn den 13. mars. Rigging og lydprøver gjennomføres noen 
+ dager i forkant. Påmeldingsfrist for arrangører er 31. januar! (Åpen fo
+ r deltakere fra 8. trinn og oppover til 20 år).For deltakere på scene el
+ ler utstilling er påmeldingsfristen 14. februar. (åpen for deltakere fra
+  4. trinn og oppover til 20 år)\nBli med!\n\nStorfjord - Omasvuotna - Oma
+ svuono: https://sys.ukm.no/2027-storfjord-omasvuotna-omasvuono-storfjord-o
+ masvuotna-omasvuono/files/2026/12/UKM-Storfjord.jpg\n\nhttps://delta.ukm.n
+ o/ukmid/pamelding/5538-10130/\n\nKontaktpersoner\nEmine Aydemir\nTelefon: 
+ 48637441\nE-post: emine.aydemir@storfjord.kommune.no\n\nLine Sørum\nTelef
+ on: 47838674\nE-post: line.sorum@storfjord.kommune.no\n\nToni Mattila\nTel
+ efon: 45203716\nE-post: toni.mattila@storfjord.kommune.no\n\nKarin Fosshau
+ g\nKulturkonsulent\nTelefon: 40028823\nE-post: karin.fosshaug@storfjord.ko
+ mmune.no\n\nPåmeldingsfrist – delta: 14.02.2027 kl. 23:59\nPåmeldingsf
+ rist – bidra bak scenen: 31.01.2027 kl. 23:59\nArrangementsside: https:/
+ /www.ukm.no/arrangement/2027-storfjord-omasvuotna-omasvuono-storfjord-omas
+ vuotna-omasvuono
+LOCATION:Skibotn\, Storfjord - Omasvuotna - Omasvuono
+URL:https://www.ukm.no/arrangement/2027-storfjord-omasvuotna-omasvuono-stor
+ fjord-omasvuotna-omasvuono
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10130@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10066@ukm-kalendere
 DTSTAMP:20261125T052713Z
 CREATED:20261125T052713Z
@@ -394,6 +429,39 @@ DESCRIPTION:Tjeldsund og Evenes\n\nfredag 12. mars kl. 18:00 - søndag 14.
 LOCATION:Eveneshallen\, Dielddanuorri - Tjeldsund\, Evenes - Evenášši
 URL:https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundog
  evenes
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10130@ukm-kalendere
+DTSTAMP:20261214T210614Z
+CREATED:20261214T210614Z
+LAST-MODIFIED:20261214T210614Z
+SEQUENCE:0
+DTSTART:20270313T090000Z
+DTEND:20270313T190000Z
+SUMMARY:Storfjord - Omasvuotna - Omasvuono
+DESCRIPTION:Storfjord - Omasvuotna - Omasvuono\n\nlørdag 13. mars kl. 10:0
+ 0 - 20:00\n\nSkibotn\n\nPåmeldingen er åpnet og UKM 2027 er i gang! I å
+ r blir UKM Storfjord på Skibotn den 13. mars. Rigging og lydprøver gjenn
+ omføres noen dager i forkant. Påmeldingsfrist for arrangører er 31. jan
+ uar! (Åpen for deltakere fra 8. trinn og oppover til 20 år).For deltaker
+ e på scene eller utstilling er påmeldingsfristen 14. februar. (åpen for
+  deltakere fra 4. trinn og oppover til 20 år)\nBli med!\n\nStorfjord - Om
+ asvuotna - Omasvuono: https://sys.ukm.no/2027-storfjord-omasvuotna-omasvuo
+ no-storfjord-omasvuotna-omasvuono/files/2026/12/UKM-Storfjord.jpg\n\nhttps
+ ://delta.ukm.no/ukmid/pamelding/5538-10130/\n\nKontaktpersoner\nEmine Ayde
+ mir\nTelefon: 48637441\nE-post: emine.aydemir@storfjord.kommune.no\n\nLine
+  Sørum\nTelefon: 47838674\nE-post: line.sorum@storfjord.kommune.no\n\nTon
+ i Mattila\nTelefon: 45203716\nE-post: toni.mattila@storfjord.kommune.no\n\
+ nKarin Fosshaug\nKulturkonsulent\nTelefon: 40028823\nE-post: karin.fosshau
+ g@storfjord.kommune.no\n\nPåmeldingsfrist – delta: 14.02.2027 kl. 23:59
+ \nPåmeldingsfrist – bidra bak scenen: 31.01.2027 kl. 23:59\nArrangement
+ sside: https://www.ukm.no/arrangement/2027-storfjord-omasvuotna-omasvuono-
+ storfjord-omasvuotna-omasvuono
+LOCATION:Skibotn\, Storfjord - Omasvuotna - Omasvuono
+URL:https://www.ukm.no/arrangement/2027-storfjord-omasvuotna-omasvuono-stor
+ fjord-omasvuotna-omasvuono
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

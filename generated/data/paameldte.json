@@ -1,7 +1,7 @@
 {
-  "antall_arrangementer": 184,
-  "antall_deltakernavn_i_innslag": 234,
-  "antall_innslag": 644,
+  "antall_arrangementer": 190,
+  "antall_deltakernavn_i_innslag": 238,
+  "antall_innslag": 659,
   "arrangementer": [
     {
       "antall_innslag": 1,
@@ -143,6 +143,14 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9890",
       "navn": "CREW - Tokke og Vinje"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10131",
+      "arrangement_url": "https://www.ukm.no/arrangement/2026-levanger-workshopivinyltrykk",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10131",
+      "navn": "Workshop i vinyltrykk"
     },
     {
       "antall_innslag": 0,
@@ -883,10 +891,17 @@
       "navn": "UKM Ringebu"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "10045",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-namsos-kick-off",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "263162",
+          "navn": "Person innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10045",
       "navn": "Kick-off"
     },
@@ -1098,7 +1113,7 @@
       "navn": "BOKN - KICK OFF 2027"
     },
     {
-      "antall_innslag": 43,
+      "antall_innslag": 44,
       "arrangement_id": "9868",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-asker-asker",
       "innslag": [
@@ -1316,6 +1331,12 @@
           "beskrivelse": "Band, spiller originale sanger, råkule",
           "deltakernavn": [],
           "id": "263082",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "To venner der en spiller piano og en synger.",
+          "deltakernavn": [],
+          "id": "263179",
           "navn": "Musikk innslag"
         },
         {
@@ -1797,7 +1818,7 @@
       "navn": "UKM Stjørdal 2027 // Stjørdal kirke"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "9940",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gjesdal-ha-kleppukmjaren2027",
       "innslag": [
@@ -1806,6 +1827,12 @@
           "deltakernavn": [],
           "id": "262824",
           "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Galen kar med lett funksjonshemming",
+          "deltakernavn": [],
+          "id": "262924",
+          "navn": "Utstilling innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9940",
@@ -1930,7 +1957,7 @@
       "navn": "Ullensvang"
     },
     {
-      "antall_innslag": 27,
+      "antall_innslag": 28,
       "arrangement_id": "9973",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sola-ukmsola2027",
       "innslag": [
@@ -2094,6 +2121,12 @@
           "beskrivelse": "Maler akvarell på lerret",
           "deltakernavn": [],
           "id": "262849",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "263168",
           "navn": "Utstilling innslag"
         }
       ],
@@ -2658,10 +2691,26 @@
       "navn": "UKM Midt-Telemark"
     },
     {
-      "antall_innslag": 6,
+      "antall_innslag": 8,
       "arrangement_id": "9943",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-levanger-lokalmonstringlevanger",
       "innslag": [
+        {
+          "beskrivelse": "Vi er to sang glade jenter, som liker å synge ilag. Emilie har deltatt på ukm mange ganger å Amanda har aldri gjort det, vi begge trives godt på scenen.",
+          "deltakernavn": [
+            "Emilie Ingersol Zakariassen"
+          ],
+          "id": "263164",
+          "navn": "Amanda å Emilie"
+        },
+        {
+          "beskrivelse": "drevet på med musikk i 7,5 år",
+          "deltakernavn": [
+            "Anna Oline Vestrum"
+          ],
+          "id": "263184",
+          "navn": "Anna Oline"
+        },
         {
           "beskrivelse": "Jeg har vært konseransier på mange arrangemet inkludert ukm før",
           "deltakernavn": [
@@ -2928,6 +2977,14 @@
       "navn": "Midtre Gauldal"
     },
     {
+      "antall_innslag": 0,
+      "arrangement_id": "10135",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-hamaroy-ukmhamaroy-nkahbmer2027",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10135",
+      "navn": "UKM Hamarøy - NKÆ Hábmer 2027"
+    },
+    {
       "antall_innslag": 7,
       "arrangement_id": "9815",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerike",
@@ -2977,6 +3034,14 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9815",
       "navn": "Hole, Modum og Ringerike"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10134",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-bindal-ukmbindal2027",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10134",
+      "navn": "Bindal 2027"
     },
     {
       "antall_innslag": 2,
@@ -3201,6 +3266,14 @@
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10105",
       "navn": "Kreativ Møteplass"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10129",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-holtalen-ukmholtalen2027",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10129",
+      "navn": "UKM Holtålen 2027"
     },
     {
       "antall_innslag": 0,
@@ -3513,7 +3586,7 @@
       "navn": "Lokalfestival i Eidsvoll 2027"
     },
     {
-      "antall_innslag": 11,
+      "antall_innslag": 18,
       "arrangement_id": "9969",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sunnfjord-lokalmonstringsunnfjord2027",
       "innslag": [
@@ -3552,6 +3625,48 @@
           "deltakernavn": [],
           "id": "262975",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Eg var med på ukm i fjor som artistvert.",
+          "deltakernavn": [],
+          "id": "263166",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Eg har vert med et år før som konfransier gleda meg til og prøve nokon nytt",
+          "deltakernavn": [],
+          "id": "263167",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Eg tar valgfag i froduksjon for scene på Sande.",
+          "deltakernavn": [],
+          "id": "263170",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Har valfaget produksjon for scene på Sande skule",
+          "deltakernavn": [],
+          "id": "263172",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Eg er ikkje redd for å snakke på scena og eg har både snakka på scene men også framført.",
+          "deltakernavn": [],
+          "id": "263169",
+          "navn": "Konferansier innslag"
+        },
+        {
+          "beskrivelse": "Eg er èin muntleg person og har 5 i karakter på alle muntlige fag. Har potte lit seneskrekk men leraren min Leif bestemte at ditta var rolla for meg",
+          "deltakernavn": [],
+          "id": "263171",
+          "navn": "Konferansier innslag"
+        },
+        {
+          "beskrivelse": "Tar valgfaget produksjon for scene på Sande Skule.",
+          "deltakernavn": [],
+          "id": "263176",
+          "navn": "Konferansier innslag"
         },
         {
           "beskrivelse": "Eg er ein elev ved Sande ungomskule og går i tiende klasse. Eg har ikkje ein stor erfaring med fotografi, men eg har teke nokså mange bilete i mitt liv og eg meiner eg har god kontroll på korleis eg tek bilete og kva eg skal ta bilete av. Eg er kjend med innstillinger som gjer eit bilete meir profesjonelt og finare. Eg er også organisert og lærer fort.",
@@ -4393,7 +4508,7 @@
       "navn": "Flekkefjord og Kvinesdal"
     },
     {
-      "antall_innslag": 11,
+      "antall_innslag": 12,
       "arrangement_id": "9819",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-lier-ukmlier2027",
       "innslag": [
@@ -4404,6 +4519,14 @@
           ],
           "id": "262511",
           "navn": "Ali Hussein"
+        },
+        {
+          "beskrivelse": "Hei jeg heter Aslan jeg vil være med takk",
+          "deltakernavn": [
+            "Aslan Mukajev"
+          ],
+          "id": "263185",
+          "navn": "Aslan Mukajev"
         },
         {
           "beskrivelse": "Vi skal danse til “knocking on heavens door” av Bob Dylan. Vi er to jenter, og vi er veldig kule av en grunn. Vi har danset i 4 år og vi liker best å spise tysk kebab. Vi liker å være sosiale og vi har koreografert denne dansen selv.",
@@ -4494,7 +4617,7 @@
       "navn": "UKM Lier 2027"
     },
     {
-      "antall_innslag": 8,
+      "antall_innslag": 9,
       "arrangement_id": "10008",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-porsgrunn-skien-ukmporsgrunnogskien",
       "innslag": [
@@ -4509,6 +4632,12 @@
           "deltakernavn": [],
           "id": "262328",
           "navn": "Cosplay innslag"
+        },
+        {
+          "beskrivelse": "Jeg, Mathilde har drevet med dans i 7 år. Jeg går også på teater. Embla har drevet med det i 4 år. Hun går også på turn og sang og vi elsker å stå på scenen. Vi driver med jazz og moderne dans i dette innslaget.",
+          "deltakernavn": [],
+          "id": "263191",
+          "navn": "Dans innslag"
         },
         {
           "beskrivelse": "Jeg er en person som snakker mye. Jeg syntes det er veldig gøy å stå på scenen. Det å kunne lage ett show, hvor vi alle har det gøy. Og det å samarbeide med å lage ett bra show, kunne bli bedre kjent med andre.\nJeg ønsker å prøve meg igjen som konferansier på Ukm, i fjor kom jeg meg til Fylkesfestivalen i Telemark, men denne gangen har jeg som mål å komme til fylkesfestivalen.\nJeg har veldig lyst å være konferansier igjen i 2027 fordi jeg koste meg så mye med det. Jeg håper virkelig jeg kan få muligheten til det igjen :)",
@@ -4604,10 +4733,19 @@
       "navn": "UKM Gudbrandsdalen"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "10119",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundogevenes",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Dette er mitt 3 år som ung arrangør på UKM. Vært på media å flerkameraproduksjon de to årene å vil gjerne fortsette med flerkameraproduksjon",
+          "deltakernavn": [
+            "Mina H. Nyborg"
+          ],
+          "id": "263196",
+          "navn": "Mina H. Nyborg"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10119",
       "navn": "Tjeldsund og Evenes"
     },
@@ -4647,6 +4785,14 @@
       "navn": "SHOW MOSS"
     },
     {
+      "antall_innslag": 0,
+      "arrangement_id": "10130",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-storfjord-omasvuotna-omasvuono-storfjord-omasvuotna-omasvuono",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10130",
+      "navn": "Storfjord - Omasvuotna - Omasvuono"
+    },
+    {
       "antall_innslag": 1,
       "arrangement_id": "9959",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-lorenskog-ukmlorenskog2027",
@@ -4680,6 +4826,14 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10115",
       "navn": "Senja 2027"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10133",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-gildeskal-meloy-gildeskalmeloyogrodoy",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10133",
+      "navn": "Gildeskål, Meløy og Rødøy"
     },
     {
       "antall_innslag": 2,
@@ -5137,7 +5291,7 @@
       "navn": "UKM Sandnes 2027"
     },
     {
-      "antall_innslag": 3,
+      "antall_innslag": 2,
       "arrangement_id": "9923",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-molde-ukmfestivalmolde-2027",
       "innslag": [
@@ -5152,12 +5306,6 @@
           "deltakernavn": [],
           "id": "262604",
           "navn": "Konferansier innslag"
-        },
-        {
-          "beskrivelse": "Vi er to ungdommer som fant hverandre gjennom musikken og har blitt skikkelig gode venner siden da. Vi elsker å spille sammen, dra på konserter og ikke minst stå på scenen selv! Vi synes det er veldig gøy å opptre og dele musikkgleden vår med andre.",
-          "deltakernavn": [],
-          "id": "262380",
-          "navn": "Musikk innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9923",
@@ -5841,5 +5989,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-13T22:46:27.997868+00:00"
+  "oppdatert": "2026-12-14T21:06:14.129424+00:00"
 }
