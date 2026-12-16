@@ -44,21 +44,22 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9706@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9917@ukm-kalendere
-DTSTAMP:20261213T224627Z
+DTSTAMP:20261216T152812Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261213T224627Z
-SEQUENCE:2
-DTSTART:20261210T225900Z
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:3
+DTSTART:20261216T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – Torsdagsscenen 17. desember 2026
 DESCRIPTION:Frist for å melde seg på bak scenen til Torsdagsscenen 17. de
- sember 2026.\nPåmeldingsfrist: 10.12.2026 kl. 23:59 (norsk tid).\n\nTorsd
+ sember 2026.\nPåmeldingsfrist: 16.12.2026 kl. 23:59 (norsk tid).\n\nTorsd
  agsscenen 17. desember 2026\n\ntorsdag 17. desember kl. 18:30 - 20:00\n\nM
- elhus\n\nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jea
- nette.Paulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\nTelefon: 968395
- 75\nE-post: patryk.henryk.polanski@melhus.kommune.no\n\nPåmeldingsfrist 
- – delta: 10.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 10
- .12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-
- melhus-torsdagsscenen17desember2026
+ elhus\n\nhttps://delta.ukm.no/ukmid/pamelding/5028-9917/\n\nKontaktpersone
+ r\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jeanette.Paulsen@melhus.ko
+ mmune.no\n\nPatryk Henryk Polanski\nTelefon: 96839575\nE-post: patryk.henr
+ yk.polanski@melhus.kommune.no\n\nPåmeldingsfrist – delta: 16.12.2026 kl
+ . 23:59\nPåmeldingsfrist – bidra bak scenen: 16.12.2026 kl. 23:59\nArra
+ ngementsside: https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17d
+ esember2026
 LOCATION:\, Melhus
 URL:https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17desember2026
 STATUS:CONFIRMED
@@ -67,20 +68,21 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9917@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9917@ukm-kalendere
-DTSTAMP:20261213T224627Z
+DTSTAMP:20261216T152812Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261213T224627Z
-SEQUENCE:3
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:4
 DTSTART:20261217T173000Z
 DTEND:20261217T190000Z
 SUMMARY:Torsdagsscenen 17. desember 2026
 DESCRIPTION:Torsdagsscenen 17. desember 2026\n\ntorsdag 17. desember kl. 18
- :30 - 20:00\n\nMelhus\n\nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975
- 591\nE-post: Jeanette.Paulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\
- nTelefon: 96839575\nE-post: patryk.henryk.polanski@melhus.kommune.no\n\nP
- åmeldingsfrist – delta: 10.12.2026 kl. 23:59\nPåmeldingsfrist – bidr
- a bak scenen: 10.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/a
- rrangement/2026-melhus-torsdagsscenen17desember2026
+ :30 - 20:00\n\nMelhus\n\nhttps://delta.ukm.no/ukmid/pamelding/5028-9917/\n
+ \nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jeanette.P
+ aulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\nTelefon: 96839575\nE-p
+ ost: patryk.henryk.polanski@melhus.kommune.no\n\nPåmeldingsfrist – delt
+ a: 16.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 16.12.2026
+  kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-melhus-t
+ orsdagsscenen17desember2026
 LOCATION:\, Melhus
 URL:https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17desember2026
 STATUS:CONFIRMED
@@ -1020,6 +1022,36 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10071@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10140@ukm-kalendere
+DTSTAMP:20261216T152812Z
+CREATED:20261216T152812Z
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:0
+DTSTART:20270301T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Steinkjer
+DESCRIPTION:Frist for å melde seg på bak scenen til Steinkjer.\nPåmeldin
+ gsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nSteinkjer\n\nlørdag 6. mars
+  kl. 15:00 - 18:00\n\nSteinkjer Samfunnshus\n\nDa er det igjen klart for U
+ KM på Steinkjer. Arrangementet finner sted på Klubbscenen på Samfunnshu
+ set den 6. mars. Påmeldingen er åpen.\n\nPåmeldte deltakere vil motta m
+ er info om arrangementet ca. en uke før UKM.\n\nhttps://delta.ukm.no/ukmi
+ d/pamelding/5006-10140/\n\nKontaktpersoner\nJostein Brantzæg Schei\nTelef
+ on: 98452377\nE-post: Jostein.Brandtzaeg.Schei@steinkjer.kommune.no\n\nMar
+ ius Fagervold\nTelefon: 91749762\nE-post: marius.fagervold@steinkjer.kommu
+ ne.no\n\nRenate Bjørnerød\nTelefon: 91567071\nE-post: renate.bjornerod@s
+ teinkjer.kommune.no\n\nVibeke Skei Bjerkan\nTelefon: 92299429\nE-post: vib
+ eke.skei.bjerkan@verran.kommune.no\n\nArild Høyem\nFagansvarlig for ungdo
+ mstjenesten.\nTelefon: 90642381\nE-post: arild.hoyem@steinkjer.kommune.no\
+ n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – 
+ bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.
+ no/arrangement/2027-steinkjer-ukmsteinkjer
+LOCATION:Steinkjer Samfunnshus
+URL:https://www.ukm.no/arrangement/2027-steinkjer-ukmsteinkjer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10140@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9971@ukm-kalendere
 DTSTAMP:20261107T050755Z
 CREATED:20261026T045449Z
@@ -1226,6 +1258,35 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10140@ukm-kalendere
+DTSTAMP:20261216T152812Z
+CREATED:20261216T152812Z
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:0
+DTSTART:20270306T140000Z
+DTEND:20270306T170000Z
+SUMMARY:Steinkjer
+DESCRIPTION:Steinkjer\n\nlørdag 6. mars kl. 15:00 - 18:00\n\nSteinkjer Sam
+ funnshus\n\nDa er det igjen klart for UKM på Steinkjer. Arrangementet fin
+ ner sted på Klubbscenen på Samfunnshuset den 6. mars. Påmeldingen er å
+ pen.\n\nPåmeldte deltakere vil motta mer info om arrangementet ca. en uke
+  før UKM.\n\nhttps://delta.ukm.no/ukmid/pamelding/5006-10140/\n\nKontaktp
+ ersoner\nJostein Brantzæg Schei\nTelefon: 98452377\nE-post: Jostein.Brand
+ tzaeg.Schei@steinkjer.kommune.no\n\nMarius Fagervold\nTelefon: 91749762\nE
+ -post: marius.fagervold@steinkjer.kommune.no\n\nRenate Bjørnerød\nTelefo
+ n: 91567071\nE-post: renate.bjornerod@steinkjer.kommune.no\n\nVibeke Skei 
+ Bjerkan\nTelefon: 92299429\nE-post: vibeke.skei.bjerkan@verran.kommune.no\
+ n\nArild Høyem\nFagansvarlig for ungdomstjenesten.\nTelefon: 90642381\nE-
+ post: arild.hoyem@steinkjer.kommune.no\n\nPåmeldingsfrist – delta: 01.0
+ 3.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23
+ :59\nArrangementsside: https://www.ukm.no/arrangement/2027-steinkjer-ukmst
+ einkjer
+LOCATION:Steinkjer Samfunnshus
+URL:https://www.ukm.no/arrangement/2027-steinkjer-ukmsteinkjer
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9891@ukm-kalendere
 DTSTAMP:20261025T111629Z
 CREATED:20261025T111128Z
@@ -1302,6 +1363,31 @@ DESCRIPTION:UKM Jøa 2027\n\nsøndag 7. mars kl. 14:00 - 16:00\n\nDunavegen
  no/arrangement/2027-namsos-ukmjoalokalfestival2027
 LOCATION:Dunavegen 550\, Namsos
 URL:https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10145@ukm-kalendere
+DTSTAMP:20261216T152812Z
+CREATED:20261216T152812Z
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:0
+DTSTART:20270310T170000Z
+DTEND:20270312T210000Z
+SUMMARY:UKM Melhus 2027
+DESCRIPTION:UKM Melhus 2027\n\nonsdag 10. mars kl. 18:00 - fredag 12. mars 
+ kl. 22:00\n\nMelhus Rådhus\n\nMelhus\n\nUKM Melhus 2027: https://sys.ukm.
+ no/2027-melhus-ukmmelhus2027/files/2026/12/turbohiakk_Adrians_260623_1-120
+ 0x1800.jpg\n\nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975591\nE-post
+ : Jeanette.Paulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\nTelefon: 9
+ 6839575\nE-post: patryk.henryk.polanski@melhus.kommune.no\n\nTorstein Sund
+ e\nTelefon: 46878825\nE-post: torstein.sunde@melhus.kommune.no\n\nPåmeldi
+ ngsfrist – delta: 28.02.2027 kl. 23:59\nArrangementsbilde: https://sys.u
+ km.no/2027-melhus-ukmmelhus2027/files/2026/12/turbohiakk_Adrians_260623_1-
+ 800x1200.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-melhus
+ -ukmmelhus2027
+LOCATION:Melhus Rådhus
+URL:https://www.ukm.no/arrangement/2027-melhus-ukmmelhus2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

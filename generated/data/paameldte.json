@@ -1,10 +1,10 @@
 {
-  "antall_arrangementer": 190,
-  "antall_deltakernavn_i_innslag": 241,
-  "antall_innslag": 667,
+  "antall_arrangementer": 194,
+  "antall_deltakernavn_i_innslag": 243,
+  "antall_innslag": 675,
   "arrangementer": [
     {
-      "antall_innslag": 1,
+      "antall_innslag": 4,
       "arrangement_id": "9917",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17desember2026",
       "innslag": [
@@ -12,6 +12,24 @@
           "beskrivelse": "Musikalsk\nSpillt i 1 år\nABSOLUTT TORADER",
           "deltakernavn": [],
           "id": "262684",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "BAND",
+          "deltakernavn": [],
+          "id": "263204",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Tøff rockeband",
+          "deltakernavn": [],
+          "id": "263205",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "263206",
           "navn": "Musikk innslag"
         }
       ],
@@ -291,7 +309,7 @@
       "navn": "Workshops og kurs i Lillestrøm!"
     },
     {
-      "antall_innslag": 45,
+      "antall_innslag": 46,
       "arrangement_id": "10019",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold",
       "innslag": [
@@ -378,6 +396,12 @@
           "deltakernavn": [],
           "id": "262399",
           "navn": "Film innslag"
+        },
+        {
+          "beskrivelse": "Jeg har gått på teater før jeg er snill, får ikke så lett nerver (kommer an på hvor mange det er😅)\nJeg liker lesing og dikting😊.",
+          "deltakernavn": [],
+          "id": "262486",
+          "navn": "Litteratur innslag"
         },
         {
           "beskrivelse": "Jeg er 19 år og har mange års erfaring med flerkamera i både klipp, regi, kamera og grafikk. Jeg har også vært med på landsfestivalen som flerkamera de to siste årene.",
@@ -2444,7 +2468,7 @@
       "navn": "Kvam 2027"
     },
     {
-      "antall_innslag": 18,
+      "antall_innslag": 17,
       "arrangement_id": "9911",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gausdal-oyer-oyer",
       "innslag": [
@@ -2548,12 +2572,6 @@
           "beskrivelse": "Vi er et ganske ferskt band med forskjellig erfaring innenfor musikk, med punk som felles musikksmak.",
           "deltakernavn": [],
           "id": "263153",
-          "navn": "Musikk innslag"
-        },
-        {
-          "beskrivelse": "Veldig flink og snill",
-          "deltakernavn": [],
-          "id": "263201",
           "navn": "Musikk innslag"
         }
       ],
@@ -2936,7 +2954,7 @@
         {
           "beskrivelse": "Jeg synger alene på scenen. Jeg var også med i fjord og koste meg maks!",
           "deltakernavn": [
-            "Sofia Villa-Solgaard"
+            "Sora Villa-Solgaard"
           ],
           "id": "262602",
           "navn": "Sora"
@@ -4135,6 +4153,21 @@
       "navn": "Namsos Lokalfestival 2027"
     },
     {
+      "antall_innslag": 1,
+      "arrangement_id": "10140",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-steinkjer-ukmsteinkjer",
+      "innslag": [
+        {
+          "beskrivelse": "Jeg var arrangør på fylkesmønstringen som var i Steinkjer i fjor.",
+          "deltakernavn": [],
+          "id": "263212",
+          "navn": "Arrangør innslag"
+        }
+      ],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10140",
+      "navn": "Steinkjer"
+    },
+    {
       "antall_innslag": 0,
       "arrangement_id": "10073",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-hurdal-hurdal",
@@ -4149,6 +4182,14 @@
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10096",
       "navn": "Sauda og Suldal"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10141",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-ralingen-ukmralingen2027",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10141",
+      "navn": "UKM Rælingen 2027"
     },
     {
       "antall_innslag": 5,
@@ -4397,6 +4438,14 @@
       "navn": "UKM BAMBLE JUNIOR"
     },
     {
+      "antall_innslag": 0,
+      "arrangement_id": "10145",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-melhus-ukmmelhus2027",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10145",
+      "navn": "UKM Melhus 2027"
+    },
+    {
       "antall_innslag": 24,
       "arrangement_id": "9910",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante",
@@ -4569,6 +4618,27 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9934",
       "navn": "Flekkefjord og Kvinesdal"
+    },
+    {
+      "antall_innslag": 2,
+      "arrangement_id": "10144",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-bergen-ukmbergen2027",
+      "innslag": [
+        {
+          "beskrivelse": "Jeg har ikke gjort noe særlig på scener annent enn å spille, men jeg har vært med å planlegge og holde arrangementer på elvetun ungdomshus i cirka to og et halvt år.",
+          "deltakernavn": [],
+          "id": "263210",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "263211",
+          "navn": "Utstilling innslag"
+        }
+      ],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10144",
+      "navn": "Bergen 2027"
     },
     {
       "antall_innslag": 12,
@@ -4790,10 +4860,27 @@
       "navn": "UKM Gudbrandsdalen"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 2,
       "arrangement_id": "10119",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundogevenes",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Dette er mitt 2 år som ungarangør, jeg har være sekreteriat og flerkamra produksjon",
+          "deltakernavn": [
+            "Holley Raum Myrland"
+          ],
+          "id": "263209",
+          "navn": "Holley Raum Myrland"
+        },
+        {
+          "beskrivelse": "Hei",
+          "deltakernavn": [
+            "Saga Lovise Jensen"
+          ],
+          "id": "263214",
+          "navn": "Saga Lovise Jensen"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10119",
       "navn": "Tjeldsund og Evenes"
     },
@@ -6043,5 +6130,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-16T00:29:42.322981+00:00"
+  "oppdatert": "2026-12-16T15:28:12.427399+00:00"
 }

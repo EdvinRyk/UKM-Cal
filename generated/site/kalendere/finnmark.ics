@@ -70,10 +70,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10016@ukm-kalendere
-DTSTAMP:20261107T050755Z
+DTSTAMP:20261216T152812Z
 CREATED:20261107T050755Z
-LAST-MODIFIED:20261107T050755Z
-SEQUENCE:0
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:1
 DTSTART:20270206T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – Alta
 DESCRIPTION:Frist for å melde seg på bak scenen til Alta.\nPåmeldingsfri
@@ -86,9 +86,10 @@ DESCRIPTION:Frist for å melde seg på bak scenen til Alta.\nPåmeldingsfri
  len\n\nhttps://delta.ukm.no/ukmid/pamelding/5601-10016/\n\nKontaktpersoner
  \nAnn Helen Paulsen\nTelefon: 99338586\nE-post: annhelen.paulsen@alta.komm
  une.no\n\nEirik Aune Hansen\nTelefon: 41433390\nE-post: eirik.aune.hansen@
- alta.kommune.no\n\nPåmeldingsfrist – delta: 06.02.2027 kl. 23:59\nPåme
- ldingsfrist – bidra bak scenen: 06.02.2027 kl. 23:59\nArrangementsside: 
- https://www.ukm.no/arrangement/2027-alta-alta
+ alta.kommune.no\n\nMathilde Johnsen\nTelefon: 46696068\nE-post: johnsen.ma
+ thildeb@gmail.com\n\nPåmeldingsfrist – delta: 06.02.2027 kl. 23:59\nPå
+ meldingsfrist – bidra bak scenen: 06.02.2027 kl. 23:59\nArrangementsside
+ : https://www.ukm.no/arrangement/2027-alta-alta
 LOCATION:Alta Kultursal
 URL:https://www.ukm.no/arrangement/2027-alta-alta
 STATUS:CONFIRMED
@@ -97,10 +98,10 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10016@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10016@ukm-kalendere
-DTSTAMP:20261107T050755Z
+DTSTAMP:20261216T152812Z
 CREATED:20261107T050755Z
-LAST-MODIFIED:20261107T050755Z
-SEQUENCE:0
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:1
 DTSTART:20270220T110000Z
 DTEND:20270220T130000Z
 SUMMARY:Alta
@@ -112,10 +113,11 @@ DESCRIPTION:Alta\n\nlørdag 20. februar kl. 12:00 - 14:00\n\nAlta Kultursal
  ynlig JA :) MELD DEG PÅ! Vi sees i kultursalen\n\nhttps://delta.ukm.no/uk
  mid/pamelding/5601-10016/\n\nKontaktpersoner\nAnn Helen Paulsen\nTelefon: 
  99338586\nE-post: annhelen.paulsen@alta.kommune.no\n\nEirik Aune Hansen\nT
- elefon: 41433390\nE-post: eirik.aune.hansen@alta.kommune.no\n\nPåmeldings
- frist – delta: 06.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scen
- en: 06.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement
- /2027-alta-alta
+ elefon: 41433390\nE-post: eirik.aune.hansen@alta.kommune.no\n\nMathilde Jo
+ hnsen\nTelefon: 46696068\nE-post: johnsen.mathildeb@gmail.com\n\nPåmeldin
+ gsfrist – delta: 06.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak sc
+ enen: 06.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangeme
+ nt/2027-alta-alta
 LOCATION:Alta Kultursal
 URL:https://www.ukm.no/arrangement/2027-alta-alta
 STATUS:CONFIRMED

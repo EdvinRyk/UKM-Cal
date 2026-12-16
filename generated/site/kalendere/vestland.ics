@@ -914,6 +914,44 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10013@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10144@ukm-kalendere
+DTSTAMP:20261216T152812Z
+CREATED:20261216T152812Z
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:0
+DTSTART:20270301T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Bergen 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til Bergen 2027.\nPåmeld
+ ingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nBergen 2027\n\nfredag 12. 
+ mars kl. 12:00 - lørdag 13. mars kl. 22:00\n\nÅsane Kulturhus\n\nBergen\
+ n\nVelkommen til UKM i Bergen 2027!\nPåmeldingen er åpen om du vil være
+  med som ung arrangør eller opptre på scenen i Åsane Kulturhus den 13. 
+ mars.\nSom ung arrangør er du med å sette i stand festival for ungdommer
+  i Bergen og planleggingen begynner den 5. januar på Elvetun Ungdomshus k
+ lokken 17.00 og beveger seg rundt i Bergen på tirsdagene frem til selve f
+ estivaldagen.\n\nVil du opptre på UKM? På UKM kan du opptre med det mest
+ e\, dans\, musikk\, litteratur og poesi\, teater\, kunst osv. Påmeldingen
+  er åpen frem til 5. mars.\n\n13. mars blir det mat og samvær for alle d
+ eltakere før forestillingene med hyggelige aktiviteter og det er helt gra
+ tis å delta. Programmet til dagene kommer fortløpende og alle får infor
+ masjon om oppmøtetid når det nærmer seg.\nLydprøver og kunstutstilling
+  blir satt opp den 12. mars.\n\nDet oppfordres til at du som påmeldt er t
+ ilstede under hele arrangementet lørdag 7.mars og støtter andre ungdomme
+ r ved å se på forestillingene.\n\nEr du ikke påmeldt\, men ønsker å v
+ ære publikum så er du hjertelig velkommen til det. Dørene åpner for pu
+ blikum klokken 13.45. Gratis inngang!\n\nhttps://delta.ukm.no/ukmid/pameld
+ ing/4601-10144/\n\nKontaktpersoner\nRakel Anna Kristjansdottir\nTelefon: 4
+ 5026058\nE-post: Rakel.Kristjansdottir@bergen.kommune.no\n\nPåmeldingsfri
+ st – delta: 05.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen:
+  01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/20
+ 27-bergen-ukmbergen2027
+LOCATION:Åsane Kulturhus\, Bergen
+URL:https://www.ukm.no/arrangement/2027-bergen-ukmbergen2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10144@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-10013@ukm-kalendere
 DTSTAMP:20261120T052112Z
 CREATED:20261120T052112Z
@@ -1016,6 +1054,42 @@ DESCRIPTION:UKM Bremanger 2027\n\nsøndag 7. mars kl. 16:00 - 21:00\n\nDavi
  ukmbremanger
 LOCATION:Davik oppvekst Davik skule\, Bremanger
 URL:https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10144@ukm-kalendere
+DTSTAMP:20261216T152812Z
+CREATED:20261216T152812Z
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:0
+DTSTART:20270312T110000Z
+DTEND:20270313T210000Z
+SUMMARY:Bergen 2027
+DESCRIPTION:Bergen 2027\n\nfredag 12. mars kl. 12:00 - lørdag 13. mars kl.
+  22:00\n\nÅsane Kulturhus\n\nBergen\n\nVelkommen til UKM i Bergen 2027!\n
+ Påmeldingen er åpen om du vil være med som ung arrangør eller opptre p
+ å scenen i Åsane Kulturhus den 13. mars.\nSom ung arrangør er du med å
+  sette i stand festival for ungdommer i Bergen og planleggingen begynner d
+ en 5. januar på Elvetun Ungdomshus klokken 17.00 og beveger seg rundt i B
+ ergen på tirsdagene frem til selve festivaldagen.\n\nVil du opptre på UK
+ M? På UKM kan du opptre med det meste\, dans\, musikk\, litteratur og poe
+ si\, teater\, kunst osv. Påmeldingen er åpen frem til 5. mars.\n\n13. ma
+ rs blir det mat og samvær for alle deltakere før forestillingene med hyg
+ gelige aktiviteter og det er helt gratis å delta. Programmet til dagene k
+ ommer fortløpende og alle får informasjon om oppmøtetid når det nærme
+ r seg.\nLydprøver og kunstutstilling blir satt opp den 12. mars.\n\nDet o
+ ppfordres til at du som påmeldt er tilstede under hele arrangementet lør
+ dag 7.mars og støtter andre ungdommer ved å se på forestillingene.\n\nE
+ r du ikke påmeldt\, men ønsker å være publikum så er du hjertelig vel
+ kommen til det. Dørene åpner for publikum klokken 13.45. Gratis inngang!
+ \n\nhttps://delta.ukm.no/ukmid/pamelding/4601-10144/\n\nKontaktpersoner\nR
+ akel Anna Kristjansdottir\nTelefon: 45026058\nE-post: Rakel.Kristjansdotti
+ r@bergen.kommune.no\n\nPåmeldingsfrist – delta: 05.03.2027 kl. 23:59\nP
+ åmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementssi
+ de: https://www.ukm.no/arrangement/2027-bergen-ukmbergen2027
+LOCATION:Åsane Kulturhus\, Bergen
+URL:https://www.ukm.no/arrangement/2027-bergen-ukmbergen2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

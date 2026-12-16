@@ -353,6 +353,36 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10007@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10141@ukm-kalendere
+DTSTAMP:20261216T152812Z
+CREATED:20261216T152812Z
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Rælingen 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Rælingen 2027.\n
+ Påmeldingsfrist: 15.02.2027 kl. 23:59 (norsk tid).\n\nUKM Rælingen 2027\
+ n\nlørdag 6. mars kl. 16:00 - 18:00\n\nRavinen\n\nRælingen\n\nSceneshow 
+ og kunstutstilling. Man kan delta med alle slags kulturuttrykk. Max to num
+ mer på max 10 min på scenen\, eller max fem innslag på utstillingen.\n\
+ nAlle deltakere er invitert til felles mat på Ravinen ungdomsklubb kl 15.
+ 00.\nDet vil bli lyd- og scene-prøver tidligere på dagen.\n\nUKM Ræling
+ en 2027: https://sys.ukm.no/2027-ralingen-ukmralingen2027/files/2026/12/IM
+ G_3115-1200x900.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3224-10141/\n\
+ nKontaktpersoner\nMarita Stortjønnli-Solvang\nTelefon: 45879034\nE-post: 
+ marita.stortjonnli-solvang@ralingen.kommune.no\n\nTerje Løkås\nTelefon: 
+ 45213220\nE-post: terje.lokas@ralingen.kommune.no\n\nØystein Molander\nTe
+ lefon: 92431402\nE-post: oystein.molander@ralingen.kommune.no\n\nPåmeldin
+ gsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak sc
+ enen: 15.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangeme
+ nt/2027-ralingen-ukmralingen2027
+LOCATION:Ravinen\, Rælingen
+URL:https://www.ukm.no/arrangement/2027-ralingen-ukmralingen2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10141@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10011@ukm-kalendere
 DTSTAMP:20261106T051654Z
 CREATED:20261105T051723Z
@@ -637,6 +667,34 @@ DESCRIPTION:Hurdal\n\nlørdag 6. mars kl. 16:00 - 22:00\n\nØstsidevegen 11
  59\nArrangementsside: https://www.ukm.no/arrangement/2027-hurdal-hurdal
 LOCATION:Østsidevegen 11\, Hurdal
 URL:https://www.ukm.no/arrangement/2027-hurdal-hurdal
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10141@ukm-kalendere
+DTSTAMP:20261216T152812Z
+CREATED:20261216T152812Z
+LAST-MODIFIED:20261216T152812Z
+SEQUENCE:0
+DTSTART:20270306T150000Z
+DTEND:20270306T170000Z
+SUMMARY:UKM Rælingen 2027
+DESCRIPTION:UKM Rælingen 2027\n\nlørdag 6. mars kl. 16:00 - 18:00\n\nRavi
+ nen\n\nRælingen\n\nSceneshow og kunstutstilling. Man kan delta med alle s
+ lags kulturuttrykk. Max to nummer på max 10 min på scenen\, eller max fe
+ m innslag på utstillingen.\n\nAlle deltakere er invitert til felles mat p
+ å Ravinen ungdomsklubb kl 15.00.\nDet vil bli lyd- og scene-prøver tidli
+ gere på dagen.\n\nUKM Rælingen 2027: https://sys.ukm.no/2027-ralingen-uk
+ mralingen2027/files/2026/12/IMG_3115-1200x900.jpg\n\nhttps://delta.ukm.no/
+ ukmid/pamelding/3224-10141/\n\nKontaktpersoner\nMarita Stortjønnli-Solvan
+ g\nTelefon: 45879034\nE-post: marita.stortjonnli-solvang@ralingen.kommune.
+ no\n\nTerje Løkås\nTelefon: 45213220\nE-post: terje.lokas@ralingen.kommu
+ ne.no\n\nØystein Molander\nTelefon: 92431402\nE-post: oystein.molander@ra
+ lingen.kommune.no\n\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPå
+ meldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsside
+ : https://www.ukm.no/arrangement/2027-ralingen-ukmralingen2027
+LOCATION:Ravinen\, Rælingen
+URL:https://www.ukm.no/arrangement/2027-ralingen-ukmralingen2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
