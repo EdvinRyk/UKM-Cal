@@ -1,7 +1,7 @@
 {
   "antall_arrangementer": 190,
-  "antall_deltakernavn_i_innslag": 238,
-  "antall_innslag": 659,
+  "antall_deltakernavn_i_innslag": 241,
+  "antall_innslag": 667,
   "arrangementer": [
     {
       "antall_innslag": 1,
@@ -169,10 +169,17 @@
       "navn": "Foto Workshop med Petter Wikøren"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "9988",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-kongsberg-workshopistreaming",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "263188",
+          "navn": "Person innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9988",
       "navn": "Lær å streame – fra scratch!"
     },
@@ -563,7 +570,7 @@
       "navn": "UKM-festivalen i Vestfold"
     },
     {
-      "antall_innslag": 33,
+      "antall_innslag": 35,
       "arrangement_id": "9977",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-aure-smola-ukmaureogsmola2027",
       "innslag": [
@@ -611,6 +618,15 @@
           ],
           "id": "262569",
           "navn": "Dead Lizards"
+        },
+        {
+          "beskrivelse": "To gutar som spelar og syng i lag.",
+          "deltakernavn": [
+            "Martin Budeng-Karlsvik",
+            "Vinjar Krutvik"
+          ],
+          "id": "263195",
+          "navn": "Den harmoniske duo"
         },
         {
           "beskrivelse": "Har sunget i flere år",
@@ -681,6 +697,14 @@
           ],
           "id": "262889",
           "navn": "Farge og liv"
+        },
+        {
+          "beskrivelse": "Jeg er en ung fotograf på en alder av 16 år. Jeg er en blid type, og tar hobbyen seriøst",
+          "deltakernavn": [
+            "Martin Budeng-Karlsvik"
+          ],
+          "id": "263196",
+          "navn": "FotoMartin"
         },
         {
           "beskrivelse": "Jeg liker å male, og maler ofte hjemme. Jeg har hatt mange store prosjekt som har blitt gjennomført.",
@@ -1818,7 +1842,7 @@
       "navn": "UKM Stjørdal 2027 // Stjørdal kirke"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 1,
       "arrangement_id": "9940",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gjesdal-ha-kleppukmjaren2027",
       "innslag": [
@@ -1827,12 +1851,6 @@
           "deltakernavn": [],
           "id": "262824",
           "navn": "Musikk innslag"
-        },
-        {
-          "beskrivelse": "Galen kar med lett funksjonshemming",
-          "deltakernavn": [],
-          "id": "262924",
-          "navn": "Utstilling innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9940",
@@ -1926,10 +1944,23 @@
       "navn": "Sør-Varanger"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 2,
       "arrangement_id": "10110",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-rauma-ukmrauma2027",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Jeg er en gutt på 16 år som liker å prate å er ikke redd for å gjøre feil å elsker å snakke med folk har vært tiligere med på fylkes",
+          "deltakernavn": [],
+          "id": "263189",
+          "navn": "Konferansier innslag"
+        },
+        {
+          "beskrivelse": "Jeg har ledet oppvarming på rosa sløyfe dagen, jeg sliter ikke med å stå foran folk, Sliter heller ikke med å snakke med folk.",
+          "deltakernavn": [],
+          "id": "263190",
+          "navn": "Konferansier innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10110",
       "navn": "Rauma 2027"
     },
@@ -2413,7 +2444,7 @@
       "navn": "Kvam 2027"
     },
     {
-      "antall_innslag": 17,
+      "antall_innslag": 18,
       "arrangement_id": "9911",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gausdal-oyer-oyer",
       "innslag": [
@@ -2517,6 +2548,12 @@
           "beskrivelse": "Vi er et ganske ferskt band med forskjellig erfaring innenfor musikk, med punk som felles musikksmak.",
           "deltakernavn": [],
           "id": "263153",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Veldig flink og snill",
+          "deltakernavn": [],
+          "id": "263201",
           "navn": "Musikk innslag"
         }
       ],
@@ -2868,7 +2905,7 @@
       "navn": "UKM Grong"
     },
     {
-      "antall_innslag": 4,
+      "antall_innslag": 5,
       "arrangement_id": "9919",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-nittedal-ukmnittedal2027",
       "innslag": [
@@ -2889,6 +2926,14 @@
           "navn": "Lykke"
         },
         {
+          "beskrivelse": "Jeg har erfaring med å stå på en scene, fordi jeg tidligere har gått på dans. Jeg var med på UKM som konferansier i fjor. Jeg husker at jeg synes det var veldig gøy å stå på scenen, og jeg vil gjerne få oppleve det igjen.",
+          "deltakernavn": [
+            "Mie Grønstad"
+          ],
+          "id": "263191",
+          "navn": "Mie Grønstad"
+        },
+        {
           "beskrivelse": "Jeg synger alene på scenen. Jeg var også med i fjord og koste meg maks!",
           "deltakernavn": [
             "Sofia Villa-Solgaard"
@@ -2907,6 +2952,14 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9919",
       "navn": "UKM Nittedal 2027"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10135",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10135",
+      "navn": "Solør 2027"
     },
     {
       "antall_innslag": 6,
@@ -2977,15 +3030,7 @@
       "navn": "Midtre Gauldal"
     },
     {
-      "antall_innslag": 0,
-      "arrangement_id": "10135",
-      "arrangement_url": "https://www.ukm.no/arrangement/2027-hamaroy-ukmhamaroy-nkahbmer2027",
-      "innslag": [],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10135",
-      "navn": "UKM Hamarøy - NKÆ Hábmer 2027"
-    },
-    {
-      "antall_innslag": 7,
+      "antall_innslag": 8,
       "arrangement_id": "9815",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerike",
       "innslag": [
@@ -3029,6 +3074,12 @@
           "beskrivelse": "Hyglig og livlig person som er vært og henge rundt",
           "deltakernavn": [],
           "id": "262426",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Vi er to punke ferries som bør I Buskerud kommune, som elsker drikke urge og mountain dew",
+          "deltakernavn": [],
+          "id": "263193",
           "navn": "Musikk innslag"
         }
       ],
@@ -3586,7 +3637,7 @@
       "navn": "Lokalfestival i Eidsvoll 2027"
     },
     {
-      "antall_innslag": 18,
+      "antall_innslag": 19,
       "arrangement_id": "9969",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sunnfjord-lokalmonstringsunnfjord2027",
       "innslag": [
@@ -3690,6 +3741,12 @@
           "beskrivelse": "Vi er to søte, talentfulle og morosame jenter som likar å drive med musikk. Madelen har aldri opptredd på scene før, men vi likar å spele og synge ilag.",
           "deltakernavn": [],
           "id": "262630",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Eg er ei musikk aktiv jente som likar å synge og skrive songar og spele instrument.",
+          "deltakernavn": [],
+          "id": "263200",
           "navn": "Musikk innslag"
         },
         {
@@ -4340,7 +4397,7 @@
       "navn": "UKM BAMBLE JUNIOR"
     },
     {
-      "antall_innslag": 23,
+      "antall_innslag": 24,
       "arrangement_id": "9910",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante",
       "innslag": [
@@ -4378,6 +4435,12 @@
           "beskrivelse": "Vi er Starlit – en vennegjeng født i 2014 som har kjent hverandre ganske lenge! Selv om vi kommer fra forskjellige land og har ulike hobbyer, elsker vi alle å danse og vi ser veldig opp til mange K-pop-grupper. I mai begynte hele gjengen vår å komme hit til ISAK sammen, og nå gleder vi oss skikkelig til å vise hva vi har øvd på!",
           "deltakernavn": [],
           "id": "262780",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Vi er to personer med helt forskjellige dansestiler som finner en felles lidenskap gjennom kpop",
+          "deltakernavn": [],
+          "id": "263202",
           "navn": "Dans innslag"
         },
         {
@@ -4617,7 +4680,7 @@
       "navn": "UKM Lier 2027"
     },
     {
-      "antall_innslag": 9,
+      "antall_innslag": 8,
       "arrangement_id": "10008",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-porsgrunn-skien-ukmporsgrunnogskien",
       "innslag": [
@@ -4632,12 +4695,6 @@
           "deltakernavn": [],
           "id": "262328",
           "navn": "Cosplay innslag"
-        },
-        {
-          "beskrivelse": "Jeg, Mathilde har drevet med dans i 7 år. Jeg går også på teater. Embla har drevet med det i 4 år. Hun går også på turn og sang og vi elsker å stå på scenen. Vi driver med jazz og moderne dans i dette innslaget.",
-          "deltakernavn": [],
-          "id": "263191",
-          "navn": "Dans innslag"
         },
         {
           "beskrivelse": "Jeg er en person som snakker mye. Jeg syntes det er veldig gøy å stå på scenen. Det å kunne lage ett show, hvor vi alle har det gøy. Og det å samarbeide med å lage ett bra show, kunne bli bedre kjent med andre.\nJeg ønsker å prøve meg igjen som konferansier på Ukm, i fjor kom jeg meg til Fylkesfestivalen i Telemark, men denne gangen har jeg som mål å komme til fylkesfestivalen.\nJeg har veldig lyst å være konferansier igjen i 2027 fordi jeg koste meg så mye med det. Jeg håper virkelig jeg kan få muligheten til det igjen :)",
@@ -4733,19 +4790,10 @@
       "navn": "UKM Gudbrandsdalen"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 0,
       "arrangement_id": "10119",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundogevenes",
-      "innslag": [
-        {
-          "beskrivelse": "Dette er mitt 3 år som ung arrangør på UKM. Vært på media å flerkameraproduksjon de to årene å vil gjerne fortsette med flerkameraproduksjon",
-          "deltakernavn": [
-            "Mina H. Nyborg"
-          ],
-          "id": "263196",
-          "navn": "Mina H. Nyborg"
-        }
-      ],
+      "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10119",
       "navn": "Tjeldsund og Evenes"
     },
@@ -5141,7 +5189,7 @@
       "navn": "Grünerløkka"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10081",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-farsund-farsund2027",
       "innslag": [
@@ -5149,6 +5197,12 @@
           "beskrivelse": "Jeg er veldig glad I å danse, har altid likt å danse helt siden barndommen. Jeg liker å lage mine egne dans og ha mye bevegelser i det. Jeg liker hip-hop og sånt showdance og mye forskjellig egentlig 😊 Jeg liker å vise frem det jeg liker og som jeg føler jeg er god i😁 jeg har vært med på cat walk på skolen alle 3 årene på ungdomsskolen og jeg skal synge på balle. Jeg er veldig venlig og er veldig sosial, kan snakke for mye og alle sier jeg har for mye energi, som jeg kanskje har. Håper dere liker det jeg kommer til å fremføre.",
           "deltakernavn": [],
           "id": "263124",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Vi er tre engasjerte jenter som har danset i kulturskolen ganske lenge. Vi elsker å danse og har lagd denne dansen helt selv.",
+          "deltakernavn": [],
+          "id": "263192",
           "navn": "Dans innslag"
         }
       ],
@@ -5989,5 +6043,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-14T21:06:14.129424+00:00"
+  "oppdatert": "2026-12-16T00:29:42.322981+00:00"
 }

@@ -116,28 +116,20 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10131@ukm-kalendere
-DTSTAMP:20261214T210614Z
+DTSTAMP:20261216T002942Z
 CREATED:20261214T210614Z
-LAST-MODIFIED:20261214T210614Z
-SEQUENCE:0
-DTSTART:20261221T130000Z
-DTEND:20261221T170000Z
+LAST-MODIFIED:20261216T002942Z
+SEQUENCE:1
+DTSTART:20261221T170000Z
+DTEND:20261221T210000Z
 SUMMARY:Workshop i vinyltrykk
-DESCRIPTION:Workshop i vinyltrykk\n\nmandag 21. desember kl. 14:00 - 18:00\
- n\nLevanger Ungdomshus\n\nLevanger\n\nLag din egen T-skjorte med ditt eget
-  design. Du bestemmer motivet\, og vi hjelper deg med å få det på T-skj
- orta.\n\nVi har alt du trenger. Du trenger ingen erfaring.\n\nBegrenset me
- d plasser – meld deg på!\n\nLenke til påmelding:\nhttps://levanger.fri
- skus.com/events/7efa27f8-fa2c-4d5e-9f2a-02bcd6caa625\n\nWorkshop i vinyltr
- ykk: https://sys.ukm.no/2026-levanger-workshopivinyltrykk/files/2026/12/UK
- M-verksted-med-avantgardistisk-T-skjorteprint-1800x600.png\n\nKontaktperso
- ner\nHåvard Ness\nTelefon: 90033683\nE-post: haanes@levanger.kommune.no\n
- \nMarius Eide Stjern\nTelefon: 47864662\nE-post: marius.stjern@levanger.ko
- mmune.no\n\nArrangementsbilde: https://sys.ukm.no/2026-levanger-workshopiv
- inyltrykk/files/2026/12/UKM-verksted-med-avantgardistisk-T-skjorteprint-12
- 00x400.png\nArrangementsside: https://www.ukm.no/arrangement/2026-levanger
- -workshopivinyltrykk
-LOCATION:Levanger Ungdomshus
+DESCRIPTION:Workshop i vinyltrykk\n\nmandag 21. desember kl. 18:00 - 22:00\
+ n\nLevanger\n\nhttps://delta.ukm.no/ukmid/pamelding/5037-10131/\n\nKontakt
+ personer\nHåvard Ness\nTelefon: 90033683\nE-post: haanes@levanger.kommune
+ .no\n\nMarius Eide Stjern\nTelefon: 47864662\nE-post: marius.stjern@levang
+ er.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2026-lev
+ anger-workshopivinyltrykk
+LOCATION:\, Levanger
 URL:https://www.ukm.no/arrangement/2026-levanger-workshopivinyltrykk
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

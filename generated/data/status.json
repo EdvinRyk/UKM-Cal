@@ -6,10 +6,10 @@
     "akershus": 31,
     "buskerud": 31,
     "finnmark": 10,
-    "innlandet": 24,
+    "innlandet": 25,
     "moreogromsdal": 16,
     "nasjonalt": 2,
-    "nordland": 18,
+    "nordland": 16,
     "oslo": 28,
     "ostfold": 18,
     "rogaland": 27,
@@ -27,7 +27,7 @@
     "innlandet": 11,
     "moreogromsdal": 8,
     "nasjonalt": 1,
-    "nordland": 8,
+    "nordland": 7,
     "oslo": 12,
     "ostfold": 9,
     "rogaland": 13,
@@ -37,10 +37,10 @@
     "vestfold": 0,
     "vestland": 15
   },
-  "deadline_count": 162,
-  "entry_count": 352,
+  "deadline_count": 161,
+  "entry_count": 351,
   "event_count": 190,
-  "last_success": "2026-12-14T21:06:14.129424+00:00",
+  "last_success": "2026-12-16T00:29:42.322981+00:00",
   "sources": {
     "checked_detail_pages": 192,
     "search": {
@@ -63,10 +63,22 @@
         "reason": "Arrangement 10111 slutter før det starter"
       },
       {
+        "id": 10138,
+        "reason": "UKM markerer fylket som fake"
+      },
+      {
+        "id": 10136,
+        "reason": "UKM markerer fylket som fake"
+      },
+      {
+        "id": 10139,
+        "reason": "UKM markerer fylket som fake"
+      },
+      {
         "id": 10108,
         "reason": "Arrangement 10108 slutter før det starter"
       }
     ],
-    "upcoming_api_count": 194
+    "upcoming_api_count": 197
   }
 }
