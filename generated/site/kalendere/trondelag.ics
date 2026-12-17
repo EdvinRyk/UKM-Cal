@@ -44,22 +44,21 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9706@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9917@ukm-kalendere
-DTSTAMP:20261216T152812Z
+DTSTAMP:20261217T110228Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261216T152812Z
-SEQUENCE:3
+LAST-MODIFIED:20261217T110228Z
+SEQUENCE:4
 DTSTART:20261216T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – Torsdagsscenen 17. desember 2026
 DESCRIPTION:Frist for å melde seg på bak scenen til Torsdagsscenen 17. de
  sember 2026.\nPåmeldingsfrist: 16.12.2026 kl. 23:59 (norsk tid).\n\nTorsd
  agsscenen 17. desember 2026\n\ntorsdag 17. desember kl. 18:30 - 20:00\n\nM
- elhus\n\nhttps://delta.ukm.no/ukmid/pamelding/5028-9917/\n\nKontaktpersone
- r\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jeanette.Paulsen@melhus.ko
- mmune.no\n\nPatryk Henryk Polanski\nTelefon: 96839575\nE-post: patryk.henr
- yk.polanski@melhus.kommune.no\n\nPåmeldingsfrist – delta: 16.12.2026 kl
- . 23:59\nPåmeldingsfrist – bidra bak scenen: 16.12.2026 kl. 23:59\nArra
- ngementsside: https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17d
- esember2026
+ elhus\n\nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jea
+ nette.Paulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\nTelefon: 968395
+ 75\nE-post: patryk.henryk.polanski@melhus.kommune.no\n\nPåmeldingsfrist 
+ – delta: 16.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 16
+ .12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-
+ melhus-torsdagsscenen17desember2026
 LOCATION:\, Melhus
 URL:https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17desember2026
 STATUS:CONFIRMED
@@ -68,21 +67,20 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9917@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9917@ukm-kalendere
-DTSTAMP:20261216T152812Z
+DTSTAMP:20261217T110228Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261216T152812Z
-SEQUENCE:4
+LAST-MODIFIED:20261217T110228Z
+SEQUENCE:5
 DTSTART:20261217T173000Z
 DTEND:20261217T190000Z
 SUMMARY:Torsdagsscenen 17. desember 2026
 DESCRIPTION:Torsdagsscenen 17. desember 2026\n\ntorsdag 17. desember kl. 18
- :30 - 20:00\n\nMelhus\n\nhttps://delta.ukm.no/ukmid/pamelding/5028-9917/\n
- \nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jeanette.P
- aulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\nTelefon: 96839575\nE-p
- ost: patryk.henryk.polanski@melhus.kommune.no\n\nPåmeldingsfrist – delt
- a: 16.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 16.12.2026
-  kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-melhus-t
- orsdagsscenen17desember2026
+ :30 - 20:00\n\nMelhus\n\nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975
+ 591\nE-post: Jeanette.Paulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\
+ nTelefon: 96839575\nE-post: patryk.henryk.polanski@melhus.kommune.no\n\nP
+ åmeldingsfrist – delta: 16.12.2026 kl. 23:59\nPåmeldingsfrist – bidr
+ a bak scenen: 16.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/a
+ rrangement/2026-melhus-torsdagsscenen17desember2026
 LOCATION:\, Melhus
 URL:https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17desember2026
 STATUS:CONFIRMED

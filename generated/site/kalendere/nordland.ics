@@ -147,6 +147,48 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10146@ukm-kalendere
+DTSTAMP:20261217T110228Z
+CREATED:20261217T110228Z
+LAST-MODIFIED:20261217T110228Z
+SEQUENCE:0
+DTSTART:20270215T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Vesterålen - Kulturfabrikken S
+ ortland
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Vesterålen - Kul
+ turfabrikken Sortland.\nPåmeldingsfrist: 15.02.2027 kl. 23:59 (norsk tid)
+ .\n\nUKM Vesterålen - Kulturfabrikken Sortland\n\nlørdag 27. februar kl.
+  18:00 - 20:00\n\nKulturfabrikken Sortland\n\nSortland\n\nOgså i 2027 bli
+ r det UKM i Vesterålen!\n\nHva er UKM? Ung Kultur Møtes - tidligere Ungd
+ ommens Kulturmønstring er en nasjonal kulturfestival for unge. På UKM ka
+ n ungdom mellom 13 og 20 år vise fram og utvikle sin kreativitet.\n\nPå 
+ UKM finner du dans\, sang\, musikk\, gaming\, stand-up\, kunst og mange an
+ dre sceneuttrykk. Alt arrangert av og for ungdommer.\n\nI år blir det 2 U
+ KM-mønstringer i Vesterålen - 1 på Kulturfabrikken Sortland og 1 på Hu
+ rtigrutens hus på Stokmarknes. Du kan selv velge hvilken av de to du har 
+ lyst å delta på.\n\nPå UKM (Ung Kultur Møtes) samler ungdom seg for å
+  arrangere en storslått forestilling hvor ungdom står på scenen og arbe
+ ider i kulissene. Ta kontakt med oss om du vil være med på UKM. Du treng
+ er ikke stå på scenen\, vi har også stort behov for arrangørcrew: Vi t
+ renger alt fra teknisk crew til plakatopphengere\, snapchat-eksperter\, fo
+ tografer\, taco-kokker og altmuligmenn – ingen forkunnskaper er nødvend
+ ig! Det er selvsagt gratis å delta!\n\nArrangør Hadsel: Hadsel ungdomsr
+ åd\nArrangør Sortland: Ungdomsfabrikken Sortland\n\nhttps://delta.ukm.no
+ /ukmid/pamelding/1870-10146/\n\nKontaktpersoner\nRuben Berthelsen Nilsen\n
+ Telefon: 41459467\nE-post: rubennilsen28@gmail.com\n\nØystein Bjørstad L
+ indbeck\nTelefon: 41665650\nE-post: Oystein.Bjorstad.Lindbeck@kulturfabrik
+ kensortland.no\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåmel
+ dingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsside: h
+ ttps://www.ukm.no/arrangement/2027-sortland-ukmvesteralen-kulturfabrikkens
+ ortland
+LOCATION:Kulturfabrikken Sortland
+URL:https://www.ukm.no/arrangement/2027-sortland-ukmvesteralen-kulturfabrik
+ kensortland
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10146@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9939@ukm-kalendere
 DTSTAMP:20261025T121149Z
 CREATED:20261025T121149Z
@@ -170,6 +212,29 @@ URL:https://www.ukm.no/arrangement/2027-fauske-fauske
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9939@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10147@ukm-kalendere
+DTSTAMP:20261217T110228Z
+CREATED:20261217T110228Z
+LAST-MODIFIED:20261217T110228Z
+SEQUENCE:0
+DTSTART:20270219T140000Z
+DTEND:20270219T163000Z
+SUMMARY:Vågan
+DESCRIPTION:Vågan\n\nfredag 19. februar kl. 15:00 - 17:30\n\nVåganhallen\
+ n\nKom å bli med på Juleverksted på klubben. Vi setter på julemusikk o
+ g det vil bli mulighet for å pynte pepperkaker\, lage julekort\, perle og
+  kanskje noe annet spennende du kan lage.\nHaller er også oppe for de som
+  ønsker å bevege seg.\n\nHåper vi sees\n\nVågan: https://sys.ukm.no/20
+ 27-vagan-vagan/files/2026/12/UKM-jul-2026-2.png\n\nhttps://delta.ukm.no/uk
+ mid/pamelding/1865-10147/\n\nKontaktpersoner\nAnette Rosenvinge\nTelefon: 
+ 91360417\nE-post: anette.rosenvinge@vagan.kommune.no\n\nArrangementsside: 
+ https://www.ukm.no/arrangement/2027-vagan-vagan
+LOCATION:Våganhallen
+URL:https://www.ukm.no/arrangement/2027-vagan-vagan
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10134@ukm-kalendere
@@ -230,6 +295,45 @@ URL:https://www.ukm.no/arrangement/2027-rana-ukmmoirana2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9954@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10146@ukm-kalendere
+DTSTAMP:20261217T110228Z
+CREATED:20261217T110228Z
+LAST-MODIFIED:20261217T110228Z
+SEQUENCE:0
+DTSTART:20270227T170000Z
+DTEND:20270227T190000Z
+SUMMARY:UKM Vesterålen - Kulturfabrikken Sortland
+DESCRIPTION:UKM Vesterålen - Kulturfabrikken Sortland\n\nlørdag 27. febru
+ ar kl. 18:00 - 20:00\n\nKulturfabrikken Sortland\n\nSortland\n\nOgså i 20
+ 27 blir det UKM i Vesterålen!\n\nHva er UKM? Ung Kultur Møtes - tidliger
+ e Ungdommens Kulturmønstring er en nasjonal kulturfestival for unge. På 
+ UKM kan ungdom mellom 13 og 20 år vise fram og utvikle sin kreativitet.\n
+ \nPå UKM finner du dans\, sang\, musikk\, gaming\, stand-up\, kunst og ma
+ nge andre sceneuttrykk. Alt arrangert av og for ungdommer.\n\nI år blir d
+ et 2 UKM-mønstringer i Vesterålen - 1 på Kulturfabrikken Sortland og 1 
+ på Hurtigrutens hus på Stokmarknes. Du kan selv velge hvilken av de to d
+ u har lyst å delta på.\n\nPå UKM (Ung Kultur Møtes) samler ungdom seg 
+ for å arrangere en storslått forestilling hvor ungdom står på scenen o
+ g arbeider i kulissene. Ta kontakt med oss om du vil være med på UKM. Du
+  trenger ikke stå på scenen\, vi har også stort behov for arrangørcrew
+ : Vi trenger alt fra teknisk crew til plakatopphengere\, snapchat-eksperte
+ r\, fotografer\, taco-kokker og altmuligmenn – ingen forkunnskaper er n
+ ødvendig! Det er selvsagt gratis å delta!\n\nArrangør Hadsel: Hadsel un
+ gdomsråd\nArrangør Sortland: Ungdomsfabrikken Sortland\n\nhttps://delta.
+ ukm.no/ukmid/pamelding/1870-10146/\n\nKontaktpersoner\nRuben Berthelsen Ni
+ lsen\nTelefon: 41459467\nE-post: rubennilsen28@gmail.com\n\nØystein Bjør
+ stad Lindbeck\nTelefon: 41665650\nE-post: Oystein.Bjorstad.Lindbeck@kultur
+ fabrikkensortland.no\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\n
+ Påmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementss
+ ide: https://www.ukm.no/arrangement/2027-sortland-ukmvesteralen-kulturfabr
+ ikkensortland
+LOCATION:Kulturfabrikken Sortland
+URL:https://www.ukm.no/arrangement/2027-sortland-ukmvesteralen-kulturfabrik
+ kensortland
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9954@ukm-kalendere

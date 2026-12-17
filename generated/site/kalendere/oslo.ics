@@ -78,10 +78,10 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9951@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10055@ukm-kalendere
-DTSTAMP:20261213T224627Z
+DTSTAMP:20261217T110228Z
 CREATED:20261120T052112Z
-LAST-MODIFIED:20261213T224627Z
-SEQUENCE:2
+LAST-MODIFIED:20261217T110228Z
+SEQUENCE:3
 DTSTART:20270129T170000Z
 DTEND:20270129T190000Z
 SUMMARY:Workshop i hennamaling på Holmlia Kulturhavn
@@ -90,16 +90,19 @@ DESCRIPTION:Workshop i hennamaling på Holmlia Kulturhavn\n\nfredag 29. jan
  viterer til en kreativ og hyggelig henna-workshop for ungdom mellom 13 og 
  20 år! Her får du muligheten til å utforske kunsten bak hennamaling\, p
  røve ulike mønstre og uttrykke din egen kreativitet. Ingen forkunnskaper
-  trengs – bare møt opp og bli med!\nHelt gratis å delta!\nVelkommen!\n
- \nWorkshop i hennamaling på Holmlia Kulturhavn: https://sys.ukm.no/2027-s
- ondrenordstrand-kunstkulturverkstedpaholmliakulturhavn/files/2026/12/Tript
- ych-of-Elegant-Henna-Designs-1200x675.png\n\nhttps://delta.ukm.no/ukmid/pa
- melding/309-10055/\n\nKontaktpersoner\nEspransa Abou Zeid\nProsjektleder f
- or UKM på Holmlia Kulturhavn\nTelefon: 46352221\nE-post: espransa@holmlia
- kulturhavn.no\n\nEinar Eidsvåg\nProsjektleder på Holmlia Kulturhavn\nTel
- efon: 40232497\nE-post: einar@holmliakulturhavn.no\n\nPåmeldingsfrist –
-  delta: 08.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrange
- ment/2027-sondrenordstrand-kunstkulturverkstedpaholmliakulturhavn
+  trengs – bare møt opp og bli med!\nAlle som deltar på verkstedene vil
+  også få mulighet til å melde seg på hovedarrangementet UKM-festivalen
+  i Søndre Nordstrand\, som arrangeres på Holmlia Kulturhavn søndag 14. 
+ mars 2027.\nHelt gratis å delta!\nVelkommen!\n\nWorkshop i hennamaling p
+ å Holmlia Kulturhavn: https://sys.ukm.no/2027-sondrenordstrand-kunstkultu
+ rverkstedpaholmliakulturhavn/files/2026/12/Triptych-of-Elegant-Henna-Desig
+ ns-1200x675.png\n\nhttps://delta.ukm.no/ukmid/pamelding/309-10055/\n\nKont
+ aktpersoner\nEspransa Abou Zeid\nProsjektleder for UKM på Holmlia Kulturh
+ avn\nTelefon: 46352221\nE-post: espransa@holmliakulturhavn.no\n\nEinar Eid
+ svåg\nProsjektleder på Holmlia Kulturhavn\nTelefon: 40232497\nE-post: ei
+ nar@holmliakulturhavn.no\n\nPåmeldingsfrist – delta: 08.01.2027 kl. 23:
+ 59\nArrangementsside: https://www.ukm.no/arrangement/2027-sondrenordstrand
+ -kunstkulturverkstedpaholmliakulturhavn
 LOCATION:Holmlia Kulturhavn\, Søndre Nordstrand
 URL:https://www.ukm.no/arrangement/2027-sondrenordstrand-kunstkulturverkste
  dpaholmliakulturhavn
@@ -108,28 +111,33 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10061@ukm-kalendere
-DTSTAMP:20261216T002942Z
+DTSTAMP:20261217T110228Z
 CREATED:20261121T051351Z
-LAST-MODIFIED:20261216T002942Z
-SEQUENCE:1
+LAST-MODIFIED:20261217T110228Z
+SEQUENCE:2
 DTSTART:20270205T170000Z
 DTEND:20270205T190000Z
-SUMMARY:Kunst & kulturverksted på Holmlia Kulturhavn
-DESCRIPTION:Kunst & kulturverksted på Holmlia Kulturhavn\n\nfredag 5. febr
- uar kl. 18:00 - 20:00\n\nSøndre Nordstrand\n\nHolmlia Kulturhavn arranger
- er to verksted innenfor kunst og kultur for ungdom i alderen 13 - 20 år. 
- Verkstedene holdes i løpet av februar 2027\, datoer publiseres i løpet a
- v kort tid.\nAlle som deltar på verkstedene vil også få mulighet til å
-  melde seg på hovedarrangementet UKM-festivalen i Søndre Nordstrand\, so
- m arrangeres på Holmlia Kulturhavn søndag 14. mars 2027.\nMeld gjerne di
- n interesse allerede nå!\n\nhttps://delta.ukm.no/ukmid/pamelding/309-1006
- 1/\n\nKontaktpersoner\nCamilla Rowe\nTelefon: 90806710\nE-post: mail@camil
- larowe.com\n\nEspransa Abou Zeid\nProsjektleder for UKM på Holmlia Kultur
- havn\nTelefon: 45352221\nE-post: espe_@live.no\n\nEinar Eidsvåg\nProsjekt
- leder på Holmlia Kulturhavn\nTelefon: 40232497\nE-post: einar@holmliakult
- urhavn.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-sondren
- ordstrand-sondrenordstrand3
-LOCATION:\, Søndre Nordstrand
+SUMMARY:Workshop i musikkproduksjon
+DESCRIPTION:Workshop i musikkproduksjon\n\nfredag 5. februar kl. 18:00 - 20
+ :00\n\nForandringshuset Holmlia\n\nSøndre Nordstrand\n\nSitter du med en 
+ låtidé\, vil du teste å være i studio og produsere egen musikk? Vi inv
+ iterer til en workshop for ungdom i alderen 13 - 20 år i musikkproduksjon
+  med produsent og artist Nor. I workshopen vil vi gjennomgå grunnleggende
+  produksjonsmetoder og jobbe praktisk i studio. Workshopen passer for alle
+  nivåer og ingen forkunnskaper trengs – bare møt opp og bli med!\nAlle
+  som deltar på verkstedene vil også få mulighet til å melde seg på ho
+ vedarrangementet UKM-festivalen i Søndre Nordstrand\, som arrangeres på 
+ Holmlia Kulturhavn søndag 14. mars 2027.\n\nHelt gratis å delta!\nVelkom
+ men!\n\nWorkshop i musikkproduksjon: https://sys.ukm.no/2027-sondrenordstr
+ and-sondrenordstrand3/files/2026/12/02A2BEC3-D0DB-432E-9E89-8D017D898163-1
+ -1140x1200.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/309-10061/\n\nKont
+ aktpersoner\nCamilla Rowe\nTelefon: 90806710\nE-post: mail@camillarowe.com
+ \n\nEspransa Abou Zeid\nProsjektleder for UKM på Holmlia Kulturhavn\nTele
+ fon: 45352221\nE-post: espe_@live.no\n\nEinar Eidsvåg\nProsjektleder på 
+ Holmlia Kulturhavn\nTelefon: 40232497\nE-post: einar@holmliakulturhavn.no\
+ n\nArrangementsside: https://www.ukm.no/arrangement/2027-sondrenordstrand-
+ sondrenordstrand3
+LOCATION:Forandringshuset Holmlia\, Søndre Nordstrand
 URL:https://www.ukm.no/arrangement/2027-sondrenordstrand-sondrenordstrand3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT

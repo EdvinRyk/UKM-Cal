@@ -1,7 +1,7 @@
 {
-  "antall_arrangementer": 194,
-  "antall_deltakernavn_i_innslag": 243,
-  "antall_innslag": 675,
+  "antall_arrangementer": 196,
+  "antall_deltakernavn_i_innslag": 245,
+  "antall_innslag": 686,
   "arrangementer": [
     {
       "antall_innslag": 4,
@@ -21,15 +21,15 @@
           "navn": "Musikk innslag"
         },
         {
-          "beskrivelse": "Tøff rockeband",
-          "deltakernavn": [],
-          "id": "263205",
-          "navn": "Musikk innslag"
-        },
-        {
           "beskrivelse": "",
           "deltakernavn": [],
           "id": "263206",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Ragnar Kjøsen Band er et ungt og lovende band som byr på god, norsk og selvskrevet musikk – og ikke minst et SHOW!\n\nMed Ragnar Kjøsen i spissen har han med seg sine gode venner Anders, Jens, Johan og Jørgen, som sammen bidrar til å skape et helhetlig og unikt uttrykk.\n\nBandet slapp sin debutsingel i mai 2026 og har siden fått svært gode tilbakemeldinger. De har ingen planer om å gi seg med det første!",
+          "deltakernavn": [],
+          "id": "263233",
           "navn": "Musikk innslag"
         }
       ],
@@ -594,7 +594,7 @@
       "navn": "UKM-festivalen i Vestfold"
     },
     {
-      "antall_innslag": 35,
+      "antall_innslag": 36,
       "arrangement_id": "9977",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-aure-smola-ukmaureogsmola2027",
       "innslag": [
@@ -912,6 +912,14 @@
           ],
           "id": "263023",
           "navn": "The Green Cold Jalapeños"
+        },
+        {
+          "beskrivelse": "Sanger fra smøla",
+          "deltakernavn": [
+            "Ylva Stensø"
+          ],
+          "id": "263234",
+          "navn": "Ylva"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9977",
@@ -970,7 +978,7 @@
       "navn": "Kreativ Møteplass"
     },
     {
-      "antall_innslag": 29,
+      "antall_innslag": 30,
       "arrangement_id": "9960",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027",
       "innslag": [
@@ -1128,6 +1136,12 @@
           "beskrivelse": "Jenteband med dyktige musikere som har nylig formet en gjeng som skal spille på ukm.",
           "deltakernavn": [],
           "id": "263037",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Sangfugler som gleder seg mye til ukm. Har vert kjempe spent på å få kunne synge sammen siden dette blir våres første gang!",
+          "deltakernavn": [],
+          "id": "263217",
           "navn": "Musikk innslag"
         },
         {
@@ -1866,7 +1880,7 @@
       "navn": "UKM Stjørdal 2027 // Stjørdal kirke"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "9940",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gjesdal-ha-kleppukmjaren2027",
       "innslag": [
@@ -1874,6 +1888,12 @@
           "beskrivelse": "Jeg er en jente som går på Bryne vgs, liker og bruke fritiden min på sang og musikk, jeg er en del av ViVA Sandnes kultur skole sitt ungdomskor",
           "deltakernavn": [],
           "id": "262824",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Litt forsiktig, men me mye energi som elsker å synge",
+          "deltakernavn": [],
+          "id": "263218",
           "navn": "Musikk innslag"
         }
       ],
@@ -1902,7 +1922,7 @@
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sondrenordstrand-sondrenordstrand3",
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10061",
-      "navn": "Kunst & kulturverksted på Holmlia Kulturhavn"
+      "navn": "Workshop i musikkproduksjon"
     },
     {
       "antall_innslag": 1,
@@ -2852,10 +2872,16 @@
       "navn": "Bodø"
     },
     {
-      "antall_innslag": 9,
+      "antall_innslag": 11,
       "arrangement_id": "10082",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla",
       "innslag": [
+        {
+          "beskrivelse": "Jeg har lyst til å være med å planlegge fordi jeg er konfransier.",
+          "deltakernavn": [],
+          "id": "262990",
+          "navn": "Arrangør innslag"
+        },
         {
           "beskrivelse": "Jeg er en jente som er veldig gla i og danse",
           "deltakernavn": [],
@@ -2890,6 +2916,12 @@
           "beskrivelse": "Morsom musikk elsker gutt",
           "deltakernavn": [],
           "id": "263147",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Sorrow er et ungt metalband med medlemmer i alderen 13-17 år fra\nVennesla. Bandet ble startet i 2025 og har på kort tid vist en imponerende\nvilje til å utvikle seg som musikere, låtskrivere og liveband.\n\nSiden oppstarten har Sorrow spilt flere konserter på etablerte lokale\nscener, blant annet Samsen kulturhus, Grotta, Arendal, i tillegg til at de\nfikk æren av å spille på Vaktbua under Kick Off-arrangementet til\nSouthern Discomfort Metalfestival.\n\nBandet har fått positiv oppmerksomhet fra musikkmiljøet. I omtaler på\nHeavymetal.no har de blitt trukket frem for godt arrangerte låter, dyktige\nmusikere og en tydelig musikalsk utvikling. De har også blitt fremhevet\nsom en del av den nye generasjonen som bidrar til å holde metalmiljøet\npå Sørlandet levende.",
+          "deltakernavn": [],
+          "id": "263236",
           "navn": "Musikk innslag"
         },
         {
@@ -3048,7 +3080,15 @@
       "navn": "Midtre Gauldal"
     },
     {
-      "antall_innslag": 8,
+      "antall_innslag": 0,
+      "arrangement_id": "10147",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-vagan-vagan",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10147",
+      "navn": "Vågan"
+    },
+    {
+      "antall_innslag": 9,
       "arrangement_id": "9815",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerike",
       "innslag": [
@@ -3098,6 +3138,12 @@
           "beskrivelse": "Vi er to punke ferries som bør I Buskerud kommune, som elsker drikke urge og mountain dew",
           "deltakernavn": [],
           "id": "263193",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg har tenkt til å framføre en sang som betyr mye for meg. Og jeg liker å synge høyt",
+          "deltakernavn": [],
+          "id": "263203",
           "navn": "Musikk innslag"
         }
       ],
@@ -3469,6 +3515,14 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9913",
       "navn": "UKM Show Kongsberg"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10146",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-sortland-ukmvesteralen-kulturfabrikkensortland",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10146",
+      "navn": "UKM Vesterålen - Kulturfabrikken Sortland"
     },
     {
       "antall_innslag": 0,
@@ -4279,7 +4333,7 @@
       "navn": "Ålesund 2027 - Gomerhuset"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 3,
       "arrangement_id": "9893",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-bamble-ukmbamble",
       "innslag": [
@@ -4294,6 +4348,12 @@
           "deltakernavn": [],
           "id": "262979",
           "navn": "Cosplay innslag"
+        },
+        {
+          "beskrivelse": "Har vært med tidligere og har god erfaring.",
+          "deltakernavn": [],
+          "id": "263226",
+          "navn": "Media innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9893",
@@ -4475,12 +4535,6 @@
           "navn": "Arrangør innslag"
         },
         {
-          "beskrivelse": "Hei! Jeg heter Dilay, er 12 år gammel og har danset K-pop siden 2023. Jeg begynte faktisk å like K-pop på ordentlig i 2025!",
-          "deltakernavn": [],
-          "id": "262410",
-          "navn": "Dans innslag"
-        },
-        {
           "beskrivelse": "Vi er Starlit – en vennegjeng født i 2014 som har kjent hverandre ganske lenge! Selv om vi kommer fra forskjellige land og har ulike hobbyer, elsker vi alle å danse og vi ser veldig opp til mange K-pop-grupper. I mai begynte hele gjengen vår å komme hit til ISAK sammen, og nå gleder vi oss skikkelig til å vise hva vi har øvd på!",
           "deltakernavn": [],
           "id": "262780",
@@ -4490,6 +4544,12 @@
           "beskrivelse": "Vi er to personer med helt forskjellige dansestiler som finner en felles lidenskap gjennom kpop",
           "deltakernavn": [],
           "id": "263202",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Hei! Jeg heter Dilay, er 12 år gammel og har danset K-pop siden 2023. Jeg begynte faktisk å like K-pop på ordentlig i 2025!",
+          "deltakernavn": [],
+          "id": "263219",
           "navn": "Dans innslag"
         },
         {
@@ -4620,7 +4680,7 @@
       "navn": "Flekkefjord og Kvinesdal"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 4,
       "arrangement_id": "10144",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-bergen-ukmbergen2027",
       "innslag": [
@@ -4629,6 +4689,18 @@
           "deltakernavn": [],
           "id": "263210",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Vil ta bilder😼",
+          "deltakernavn": [],
+          "id": "263216",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Eg elsker og synge, jeg synger når jeg føler for det, jeg pleier også og høre på musikk",
+          "deltakernavn": [],
+          "id": "263225",
+          "navn": "Musikk innslag"
         },
         {
           "beskrivelse": "",
@@ -4750,7 +4822,7 @@
       "navn": "UKM Lier 2027"
     },
     {
-      "antall_innslag": 8,
+      "antall_innslag": 9,
       "arrangement_id": "10008",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-porsgrunn-skien-ukmporsgrunnogskien",
       "innslag": [
@@ -4771,6 +4843,12 @@
           "deltakernavn": [],
           "id": "262206",
           "navn": "Konferansier innslag"
+        },
+        {
+          "beskrivelse": "Har vært med før og har god erfaring.",
+          "deltakernavn": [],
+          "id": "262179",
+          "navn": "Media innslag"
         },
         {
           "beskrivelse": "Jeg er 17 år og er trans jeg elsker musikk og synge og min største drøm er og holde på med musikk og lage min egen",
@@ -6015,7 +6093,7 @@
       "navn": "UKM - Vanylven"
     },
     {
-      "antall_innslag": 4,
+      "antall_innslag": 5,
       "arrangement_id": "9952",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-fredrikstad-ukmfredrikstadfestivalen2027",
       "innslag": [
@@ -6034,6 +6112,14 @@
           ],
           "id": "262046",
           "navn": "Liam Dee"
+        },
+        {
+          "beskrivelse": "Jeg liker og tegne og musikk min favoritt artist er billie eilish og chase atlantic. :3",
+          "deltakernavn": [
+            "4V4Rlight ."
+          ],
+          "id": "263224",
+          "navn": "Masha Aishi"
         },
         {
           "beskrivelse": "Jeg vokst opp med å synge karaoke på familiefester. Jeg har også sunget på andre festivaler fra før. Nå gjør jeg det som side quests.",
@@ -6130,5 +6216,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-16T15:28:12.427399+00:00"
+  "oppdatert": "2026-12-17T11:02:28.146502+00:00"
 }
