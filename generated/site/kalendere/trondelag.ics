@@ -43,50 +43,6 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9706@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-9917@ukm-kalendere
-DTSTAMP:20261217T110228Z
-CREATED:20261025T121149Z
-LAST-MODIFIED:20261217T110228Z
-SEQUENCE:4
-DTSTART:20261216T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – Torsdagsscenen 17. desember 2026
-DESCRIPTION:Frist for å melde seg på bak scenen til Torsdagsscenen 17. de
- sember 2026.\nPåmeldingsfrist: 16.12.2026 kl. 23:59 (norsk tid).\n\nTorsd
- agsscenen 17. desember 2026\n\ntorsdag 17. desember kl. 18:30 - 20:00\n\nM
- elhus\n\nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jea
- nette.Paulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\nTelefon: 968395
- 75\nE-post: patryk.henryk.polanski@melhus.kommune.no\n\nPåmeldingsfrist 
- – delta: 16.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 16
- .12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-
- melhus-torsdagsscenen17desember2026
-LOCATION:\, Melhus
-URL:https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17desember2026
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9917@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-arrangement-9917@ukm-kalendere
-DTSTAMP:20261217T110228Z
-CREATED:20261025T111128Z
-LAST-MODIFIED:20261217T110228Z
-SEQUENCE:5
-DTSTART:20261217T173000Z
-DTEND:20261217T190000Z
-SUMMARY:Torsdagsscenen 17. desember 2026
-DESCRIPTION:Torsdagsscenen 17. desember 2026\n\ntorsdag 17. desember kl. 18
- :30 - 20:00\n\nMelhus\n\nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975
- 591\nE-post: Jeanette.Paulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\
- nTelefon: 96839575\nE-post: patryk.henryk.polanski@melhus.kommune.no\n\nP
- åmeldingsfrist – delta: 16.12.2026 kl. 23:59\nPåmeldingsfrist – bidr
- a bak scenen: 16.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/a
- rrangement/2026-melhus-torsdagsscenen17desember2026
-LOCATION:\, Melhus
-URL:https://www.ukm.no/arrangement/2026-melhus-torsdagsscenen17desember2026
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-arrangement-10072@ukm-kalendere
 DTSTAMP:20261130T154022Z
 CREATED:20261130T154022Z
@@ -422,6 +378,26 @@ DESCRIPTION:UKM Oppdal 2027\n\ntorsdag 28. januar kl. 15:00 - lørdag 30. j
  ttps://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027
 LOCATION:Oppdal kulturhus
 URL:https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10150@ukm-kalendere
+DTSTAMP:20261218T103844Z
+CREATED:20261218T103844Z
+LAST-MODIFIED:20261218T103844Z
+SEQUENCE:0
+DTSTART:20270128T170000Z
+DTEND:20270128T210000Z
+SUMMARY:DX LAB - January Game Jam
+DESCRIPTION:DX LAB - January Game Jam\n\ntorsdag 28. januar kl. 18:00 - 22:
+ 00\n\nOppdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5021-10150/\n\nKontak
+ tpersoner\nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppd
+ al.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.fu
+ runes@oppdal.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangemen
+ t/2027-oppdal-dxlab-januarygamejam
+LOCATION:\, Oppdal
+URL:https://www.ukm.no/arrangement/2027-oppdal-dxlab-januarygamejam
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -1366,24 +1342,23 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10145@ukm-kalendere
-DTSTAMP:20261216T152812Z
+DTSTAMP:20261218T103844Z
 CREATED:20261216T152812Z
-LAST-MODIFIED:20261216T152812Z
-SEQUENCE:0
+LAST-MODIFIED:20261218T103844Z
+SEQUENCE:1
 DTSTART:20270310T170000Z
 DTEND:20270312T210000Z
 SUMMARY:UKM Melhus 2027
 DESCRIPTION:UKM Melhus 2027\n\nonsdag 10. mars kl. 18:00 - fredag 12. mars 
  kl. 22:00\n\nMelhus Rådhus\n\nMelhus\n\nUKM Melhus 2027: https://sys.ukm.
- no/2027-melhus-ukmmelhus2027/files/2026/12/turbohiakk_Adrians_260623_1-120
- 0x1800.jpg\n\nKontaktpersoner\nJeanette Paulsen\nTelefon: 95975591\nE-post
- : Jeanette.Paulsen@melhus.kommune.no\n\nPatryk Henryk Polanski\nTelefon: 9
- 6839575\nE-post: patryk.henryk.polanski@melhus.kommune.no\n\nTorstein Sund
- e\nTelefon: 46878825\nE-post: torstein.sunde@melhus.kommune.no\n\nPåmeldi
- ngsfrist – delta: 28.02.2027 kl. 23:59\nArrangementsbilde: https://sys.u
- km.no/2027-melhus-ukmmelhus2027/files/2026/12/turbohiakk_Adrians_260623_1-
- 800x1200.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-melhus
- -ukmmelhus2027
+ no/2027-melhus-ukmmelhus2027/files/2026/12/turbohiakk_Adrians_260623_1-800
+ x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/5028-10145/\n\nKontaktpe
+ rsoner\nJeanette Paulsen\nTelefon: 95975591\nE-post: Jeanette.Paulsen@melh
+ us.kommune.no\n\nPatryk Henryk Polanski\nTelefon: 96839575\nE-post: patryk
+ .henryk.polanski@melhus.kommune.no\n\nTorstein Sunde\nTelefon: 46878825\nE
+ -post: torstein.sunde@melhus.kommune.no\n\nPåmeldingsfrist – delta: 28.
+ 02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-m
+ elhus-ukmmelhus2027
 LOCATION:Melhus Rådhus
 URL:https://www.ukm.no/arrangement/2027-melhus-ukmmelhus2027
 STATUS:CONFIRMED

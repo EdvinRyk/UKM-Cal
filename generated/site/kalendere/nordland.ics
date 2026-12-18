@@ -64,23 +64,23 @@ RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10119@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10037@ukm-kalendere
-DTSTAMP:20261214T210614Z
+DTSTAMP:20261218T103844Z
 CREATED:20261114T051029Z
-LAST-MODIFIED:20261214T210614Z
-SEQUENCE:2
+LAST-MODIFIED:20261218T103844Z
+SEQUENCE:3
 DTSTART:20270122T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – Bodø
 DESCRIPTION:Frist for å melde seg på bak scenen til Bodø.\nPåmeldingsfr
- ist: 22.01.2027 kl. 23:59 (norsk tid).\n\nBodø\n\nlørdag 13. februar kl.
-  18:00 - 22:00\n\nSvømmehallen Scene\n\nBodø: https://sys.ukm.no/2027-bo
- do-bodo/files/2026/12/Kopi-av-Facebook-arr.-cover-2-1200x628.png\n\nhttps:
- //delta.ukm.no/ukmid/pamelding/1804-10037/\n\nKontaktpersoner\nStig-Rune H
- olien\nTelefon: 95188243\nE-post: stig@holienmedia.no\n\nOle Christian Mel
- øysund\nFritidsleder Svømmehallen Kulturfabrikk\nTelefon: 41441808\nE-po
- st: ole.christian.gransjoen.meloysund@bodo.kommune.no\n\nPåmeldingsfrist 
- – delta: 05.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 22
- .01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-
- bodo-bodo
+ ist: 22.01.2027 kl. 23:59 (norsk tid).\n\nBodø\n\nsøndag 7. mars kl. 17:
+ 00 - 19:00\n\nSvømmehallen Scene\n\nBodø: https://sys.ukm.no/2027-bodo-b
+ odo/files/2026/12/Kopi-av-Facebook-arr.-cover-2-1200x628.png\n\nhttps://de
+ lta.ukm.no/ukmid/pamelding/1804-10037/\n\nKontaktpersoner\nStig-Rune Holie
+ n\nTelefon: 95188243\nE-post: stig@holienmedia.no\n\nOle Christian Meløys
+ und\nFritidsleder Svømmehallen Kulturfabrikk\nTelefon: 41441808\nE-post: 
+ ole.christian.gransjoen.meloysund@bodo.kommune.no\n\nPåmeldingsfrist – 
+ delta: 05.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 22.01.
+ 2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-bodo
+ -bodo
 LOCATION:Svømmehallen Scene\, Bodø
 URL:https://www.ukm.no/arrangement/2027-bodo-bodo
 STATUS:CONFIRMED
@@ -122,29 +122,6 @@ URL:https://www.ukm.no/arrangement/2027-alstahaug-alstahaug
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9897@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-arrangement-10037@ukm-kalendere
-DTSTAMP:20261214T210614Z
-CREATED:20261114T051029Z
-LAST-MODIFIED:20261214T210614Z
-SEQUENCE:2
-DTSTART:20270213T170000Z
-DTEND:20270213T210000Z
-SUMMARY:Bodø
-DESCRIPTION:Bodø\n\nlørdag 13. februar kl. 18:00 - 22:00\n\nSvømmehallen
-  Scene\n\nBodø: https://sys.ukm.no/2027-bodo-bodo/files/2026/12/Kopi-av-F
- acebook-arr.-cover-2-1200x628.png\n\nhttps://delta.ukm.no/ukmid/pamelding/
- 1804-10037/\n\nKontaktpersoner\nStig-Rune Holien\nTelefon: 95188243\nE-pos
- t: stig@holienmedia.no\n\nOle Christian Meløysund\nFritidsleder Svømmeha
- llen Kulturfabrikk\nTelefon: 41441808\nE-post: ole.christian.gransjoen.mel
- oysund@bodo.kommune.no\n\nPåmeldingsfrist – delta: 05.02.2027 kl. 23:59
- \nPåmeldingsfrist – bidra bak scenen: 22.01.2027 kl. 23:59\nArrangement
- sside: https://www.ukm.no/arrangement/2027-bodo-bodo
-LOCATION:Svømmehallen Scene\, Bodø
-URL:https://www.ukm.no/arrangement/2027-bodo-bodo
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10146@ukm-kalendere
@@ -212,29 +189,6 @@ URL:https://www.ukm.no/arrangement/2027-fauske-fauske
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9939@ukm-kalendere
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-arrangement-10147@ukm-kalendere
-DTSTAMP:20261217T110228Z
-CREATED:20261217T110228Z
-LAST-MODIFIED:20261217T110228Z
-SEQUENCE:0
-DTSTART:20270219T140000Z
-DTEND:20270219T163000Z
-SUMMARY:Vågan
-DESCRIPTION:Vågan\n\nfredag 19. februar kl. 15:00 - 17:30\n\nVåganhallen\
- n\nKom å bli med på Juleverksted på klubben. Vi setter på julemusikk o
- g det vil bli mulighet for å pynte pepperkaker\, lage julekort\, perle og
-  kanskje noe annet spennende du kan lage.\nHaller er også oppe for de som
-  ønsker å bevege seg.\n\nHåper vi sees\n\nVågan: https://sys.ukm.no/20
- 27-vagan-vagan/files/2026/12/UKM-jul-2026-2.png\n\nhttps://delta.ukm.no/uk
- mid/pamelding/1865-10147/\n\nKontaktpersoner\nAnette Rosenvinge\nTelefon: 
- 91360417\nE-post: anette.rosenvinge@vagan.kommune.no\n\nArrangementsside: 
- https://www.ukm.no/arrangement/2027-vagan-vagan
-LOCATION:Våganhallen
-URL:https://www.ukm.no/arrangement/2027-vagan-vagan
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10134@ukm-kalendere
@@ -401,6 +355,29 @@ DESCRIPTION:UKM Alstahaug\n\nsøndag 7. mars kl. 12:00 - 15:00\n\nKulturbad
  alstahaug-alstahaug
 LOCATION:Kulturbadet Sandnessjøen\, Alstahaug
 URL:https://www.ukm.no/arrangement/2027-alstahaug-alstahaug
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10037@ukm-kalendere
+DTSTAMP:20261218T103844Z
+CREATED:20261114T051029Z
+LAST-MODIFIED:20261218T103844Z
+SEQUENCE:3
+DTSTART:20270307T160000Z
+DTEND:20270307T180000Z
+SUMMARY:Bodø
+DESCRIPTION:Bodø\n\nsøndag 7. mars kl. 17:00 - 19:00\n\nSvømmehallen Sce
+ ne\n\nBodø: https://sys.ukm.no/2027-bodo-bodo/files/2026/12/Kopi-av-Faceb
+ ook-arr.-cover-2-1200x628.png\n\nhttps://delta.ukm.no/ukmid/pamelding/1804
+ -10037/\n\nKontaktpersoner\nStig-Rune Holien\nTelefon: 95188243\nE-post: s
+ tig@holienmedia.no\n\nOle Christian Meløysund\nFritidsleder Svømmehallen
+  Kulturfabrikk\nTelefon: 41441808\nE-post: ole.christian.gransjoen.meloysu
+ nd@bodo.kommune.no\n\nPåmeldingsfrist – delta: 05.02.2027 kl. 23:59\nP
+ åmeldingsfrist – bidra bak scenen: 22.01.2027 kl. 23:59\nArrangementssi
+ de: https://www.ukm.no/arrangement/2027-bodo-bodo
+LOCATION:Svømmehallen Scene\, Bodø
+URL:https://www.ukm.no/arrangement/2027-bodo-bodo
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
