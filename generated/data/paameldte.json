@@ -1,16 +1,8 @@
 {
-  "antall_arrangementer": 195,
-  "antall_deltakernavn_i_innslag": 254,
-  "antall_innslag": 704,
+  "antall_arrangementer": 194,
+  "antall_deltakernavn_i_innslag": 256,
+  "antall_innslag": 710,
   "arrangementer": [
-    {
-      "antall_innslag": 0,
-      "arrangement_id": "10072",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-oppdal-juleverkstedmedukmoppdal",
-      "innslag": [],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10072",
-      "navn": "Juleverksted med UKM Oppdal"
-    },
     {
       "antall_innslag": 5,
       "arrangement_id": "10017",
@@ -965,6 +957,14 @@
       "navn": "Kreativ Møteplass"
     },
     {
+      "antall_innslag": 0,
+      "arrangement_id": "10150",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-oppdal-dxlab-januarygamejam",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10150",
+      "navn": "DX LAB - January Game Jam"
+    },
+    {
       "antall_innslag": 31,
       "arrangement_id": "9960",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027",
@@ -1168,15 +1168,7 @@
       "navn": "BOKN - KICK OFF 2027"
     },
     {
-      "antall_innslag": 0,
-      "arrangement_id": "10150",
-      "arrangement_url": "https://www.ukm.no/arrangement/2027-oppdal-dxlab-januarygamejam",
-      "innslag": [],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10150",
-      "navn": "DX LAB - January Game Jam"
-    },
-    {
-      "antall_innslag": 48,
+      "antall_innslag": 50,
       "arrangement_id": "9868",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-asker-asker",
       "innslag": [
@@ -1385,7 +1377,7 @@
           "navn": "Musikk innslag"
         },
         {
-          "beskrivelse": "Jeg skal synge hopelessly devoted to you",
+          "beskrivelse": "Jeg liker å synge og danse. Denne opptreden så skal jeg ha med meg to dansere når jeg synger.",
           "deltakernavn": [],
           "id": "262718",
           "navn": "Musikk innslag"
@@ -1424,6 +1416,18 @@
           "beskrivelse": "To venner der en spiller piano og en synger.",
           "deltakernavn": [],
           "id": "263179",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg har alltid elsket å synge, og har kanskje lyst til å bli en sanger når jeg blir større. Jeg synger i band og elsker å opptre, og alle muligheter jeg får tar jeg. Jeg liker alle type sjangere men kanskje mest rock og musikal.",
+          "deltakernavn": [],
+          "id": "263279",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Vi er glade i og synge og opptre.",
+          "deltakernavn": [],
+          "id": "263282",
           "navn": "Musikk innslag"
         },
         {
@@ -2918,7 +2922,7 @@
       "navn": "Lokalmønstring Levanger"
     },
     {
-      "antall_innslag": 12,
+      "antall_innslag": 13,
       "arrangement_id": "10082",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla",
       "innslag": [
@@ -2980,6 +2984,12 @@
           "beskrivelse": "Jeg liker og synge,danse,turne,male,svømme og tegne.jec har brunt hår og grønne øyne.",
           "deltakernavn": [],
           "id": "263014",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Eva og Erika vil stille ut noen malerier.",
+          "deltakernavn": [],
+          "id": "263030",
           "navn": "Utstilling innslag"
         },
         {
@@ -3365,7 +3375,7 @@
       "navn": "UKM Ålesund 2027 - Parken Kulturhus"
     },
     {
-      "antall_innslag": 3,
+      "antall_innslag": 4,
       "arrangement_id": "9931",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-tvedestrand-tvedestrandukm",
       "innslag": [
@@ -3384,6 +3394,14 @@
           ],
           "id": "261914",
           "navn": "Ingrid Sofie Sagen Monrad"
+        },
+        {
+          "beskrivelse": "18 år, er fra Åmli, spiller fiolin og har spilt i 11 år.",
+          "deltakernavn": [
+            "Marcus Andrés Ekløv-Hanssen"
+          ],
+          "id": "263283",
+          "navn": "Marcus"
         },
         {
           "beskrivelse": "jeg var scene ansvarlig i fjor på tvedestrand og lillesand, og ble videre sendt til fylkes der jeg var co-inspisent.",
@@ -4389,7 +4407,7 @@
       "navn": "Ålesund 2027 - Gomerhuset"
     },
     {
-      "antall_innslag": 3,
+      "antall_innslag": 4,
       "arrangement_id": "9893",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-bamble-ukmbamble",
       "innslag": [
@@ -4410,6 +4428,12 @@
           "deltakernavn": [],
           "id": "263226",
           "navn": "Media innslag"
+        },
+        {
+          "beskrivelse": "Er energifull, sta og dritkul",
+          "deltakernavn": [],
+          "id": "263288",
+          "navn": "Musikk innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9893",
@@ -6304,10 +6328,19 @@
       "navn": "Aremark UKM 2027"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "9972",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sarpsborg-ukmsarpsborg2027",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Jeg er et helt vanlig menneske som lever livet til det fulleste, gjør feil og angrer mye, men håper alt går bra til slutt",
+          "deltakernavn": [
+            "Ravn Norderhaug"
+          ],
+          "id": "262049",
+          "navn": "Hidden gem"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9972",
       "navn": "UKM Sarpsborg 2027"
     },
@@ -6330,5 +6363,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-18T10:38:44.344894+00:00"
+  "oppdatert": "2026-12-19T10:07:54.038145+00:00"
 }

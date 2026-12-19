@@ -43,34 +43,6 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9706@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-arrangement-10072@ukm-kalendere
-DTSTAMP:20261130T154022Z
-CREATED:20261130T154022Z
-LAST-MODIFIED:20261130T154022Z
-SEQUENCE:0
-DTSTART:20261218T180000Z
-DTEND:20261218T213000Z
-SUMMARY:Juleverksted med UKM Oppdal
-DESCRIPTION:Juleverksted med UKM Oppdal\n\nfredag 18. desember kl. 19:00 - 
- 22:30\n\nOppdal kulturhus\n\nOppdal\n\nVi inviterer til en hyggelig og kre
- ativ kveld på ungdomsklubben\, med verksted\, pepperkaker og brus\nHELT G
- RATIS!\nTa med dine venner på ungdomsklubben\, og ta med dine kunstverk h
- jem!\nKlubben er åpen for alle ungdommer mellom 13-18 år\,\nfra klokken 
- 19-23.\n\nJuleverksted med UKM Oppdal: https://sys.ukm.no/2026-oppdal-jule
- verkstedmedukmoppdal/files/2026/11/IMG_0371-1800x838.jpeg\n\nKontaktperson
- er\nJørn Hoel\nTelefon: 99151503\nE-post: jorn.hoel@oppdal.kommune.no\n\n
- Sigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune.
- no\n\nTone Norbeck\nTelefon: 95776519\nE-post: tone.norbeck@oppdal.kommune
- .no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@oppd
- al.kommune.no\n\nArrangementsbilde: https://sys.ukm.no/2026-oppdal-julever
- kstedmedukmoppdal/files/2026/11/IMG_0371-1200x559.jpeg\nArrangementsside: 
- https://www.ukm.no/arrangement/2026-oppdal-juleverkstedmedukmoppdal
-LOCATION:Oppdal kulturhus
-URL:https://www.ukm.no/arrangement/2026-oppdal-juleverkstedmedukmoppdal
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-arrangement-10131@ukm-kalendere
 DTSTAMP:20261216T002942Z
 CREATED:20261214T210614Z
@@ -350,6 +322,42 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10087@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10150@ukm-kalendere
+DTSTAMP:20261219T100754Z
+CREATED:20261218T103844Z
+LAST-MODIFIED:20261219T100754Z
+SEQUENCE:1
+DTSTART:20270128T140000Z
+DTEND:20270130T150000Z
+SUMMARY:DX LAB - January Game Jam
+DESCRIPTION:DX LAB - January Game Jam\n\ntorsdag 28. januar kl. 15:00 - lø
+ rdag 30. januar kl. 16:00\n\nOppdal kulturhus\n\nOppdal\n\nEr du interesse
+ rt i data og lurer på hvordan videospill lages? I samarbeid med DX Lab Op
+ pdal setter vi opp en workshop hvor du får fullstendig kreativ frihet og 
+ hjelp fra erfarne spillutviklere til å lage ditt eget flerspiller-videosp
+ ill. Alle som ønsker å delta må melde seg på gjennom UKM-systemet\, el
+ ler ved å kontakte oss ansatte. Oppmøte på Ungdomsklubbem. Detaljert in
+ nhold og informasjon om workshopen sendes direkte til deltakerne.\nWorksho
+ pen starter torsdag den 28. januar kl 15:00\, og vil holde på utover kvel
+ den\, deretter avtales det med ansatte om videre oppmøte for fredag og l
+ ørdag. Målet er at et spill blir vist live på storskjerm i Storsalen un
+ der UKM-konserten!\nOBS! 7. trinn og oppover\, foreldre må godkjenne hvor
+  sent ungdommen kan være med. De ansatte setter opp en timeplan med pause
+ r.\nGjerne ta kontakt med oss om du har spørsmål!\n\nDX LAB - January Ga
+ me Jam: https://sys.ukm.no/2027-oppdal-dxlab-januarygamejam/files/2026/12/
+ IMG_0402-849x1200.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/5021-10150/
+ \n\nKontaktpersoner\nEric Haugen\nTelefon: 41384477\nE-post: dxlab.oppdal@
+ gmail.com\n\nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@op
+ pdal.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.
+ furunes@oppdal.kommune.no\n\nPåmeldingsfrist – delta: 27.01.2027 kl. 23
+ :59\nArrangementsside: https://www.ukm.no/arrangement/2027-oppdal-dxlab-ja
+ nuarygamejam
+LOCATION:Oppdal kulturhus
+URL:https://www.ukm.no/arrangement/2027-oppdal-dxlab-januarygamejam
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9960@ukm-kalendere
 DTSTAMP:20261130T154022Z
 CREATED:20261025T111128Z
@@ -378,26 +386,6 @@ DESCRIPTION:UKM Oppdal 2027\n\ntorsdag 28. januar kl. 15:00 - lørdag 30. j
  ttps://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027
 LOCATION:Oppdal kulturhus
 URL:https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-arrangement-10150@ukm-kalendere
-DTSTAMP:20261218T103844Z
-CREATED:20261218T103844Z
-LAST-MODIFIED:20261218T103844Z
-SEQUENCE:0
-DTSTART:20270128T170000Z
-DTEND:20270128T210000Z
-SUMMARY:DX LAB - January Game Jam
-DESCRIPTION:DX LAB - January Game Jam\n\ntorsdag 28. januar kl. 18:00 - 22:
- 00\n\nOppdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5021-10150/\n\nKontak
- tpersoner\nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppd
- al.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.fu
- runes@oppdal.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangemen
- t/2027-oppdal-dxlab-januarygamejam
-LOCATION:\, Oppdal
-URL:https://www.ukm.no/arrangement/2027-oppdal-dxlab-januarygamejam
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
@@ -844,6 +832,36 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-9891@ukm-kalendere
+DTSTAMP:20261219T100754Z
+CREATED:20261025T121149Z
+LAST-MODIFIED:20261219T100754Z
+SEQUENCE:1
+DTSTART:20270215T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Nærøysund 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Nærøysund 2027.
+ \nPåmeldingsfrist: 15.02.2027 kl. 23:59 (norsk tid).\n\nUKM Nærøysund 2
+ 027\n\nlørdag 6. mars kl. 16:00 - 19:00\n\nNærøysund kulturhus\n\nNær
+ øysund\n\nUKM Nærøysund 2027 – Påmeldingen er ÅPEN!\n\nEr du mellom
+  10 - 20 år og har lyst til å vise fram det du brenner for?\nMeld deg p
+ å med musikk\, dans\, teater\, kunst\, foto/film\, dikt\, media – eller
+  som arrangør! Scenen og galleriet er ditt!\n\nLørdag 06. mars kl. 16:00
+ \nNærøysund Kulturhus\, Kolvereid\n\nVi gleder oss til å se akkurat DEG
+  på UKM!\n\nFrist for påmelding er 15.02.27\n\nhttps://delta.ukm.no/ukmi
+ d/pamelding/5060-9891/\n\nKontaktpersoner\nChasmine Fay Roma Tangen\nTelef
+ on: 97862761\nE-post: chasmine.tangen@naroysund.kommune.no\n\nLars Rune Sp
+ orildnes\nTelefon: 47235398\nE-post: lars.sporildnes@naroysund.kommune.no\
+ n\nStine Barstad Holm\nTelefon: 47687648\nE-post: stine.holm@naroysund.kom
+ mune.no\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåmeldingsfr
+ ist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsside: https://
+ www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027
+LOCATION:Nærøysund kulturhus
+URL:https://www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9891@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9985@ukm-kalendere
 DTSTAMP:20261029T050319Z
 CREATED:20261029T050319Z
@@ -869,36 +887,6 @@ LOCATION:Støren Kulturhus\, Midtre Gauldal
 URL:https://www.ukm.no/arrangement/2027-midtregauldal-midtregauldal
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:ukm-bak-scenen-frist-9891@ukm-kalendere
-DTSTAMP:20261025T121149Z
-CREATED:20261025T121149Z
-LAST-MODIFIED:20261025T121149Z
-SEQUENCE:0
-DTSTART:20270219T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – UKM Nærøysund 2027
-DESCRIPTION:Frist for å melde seg på bak scenen til UKM Nærøysund 2027.
- \nPåmeldingsfrist: 19.02.2027 kl. 23:59 (norsk tid).\n\nUKM Nærøysund 2
- 027\n\nlørdag 6. mars kl. 16:00 - 19:00\n\nNærøysund kulturhus\n\nNær
- øysund\n\nUKM Nærøysund 2027 – Påmeldingen er ÅPEN!\n\nEr du mellom
-  10 - 20 år og har lyst til å vise fram det du brenner for?\nMeld deg p
- å med musikk\, dans\, teater\, kunst\, foto/film\, dikt\, media – eller
-  som arrangør! Scenen og galleriet er ditt!\n\nLørdag 06. mars kl. 16:00
- \nNærøysund Kulturhus\, Kolvereid\n\nVi gleder oss til å se akkurat DEG
-  på UKM!\n\nFrist for påmelding er 19.02.27\n\nhttps://delta.ukm.no/ukmi
- d/pamelding/5060-9891/\n\nKontaktpersoner\nChasmine Fay Roma Tangen\nTelef
- on: 97862761\nE-post: chasmine.tangen@naroysund.kommune.no\n\nLars Rune Sp
- orildnes\nTelefon: 47235398\nE-post: lars.sporildnes@naroysund.kommune.no\
- n\nStine Barstad Holm\nTelefon: 47687648\nE-post: stine.holm@naroysund.kom
- mune.no\n\nPåmeldingsfrist – delta: 19.02.2027 kl. 23:59\nPåmeldingsfr
- ist – bidra bak scenen: 19.02.2027 kl. 23:59\nArrangementsside: https://
- www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027
-LOCATION:Nærøysund kulturhus
-URL:https://www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9891@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-10129@ukm-kalendere
@@ -1262,10 +1250,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9891@ukm-kalendere
-DTSTAMP:20261025T111629Z
+DTSTAMP:20261219T100754Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
+LAST-MODIFIED:20261219T100754Z
+SEQUENCE:2
 DTSTART:20270306T150000Z
 DTEND:20270306T180000Z
 SUMMARY:UKM Nærøysund 2027
@@ -1275,13 +1263,13 @@ DESCRIPTION:UKM Nærøysund 2027\n\nlørdag 6. mars kl. 16:00 - 19:00\n\nN
  du brenner for?\nMeld deg på med musikk\, dans\, teater\, kunst\, foto/fi
  lm\, dikt\, media – eller som arrangør! Scenen og galleriet er ditt!\n\
  nLørdag 06. mars kl. 16:00\nNærøysund Kulturhus\, Kolvereid\n\nVi glede
- r oss til å se akkurat DEG på UKM!\n\nFrist for påmelding er 19.02.27\n
+ r oss til å se akkurat DEG på UKM!\n\nFrist for påmelding er 15.02.27\n
  \nhttps://delta.ukm.no/ukmid/pamelding/5060-9891/\n\nKontaktpersoner\nChas
  mine Fay Roma Tangen\nTelefon: 97862761\nE-post: chasmine.tangen@naroysund
  .kommune.no\n\nLars Rune Sporildnes\nTelefon: 47235398\nE-post: lars.spori
  ldnes@naroysund.kommune.no\n\nStine Barstad Holm\nTelefon: 47687648\nE-pos
- t: stine.holm@naroysund.kommune.no\n\nPåmeldingsfrist – delta: 19.02.20
- 27 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 19.02.2027 kl. 23:59\
+ t: stine.holm@naroysund.kommune.no\n\nPåmeldingsfrist – delta: 15.02.20
+ 27 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\
  nArrangementsside: https://www.ukm.no/arrangement/2027-naroysund-ukmnaroys
  und2027
 LOCATION:Nærøysund kulturhus

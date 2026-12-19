@@ -1561,14 +1561,14 @@
       "calendars": [
         "trondelag"
       ],
-      "description": "Frist for å melde seg på bak scenen til UKM Nærøysund 2027.\nPåmeldingsfrist: 19.02.2027 kl. 23:59 (norsk tid).\n\nUKM Nærøysund 2027\n\nlørdag 6. mars kl. 16:00 - 19:00\n\nNærøysund kulturhus\n\nNærøysund\n\nUKM Nærøysund 2027 – Påmeldingen er ÅPEN!\n\nEr du mellom 10 - 20 år og har lyst til å vise fram det du brenner for?\nMeld deg på med musikk, dans, teater, kunst, foto/film, dikt, media – eller som arrangør! Scenen og galleriet er ditt!\n\nLørdag 06. mars kl. 16:00\nNærøysund Kulturhus, Kolvereid\n\nVi gleder oss til å se akkurat DEG på UKM!\n\nFrist for påmelding er 19.02.27\n\nhttps://delta.ukm.no/ukmid/pamelding/5060-9891/\n\nKontaktpersoner\nChasmine Fay Roma Tangen\nTelefon: 97862761\nE-post: chasmine.tangen@naroysund.kommune.no\n\nLars Rune Sporildnes\nTelefon: 47235398\nE-post: lars.sporildnes@naroysund.kommune.no\n\nStine Barstad Holm\nTelefon: 47687648\nE-post: stine.holm@naroysund.kommune.no\n\nPåmeldingsfrist – delta: 19.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 19.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027",
+      "description": "Frist for å melde seg på bak scenen til UKM Nærøysund 2027.\nPåmeldingsfrist: 15.02.2027 kl. 23:59 (norsk tid).\n\nUKM Nærøysund 2027\n\nlørdag 6. mars kl. 16:00 - 19:00\n\nNærøysund kulturhus\n\nNærøysund\n\nUKM Nærøysund 2027 – Påmeldingen er ÅPEN!\n\nEr du mellom 10 - 20 år og har lyst til å vise fram det du brenner for?\nMeld deg på med musikk, dans, teater, kunst, foto/film, dikt, media – eller som arrangør! Scenen og galleriet er ditt!\n\nLørdag 06. mars kl. 16:00\nNærøysund Kulturhus, Kolvereid\n\nVi gleder oss til å se akkurat DEG på UKM!\n\nFrist for påmelding er 15.02.27\n\nhttps://delta.ukm.no/ukmid/pamelding/5060-9891/\n\nKontaktpersoner\nChasmine Fay Roma Tangen\nTelefon: 97862761\nE-post: chasmine.tangen@naroysund.kommune.no\n\nLars Rune Sporildnes\nTelefon: 47235398\nE-post: lars.sporildnes@naroysund.kommune.no\n\nStine Barstad Holm\nTelefon: 47687648\nE-post: stine.holm@naroysund.kommune.no\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027",
       "end": null,
       "expires": "2027-03-06T19:00:00+01:00",
       "id": "9891-bak-scenen-frist",
       "kind": "backstage_deadline",
       "location": "Nærøysund kulturhus",
       "parent_uid": "ukm-arrangement-9891@ukm-kalendere",
-      "start": "2027-02-19T23:59:00+01:00",
+      "start": "2027-02-15T23:59:00+01:00",
       "status": "CONFIRMED",
       "title": "Påmeldingsfrist bak scenen – UKM Nærøysund 2027",
       "uid": "ukm-bak-scenen-frist-9891@ukm-kalendere",
@@ -3112,88 +3112,6 @@
       "event": {
         "all_day": false,
         "calendars": [
-          "trondelag"
-        ],
-        "description": "Juleverksted med UKM Oppdal\n\nfredag 18. desember kl. 19:00 - 22:30\n\nOppdal kulturhus\n\nOppdal\n\nVi inviterer til en hyggelig og kreativ kveld på ungdomsklubben, med verksted, pepperkaker og brus\nHELT GRATIS!\nTa med dine venner på ungdomsklubben, og ta med dine kunstverk hjem!\nKlubben er åpen for alle ungdommer mellom 13-18 år,\nfra klokken 19-23.\n\nJuleverksted med UKM Oppdal: https://sys.ukm.no/2026-oppdal-juleverkstedmedukmoppdal/files/2026/11/IMG_0371-1800x838.jpeg\n\nKontaktpersoner\nJørn Hoel\nTelefon: 99151503\nE-post: jorn.hoel@oppdal.kommune.no\n\nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune.no\n\nTone Norbeck\nTelefon: 95776519\nE-post: tone.norbeck@oppdal.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@oppdal.kommune.no\n\nArrangementsbilde: https://sys.ukm.no/2026-oppdal-juleverkstedmedukmoppdal/files/2026/11/IMG_0371-1200x559.jpeg\nArrangementsside: https://www.ukm.no/arrangement/2026-oppdal-juleverkstedmedukmoppdal",
-        "end": "2026-12-18T22:30:00+01:00",
-        "expires": "2026-12-18T22:30:00+01:00",
-        "id": "10072",
-        "location": "Oppdal kulturhus",
-        "start": "2026-12-18T19:00:00+01:00",
-        "status": "CONFIRMED",
-        "title": "Juleverksted med UKM Oppdal",
-        "uid": "ukm-arrangement-10072@ukm-kalendere",
-        "url": "https://www.ukm.no/arrangement/2026-oppdal-juleverkstedmedukmoppdal"
-      },
-      "page": {
-        "displayed_times": [
-          "19:00",
-          "22:30"
-        ],
-        "text": "Juleverksted med UKM Oppdal\n\nfredag 18. desember kl. 19:00 - 22:30\n\nOppdal kulturhus\n\nOppdal\n\nVi inviterer til en hyggelig og kreativ kveld på ungdomsklubben, med verksted, pepperkaker og brus\nHELT GRATIS!\nTa med dine venner på ungdomsklubben, og ta med dine kunstverk hjem!\nKlubben er åpen for alle ungdommer mellom 13-18 år,\nfra klokken 19-23.\n\nJuleverksted med UKM Oppdal: https://sys.ukm.no/2026-oppdal-juleverkstedmedukmoppdal/files/2026/11/IMG_0371-1800x838.jpeg\n\nKontaktpersoner\nJørn Hoel\nTelefon: 99151503\nE-post: jorn.hoel@oppdal.kommune.no\n\nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune.no\n\nTone Norbeck\nTelefon: 95776519\nE-post: tone.norbeck@oppdal.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@oppdal.kommune.no",
-        "title": "Juleverksted med UKM Oppdal"
-      },
-      "raw": {
-        "beskrivelse": "Vi inviterer til en hyggelig og kreativ kveld på ungdomsklubben, med verksted, pepperkaker og brus\r\nHELT GRATIS!\r\nTa med dine venner på ungdomsklubben, og ta med dine kunstverk hjem!\r\nKlubben er åpen for alle ungdommer mellom 13-18 år,\r\nfra klokken 19-23.",
-        "fylke": {
-          "active": true,
-          "attributes": null,
-          "fake": false,
-          "id": 50,
-          "kommuner": {
-            "id": null
-          },
-          "link": "trondelag",
-          "navn": "Trøndelag - Trööndelage",
-          "nettverk_omrade": null
-        },
-        "id": 10072,
-        "kommuner": [
-          {
-            "fylke_id": 50,
-            "fylke_navn": "Trøndelag - Trööndelage",
-            "id": 5021,
-            "navn": "Oppdal",
-            "path": "/oppdal/"
-          }
-        ],
-        "navn": "Juleverksted med UKM Oppdal",
-        "paamelding_lenker": [],
-        "paameldingsfrist_1": 1797638340,
-        "paameldingsfrist_1_date": {
-          "date": "2026-12-18 23:59:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "paameldingsfrist_2": 1803987673,
-        "paameldingsfrist_2_date": {
-          "date": "2027-03-02 11:41:13.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "path": "2026-oppdal-juleverkstedmedukmoppdal",
-        "start": 1797620400,
-        "start_date": {
-          "date": "2026-12-18 19:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "sted": "Oppdal kulturhus",
-        "stop": 1797633000,
-        "stop_date": {
-          "date": "2026-12-18 22:30:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "type": "kommune",
-        "url": "https://sys.ukm.no/2026-oppdal-juleverkstedmedukmoppdal/",
-        "utvidet_gui": false
-      }
-    },
-    {
-      "event": {
-        "all_day": false,
-        "calendars": [
           "buskerud"
         ],
         "description": "Manga-workshop på Hole bibliotek\n\nlørdag 19. desember kl. 10:30 - 14:00\n\nHole Bibliotek\n\nHole\n\nNy runde med MANGA-workshop på Hole Bibliotek!\nGRATIS å delta på, og deltakerne får også lunsj.\n\nUKM-workshop i MANGA-tegning med Hiwar\nLørdag 19.november - 1030-1400\nAldersgruppe: 7.-10.trinn\nMaks antall: 15\nPåmeldingsfrist: 09.desember\n\nHiwar har laget svart/hvitt-manga; Mantikorens Kongerike, utgitt av Outland.\nHan jobber også som tegneserielærer på Bjerkely Folkehøyskole.\n\nManga-workshop på Hole bibliotek: https://sys.ukm.no/2026-hole-manga-workshoppaholebibliotek/files/2026/11/Hiwar-Nheli-Forfatterportrett_med-bok-1200x900.png\n\nhttps://delta.ukm.no/ukmid/pamelding/3310-10017/\n\nKontaktpersoner\nAnders Marius Blystad\nTelefon: 93235117\nE-post: Anders.Blystad@gran.kommune.no\n\nMarthe Haugan Bekkemoen\nTelefon: 90946737\nE-post: marthe.bekkemoen@hole.kommune.no\n\nOle Kristian Breili\nTelefon: 41557741\nE-post: ole.breili@hole.kommune.no\n\nPåmeldingsfrist – delta: 09.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-hole-manga-workshoppaholebibliotek",
@@ -4012,12 +3930,12 @@
         "calendars": [
           "akershus"
         ],
-        "description": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!\n\nlørdag 16. januar kl. 10:00 - 18:00\n\nLillestrøm kulturskole\n\nLillestrøm\n\nUKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\n\nROCKEKURS | 13–20 ÅR\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\nInstruktører annonseres snart!\n\nTegnekurs Manga 10-14 år\nLyst til å lære å tegne manga?\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\nBli med på mangakurs!\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\n\nTegnekurs - Manga 15-20 år\nTegneverksted - nivå lett øvet\nEr du glad i å tegne? Dette kurset gir deg en innføring i mangas historie og teknikker, og hvordan du kan bygge opp historien og karakterene i din helt egen manga-fortelling! Her får deltakerne tett og personlig oppfølging fra tegneserieskaper Hiwar Nheli. For at alle deltakere skal få fullt utbytte av kurset, så er disse kursene begrenset til kun 10 deltakere. For å kunne delta på dette kurset må du være interessert i manga og ha tegnet litt før.\n\nKurs Breakdance 13-18 år\nVil du lære breaking av en norgesmester?\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\nKurset passer for ungdom mellom 13 og 18 år.\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\n\nMusikkproduksjon med Marcel Basima\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!\n\nWorkshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!: https://sys.ukm.no/2027-lillestrom-workshopsogkursilillestrom/files/2026/11/pexels-pavel-danilyuk-7802616-801x1200.jpg\n\nKontaktpersoner\nAxel Finn Arnesen\nTelefon: 91740823\nE-post: axelarnesen70@gmail.com\n\nIngrid Bølgen Halvorsen\nTelefon: 40847943\nE-post: ingridmargrethebolgen.halvorsen@lillestrom.kommune.no\n\nLars Tranum Arnegaard\nTelefon: 93472551\nE-post: laar03@lillestrom.kommune.no\n\nStian Haslie\nTelefon: 93234597\nE-post: stihasl@skedsmo.kommune.no\n\nStian Borgen\nStian er lokalkontakt i Lillestrøm, og har ansvar for det sosiale opplegget og mat til crew med base på Villa Cara\nTelefon: 97773356\nE-post: stian.borgen@lillestrom.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-lillestrom-workshopsogkursilillestrom",
-        "end": "2027-01-16T18:00:00+01:00",
-        "expires": "2027-01-16T18:00:00+01:00",
+        "description": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!\n\nlørdag 16. januar kl. 12:00 - 17:00\n\nLillestrøm kulturskole\n\nLillestrøm\n\nUKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\n\nROCKEKURS | 13–20 ÅR\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\nInstruktører annonseres snart!\n\nTegnekurs Manga 10-14 år\nLyst til å lære å tegne manga?\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\nBli med på mangakurs!\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\n\nTegnekurs - Manga 15-20 år\nTegneverksted\nEr du glad i å tegne? Dette kurset gir deg en innføring i mangas historie og teknikker, og hvordan du kan bygge opp historien og karakterene i din helt egen manga-fortelling! Her får deltakerne tett og personlig oppfølging fra tegneserieskaper Hiwar Nheli. Kurset passer for alle mellom 15 og 20 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\n\nKurs Breakdance 13-18 år\nVil du lære breaking av en norgesmester?\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\nKurset passer for ungdom mellom 13 og 18 år.\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\n\nMusikkproduksjon med Marcel Basima\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!\n\nWorkshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!: https://sys.ukm.no/2027-lillestrom-workshopsogkursilillestrom/files/2026/11/pexels-pavel-danilyuk-7802616-801x1200.jpg\n\nKontaktpersoner\nAxel Finn Arnesen\nTelefon: 91740823\nE-post: axelarnesen70@gmail.com\n\nIngrid Bølgen Halvorsen\nTelefon: 40847943\nE-post: ingridmargrethebolgen.halvorsen@lillestrom.kommune.no\n\nLars Tranum Arnegaard\nTelefon: 93472551\nE-post: laar03@lillestrom.kommune.no\n\nStian Haslie\nTelefon: 93234597\nE-post: stihasl@skedsmo.kommune.no\n\nStian Borgen\nStian er lokalkontakt i Lillestrøm, og har ansvar for det sosiale opplegget og mat til crew med base på Villa Cara\nTelefon: 97773356\nE-post: stian.borgen@lillestrom.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-lillestrom-workshopsogkursilillestrom",
+        "end": "2027-01-16T17:00:00+01:00",
+        "expires": "2027-01-16T17:00:00+01:00",
         "id": "10015",
         "location": "Lillestrøm kulturskole",
-        "start": "2027-01-16T10:00:00+01:00",
+        "start": "2027-01-16T12:00:00+01:00",
         "status": "CONFIRMED",
         "title": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!",
         "uid": "ukm-arrangement-10015@ukm-kalendere",
@@ -4025,14 +3943,14 @@
       },
       "page": {
         "displayed_times": [
-          "10:00",
-          "18:00"
+          "12:00",
+          "17:00"
         ],
-        "text": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!\n\nlørdag 16. januar kl. 10:00 - 18:00\n\nLillestrøm kulturskole\n\nLillestrøm\n\nUKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\n\nROCKEKURS | 13–20 ÅR\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\nInstruktører annonseres snart!\n\nTegnekurs Manga 10-14 år\nLyst til å lære å tegne manga?\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\nBli med på mangakurs!\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\n\nTegnekurs - Manga 15-20 år\nTegneverksted - nivå lett øvet\nEr du glad i å tegne? Dette kurset gir deg en innføring i mangas historie og teknikker, og hvordan du kan bygge opp historien og karakterene i din helt egen manga-fortelling! Her får deltakerne tett og personlig oppfølging fra tegneserieskaper Hiwar Nheli. For at alle deltakere skal få fullt utbytte av kurset, så er disse kursene begrenset til kun 10 deltakere. For å kunne delta på dette kurset må du være interessert i manga og ha tegnet litt før.\n\nKurs Breakdance 13-18 år\nVil du lære breaking av en norgesmester?\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\nKurset passer for ungdom mellom 13 og 18 år.\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\n\nMusikkproduksjon med Marcel Basima\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!\n\nWorkshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!: https://sys.ukm.no/2027-lillestrom-workshopsogkursilillestrom/files/2026/11/pexels-pavel-danilyuk-7802616-801x1200.jpg\n\nKontaktpersoner\nAxel Finn Arnesen\nTelefon: 91740823\nE-post: axelarnesen70@gmail.com\n\nIngrid Bølgen Halvorsen\nTelefon: 40847943\nE-post: ingridmargrethebolgen.halvorsen@lillestrom.kommune.no\n\nLars Tranum Arnegaard\nTelefon: 93472551\nE-post: laar03@lillestrom.kommune.no\n\nStian Haslie\nTelefon: 93234597\nE-post: stihasl@skedsmo.kommune.no\n\nStian Borgen\nStian er lokalkontakt i Lillestrøm, og har ansvar for det sosiale opplegget og mat til crew med base på Villa Cara\nTelefon: 97773356\nE-post: stian.borgen@lillestrom.kommune.no",
+        "text": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!\n\nlørdag 16. januar kl. 12:00 - 17:00\n\nLillestrøm kulturskole\n\nLillestrøm\n\nUKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\n\nROCKEKURS | 13–20 ÅR\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\nInstruktører annonseres snart!\n\nTegnekurs Manga 10-14 år\nLyst til å lære å tegne manga?\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\nBli med på mangakurs!\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\n\nTegnekurs - Manga 15-20 år\nTegneverksted\nEr du glad i å tegne? Dette kurset gir deg en innføring i mangas historie og teknikker, og hvordan du kan bygge opp historien og karakterene i din helt egen manga-fortelling! Her får deltakerne tett og personlig oppfølging fra tegneserieskaper Hiwar Nheli. Kurset passer for alle mellom 15 og 20 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\n\nKurs Breakdance 13-18 år\nVil du lære breaking av en norgesmester?\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\nKurset passer for ungdom mellom 13 og 18 år.\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\n\nMusikkproduksjon med Marcel Basima\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!\n\nWorkshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!: https://sys.ukm.no/2027-lillestrom-workshopsogkursilillestrom/files/2026/11/pexels-pavel-danilyuk-7802616-801x1200.jpg\n\nKontaktpersoner\nAxel Finn Arnesen\nTelefon: 91740823\nE-post: axelarnesen70@gmail.com\n\nIngrid Bølgen Halvorsen\nTelefon: 40847943\nE-post: ingridmargrethebolgen.halvorsen@lillestrom.kommune.no\n\nLars Tranum Arnegaard\nTelefon: 93472551\nE-post: laar03@lillestrom.kommune.no\n\nStian Haslie\nTelefon: 93234597\nE-post: stihasl@skedsmo.kommune.no\n\nStian Borgen\nStian er lokalkontakt i Lillestrøm, og har ansvar for det sosiale opplegget og mat til crew med base på Villa Cara\nTelefon: 97773356\nE-post: stian.borgen@lillestrom.kommune.no",
         "title": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!"
       },
       "raw": {
-        "beskrivelse": "UKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\r\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\r\n\r\nROCKEKURS | 13–20 ÅR\r\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\r\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\r\nInstruktører annonseres snart!\r\n\r\nTegnekurs Manga 10-14 år\r\nLyst til å lære å tegne manga?\r\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\r\nBli med på mangakurs!\r\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\r\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\r\n\r\nTegnekurs - Manga 15-20 år\r\nTegneverksted - nivå lett øvet\r\nEr du glad i å tegne? Dette kurset gir deg en innføring i mangas historie og teknikker, og hvordan du kan bygge opp historien og karakterene i din helt egen manga-fortelling! Her får deltakerne tett og personlig oppfølging fra tegneserieskaper Hiwar Nheli. For at alle deltakere skal få fullt utbytte av kurset, så er disse kursene begrenset til kun 10 deltakere. For å kunne delta på dette kurset må du være interessert i manga og ha tegnet litt før.\r\n\r\nKurs Breakdance 13-18 år\r\nVil du lære breaking av en norgesmester?\r\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\r\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\r\nKurset passer for ungdom mellom 13 og 18 år.\r\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\r\n\r\nMusikkproduksjon med Marcel Basima\r\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!",
+        "beskrivelse": "UKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\r\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\r\n\r\nROCKEKURS | 13–20 ÅR\r\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\r\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\r\nInstruktører annonseres snart!\r\n\r\nTegnekurs Manga 10-14 år\r\nLyst til å lære å tegne manga?\r\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\r\nBli med på mangakurs!\r\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\r\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\r\n\r\nTegnekurs - Manga 15-20 år\r\nTegneverksted \r\nEr du glad i å tegne? Dette kurset gir deg en innføring i mangas historie og teknikker, og hvordan du kan bygge opp historien og karakterene i din helt egen manga-fortelling! Her får deltakerne tett og personlig oppfølging fra tegneserieskaper Hiwar Nheli. Kurset passer for alle mellom 15 og 20 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\r\n\r\nKurs Breakdance 13-18 år\r\nVil du lære breaking av en norgesmester?\r\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\r\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\r\nKurset passer for ungdom mellom 13 og 18 år.\r\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\r\n\r\nMusikkproduksjon med Marcel Basima\r\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!",
         "fylke": {
           "active": true,
           "attributes": null,
@@ -4070,16 +3988,16 @@
           "timezone_type": 3
         },
         "path": "2027-lillestrom-workshopsogkursilillestrom",
-        "start": 1800093600,
+        "start": 1800100800,
         "start_date": {
-          "date": "2027-01-16 10:00:00.000000",
+          "date": "2027-01-16 12:00:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
         "sted": "Lillestrøm kulturskole",
-        "stop": 1800122400,
+        "stop": 1800118800,
         "stop_date": {
-          "date": "2027-01-16 18:00:00.000000",
+          "date": "2027-01-16 17:00:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
@@ -4618,6 +4536,94 @@
         "calendars": [
           "trondelag"
         ],
+        "description": "DX LAB - January Game Jam\n\ntorsdag 28. januar kl. 15:00 - lørdag 30. januar kl. 16:00\n\nOppdal kulturhus\n\nOppdal\n\nEr du interessert i data og lurer på hvordan videospill lages? I samarbeid med DX Lab Oppdal setter vi opp en workshop hvor du får fullstendig kreativ frihet og hjelp fra erfarne spillutviklere til å lage ditt eget flerspiller-videospill. Alle som ønsker å delta må melde seg på gjennom UKM-systemet, eller ved å kontakte oss ansatte. Oppmøte på Ungdomsklubbem. Detaljert innhold og informasjon om workshopen sendes direkte til deltakerne.\nWorkshopen starter torsdag den 28. januar kl 15:00, og vil holde på utover kvelden, deretter avtales det med ansatte om videre oppmøte for fredag og lørdag. Målet er at et spill blir vist live på storskjerm i Storsalen under UKM-konserten!\nOBS! 7. trinn og oppover, foreldre må godkjenne hvor sent ungdommen kan være med. De ansatte setter opp en timeplan med pauser.\nGjerne ta kontakt med oss om du har spørsmål!\n\nDX LAB - January Game Jam: https://sys.ukm.no/2027-oppdal-dxlab-januarygamejam/files/2026/12/IMG_0402-849x1200.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/5021-10150/\n\nKontaktpersoner\nEric Haugen\nTelefon: 41384477\nE-post: dxlab.oppdal@gmail.com\n\nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@oppdal.kommune.no\n\nPåmeldingsfrist – delta: 27.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-oppdal-dxlab-januarygamejam",
+        "end": "2027-01-30T16:00:00+01:00",
+        "expires": "2027-01-30T16:00:00+01:00",
+        "id": "10150",
+        "location": "Oppdal kulturhus",
+        "start": "2027-01-28T15:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "DX LAB - January Game Jam",
+        "uid": "ukm-arrangement-10150@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-oppdal-dxlab-januarygamejam"
+      },
+      "page": {
+        "displayed_times": [
+          "15:00",
+          "16:00"
+        ],
+        "text": "DX LAB - January Game Jam\n\ntorsdag 28. januar kl. 15:00 - lørdag 30. januar kl. 16:00\n\nOppdal kulturhus\n\nOppdal\n\nEr du interessert i data og lurer på hvordan videospill lages? I samarbeid med DX Lab Oppdal setter vi opp en workshop hvor du får fullstendig kreativ frihet og hjelp fra erfarne spillutviklere til å lage ditt eget flerspiller-videospill. Alle som ønsker å delta må melde seg på gjennom UKM-systemet, eller ved å kontakte oss ansatte. Oppmøte på Ungdomsklubbem. Detaljert innhold og informasjon om workshopen sendes direkte til deltakerne.\nWorkshopen starter torsdag den 28. januar kl 15:00, og vil holde på utover kvelden, deretter avtales det med ansatte om videre oppmøte for fredag og lørdag. Målet er at et spill blir vist live på storskjerm i Storsalen under UKM-konserten!\nOBS! 7. trinn og oppover, foreldre må godkjenne hvor sent ungdommen kan være med. De ansatte setter opp en timeplan med pauser.\nGjerne ta kontakt med oss om du har spørsmål!\n\nDX LAB - January Game Jam: https://sys.ukm.no/2027-oppdal-dxlab-januarygamejam/files/2026/12/IMG_0402-849x1200.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/5021-10150/\n\nKontaktpersoner\nEric Haugen\nTelefon: 41384477\nE-post: dxlab.oppdal@gmail.com\n\nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@oppdal.kommune.no",
+        "title": "DX LAB - January Game Jam"
+      },
+      "raw": {
+        "beskrivelse": "Er du interessert i data og lurer på hvordan videospill lages? I samarbeid med DX Lab Oppdal setter vi opp en workshop hvor du får fullstendig kreativ frihet og hjelp fra erfarne spillutviklere til å lage ditt eget flerspiller-videospill. Alle som ønsker å delta må melde seg på gjennom UKM-systemet, eller ved å kontakte oss ansatte. Oppmøte på Ungdomsklubbem. Detaljert innhold og informasjon om workshopen sendes direkte til deltakerne. \r\nWorkshopen starter torsdag den 28. januar kl 15:00, og vil holde på utover kvelden, deretter avtales det med ansatte om videre oppmøte for fredag og lørdag. Målet er at et spill blir vist live på storskjerm i Storsalen under UKM-konserten!\r\nOBS! 7. trinn og oppover, foreldre må godkjenne hvor sent ungdommen kan være med. De ansatte setter opp en timeplan med pauser.\r\nGjerne ta kontakt med oss om du har spørsmål!",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 50,
+          "kommuner": {
+            "id": null
+          },
+          "link": "trondelag",
+          "navn": "Trøndelag - Trööndelage",
+          "nettverk_omrade": null
+        },
+        "id": 10150,
+        "kommuner": [
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5021,
+            "navn": "Oppdal",
+            "path": "/oppdal/"
+          }
+        ],
+        "navn": "DX LAB - January Game Jam",
+        "paamelding_lenker": [
+          {
+            "id": 5021,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5021-10150/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1801094340,
+        "paameldingsfrist_1_date": {
+          "date": "2027-01-27 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1805369160,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-18 11:26:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-oppdal-dxlab-januarygamejam",
+        "start": 1801148400,
+        "start_date": {
+          "date": "2027-01-28 15:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "Oppdal kulturhus",
+        "stop": 1801324800,
+        "stop_date": {
+          "date": "2027-01-30 16:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-oppdal-dxlab-januarygamejam/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
+          "trondelag"
+        ],
         "description": "UKM Oppdal 2027\n\ntorsdag 28. januar kl. 15:00 - lørdag 30. januar kl. 20:00\n\nOppdal kulturhus\n\nOppdal\n\nDa er datoen satt for vår lokalfestival på Oppdal 2027! Spenn dere fast for vi kickstarter året med kultur og musikk med festival 28.-30. januar. Påmelding åpner samme dag som vårt kickoff-arrangement på Oppdal Ungdomsklubb den 06. November. Ses der!\nKlikk inn på påmeldingsskjemaet og meld deg på! Man kan enten vise frem noe, enten det er teater, musikk, kunst eller dans. Eller melde seg på og bidra til festivalen som arrangør, media, konferansierer osv. Og svaret er JA, man kan gjøre begge deler!\n\nUKM Oppdal 2027: https://sys.ukm.no/2027-oppdal-ukmoppdal2027/files/2026/10/IMG_0370-1200x661.jpeg\n\nhttps://delta.ukm.no/ukmid/pamelding/5021-9960/\n\nKontaktpersoner\nJørn Hoel\nTelefon: 99151503\nE-post: jorn.hoel@oppdal.kommune.no\n\nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune.no\n\nTone Norbeck\nTelefon: 95776519\nE-post: tone.norbeck@oppdal.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@oppdal.kommune.no\n\nPåmeldingsfrist – delta: 15.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027",
         "end": "2027-01-30T20:00:00+01:00",
         "expires": "2027-01-30T20:00:00+01:00",
@@ -4779,94 +4785,6 @@
         },
         "type": "kommune",
         "url": "https://sys.ukm.no/2027-bokn-ukmbokn-kickoff2027/",
-        "utvidet_gui": false
-      }
-    },
-    {
-      "event": {
-        "all_day": false,
-        "calendars": [
-          "trondelag"
-        ],
-        "description": "DX LAB - January Game Jam\n\ntorsdag 28. januar kl. 18:00 - 22:00\n\nOppdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5021-10150/\n\nKontaktpersoner\nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@oppdal.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-oppdal-dxlab-januarygamejam",
-        "end": "2027-01-28T22:00:00+01:00",
-        "expires": "2027-01-28T22:00:00+01:00",
-        "id": "10150",
-        "location": ", Oppdal",
-        "start": "2027-01-28T18:00:00+01:00",
-        "status": "CONFIRMED",
-        "title": "DX LAB - January Game Jam",
-        "uid": "ukm-arrangement-10150@ukm-kalendere",
-        "url": "https://www.ukm.no/arrangement/2027-oppdal-dxlab-januarygamejam"
-      },
-      "page": {
-        "displayed_times": [
-          "18:00",
-          "22:00"
-        ],
-        "text": "DX LAB - January Game Jam\n\ntorsdag 28. januar kl. 18:00 - 22:00\n\nOppdal\n\nhttps://delta.ukm.no/ukmid/pamelding/5021-10150/\n\nKontaktpersoner\nSigurd Rønning\nTelefon: 94410913\nE-post: Sigurd.ronning@oppdal.kommune.no\n\nUgne Kristina Furunes\nTelefon: 47251419\nE-post: ugne.furunes@oppdal.kommune.no",
-        "title": "DX LAB - January Game Jam"
-      },
-      "raw": {
-        "beskrivelse": "",
-        "fylke": {
-          "active": true,
-          "attributes": null,
-          "fake": false,
-          "id": 50,
-          "kommuner": {
-            "id": null
-          },
-          "link": "trondelag",
-          "navn": "Trøndelag - Trööndelage",
-          "nettverk_omrade": null
-        },
-        "id": 10150,
-        "kommuner": [
-          {
-            "fylke_id": 50,
-            "fylke_navn": "Trøndelag - Trööndelage",
-            "id": 5021,
-            "navn": "Oppdal",
-            "path": "/oppdal/"
-          }
-        ],
-        "navn": "DX LAB - January Game Jam",
-        "paamelding_lenker": [
-          {
-            "id": 5021,
-            "lenke": "https://delta.ukm.no/ukmid/pamelding/5021-10150/",
-            "type": "kommune"
-          }
-        ],
-        "paameldingsfrist_1": 1805369160,
-        "paameldingsfrist_1_date": {
-          "date": "2027-03-18 11:26:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "paameldingsfrist_2": 1805369160,
-        "paameldingsfrist_2_date": {
-          "date": "2027-03-18 11:26:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "path": "2027-oppdal-dxlab-januarygamejam",
-        "start": 1801159200,
-        "start_date": {
-          "date": "2027-01-28 18:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "sted": "",
-        "stop": 1801173600,
-        "stop_date": {
-          "date": "2027-01-28 22:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "type": "kommune",
-        "url": "https://sys.ukm.no/2027-oppdal-dxlab-januarygamejam/",
         "utvidet_gui": false
       }
     },
@@ -12802,7 +12720,7 @@
         "calendars": [
           "trondelag"
         ],
-        "description": "UKM Nærøysund 2027\n\nlørdag 6. mars kl. 16:00 - 19:00\n\nNærøysund kulturhus\n\nNærøysund\n\nUKM Nærøysund 2027 – Påmeldingen er ÅPEN!\n\nEr du mellom 10 - 20 år og har lyst til å vise fram det du brenner for?\nMeld deg på med musikk, dans, teater, kunst, foto/film, dikt, media – eller som arrangør! Scenen og galleriet er ditt!\n\nLørdag 06. mars kl. 16:00\nNærøysund Kulturhus, Kolvereid\n\nVi gleder oss til å se akkurat DEG på UKM!\n\nFrist for påmelding er 19.02.27\n\nhttps://delta.ukm.no/ukmid/pamelding/5060-9891/\n\nKontaktpersoner\nChasmine Fay Roma Tangen\nTelefon: 97862761\nE-post: chasmine.tangen@naroysund.kommune.no\n\nLars Rune Sporildnes\nTelefon: 47235398\nE-post: lars.sporildnes@naroysund.kommune.no\n\nStine Barstad Holm\nTelefon: 47687648\nE-post: stine.holm@naroysund.kommune.no\n\nPåmeldingsfrist – delta: 19.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 19.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027",
+        "description": "UKM Nærøysund 2027\n\nlørdag 6. mars kl. 16:00 - 19:00\n\nNærøysund kulturhus\n\nNærøysund\n\nUKM Nærøysund 2027 – Påmeldingen er ÅPEN!\n\nEr du mellom 10 - 20 år og har lyst til å vise fram det du brenner for?\nMeld deg på med musikk, dans, teater, kunst, foto/film, dikt, media – eller som arrangør! Scenen og galleriet er ditt!\n\nLørdag 06. mars kl. 16:00\nNærøysund Kulturhus, Kolvereid\n\nVi gleder oss til å se akkurat DEG på UKM!\n\nFrist for påmelding er 15.02.27\n\nhttps://delta.ukm.no/ukmid/pamelding/5060-9891/\n\nKontaktpersoner\nChasmine Fay Roma Tangen\nTelefon: 97862761\nE-post: chasmine.tangen@naroysund.kommune.no\n\nLars Rune Sporildnes\nTelefon: 47235398\nE-post: lars.sporildnes@naroysund.kommune.no\n\nStine Barstad Holm\nTelefon: 47687648\nE-post: stine.holm@naroysund.kommune.no\n\nPåmeldingsfrist – delta: 15.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 15.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027",
         "end": "2027-03-06T19:00:00+01:00",
         "expires": "2027-03-06T19:00:00+01:00",
         "id": "9891",
@@ -12818,11 +12736,11 @@
           "16:00",
           "19:00"
         ],
-        "text": "UKM Nærøysund 2027\n\nlørdag 6. mars kl. 16:00 - 19:00\n\nNærøysund kulturhus\n\nNærøysund\n\nUKM Nærøysund 2027 – Påmeldingen er ÅPEN!\n\nEr du mellom 10 - 20 år og har lyst til å vise fram det du brenner for?\nMeld deg på med musikk, dans, teater, kunst, foto/film, dikt, media – eller som arrangør! Scenen og galleriet er ditt!\n\nLørdag 06. mars kl. 16:00\nNærøysund Kulturhus, Kolvereid\n\nVi gleder oss til å se akkurat DEG på UKM!\n\nFrist for påmelding er 19.02.27\n\nhttps://delta.ukm.no/ukmid/pamelding/5060-9891/\n\nKontaktpersoner\nChasmine Fay Roma Tangen\nTelefon: 97862761\nE-post: chasmine.tangen@naroysund.kommune.no\n\nLars Rune Sporildnes\nTelefon: 47235398\nE-post: lars.sporildnes@naroysund.kommune.no\n\nStine Barstad Holm\nTelefon: 47687648\nE-post: stine.holm@naroysund.kommune.no",
+        "text": "UKM Nærøysund 2027\n\nlørdag 6. mars kl. 16:00 - 19:00\n\nNærøysund kulturhus\n\nNærøysund\n\nUKM Nærøysund 2027 – Påmeldingen er ÅPEN!\n\nEr du mellom 10 - 20 år og har lyst til å vise fram det du brenner for?\nMeld deg på med musikk, dans, teater, kunst, foto/film, dikt, media – eller som arrangør! Scenen og galleriet er ditt!\n\nLørdag 06. mars kl. 16:00\nNærøysund Kulturhus, Kolvereid\n\nVi gleder oss til å se akkurat DEG på UKM!\n\nFrist for påmelding er 15.02.27\n\nhttps://delta.ukm.no/ukmid/pamelding/5060-9891/\n\nKontaktpersoner\nChasmine Fay Roma Tangen\nTelefon: 97862761\nE-post: chasmine.tangen@naroysund.kommune.no\n\nLars Rune Sporildnes\nTelefon: 47235398\nE-post: lars.sporildnes@naroysund.kommune.no\n\nStine Barstad Holm\nTelefon: 47687648\nE-post: stine.holm@naroysund.kommune.no",
         "title": "UKM Nærøysund 2027"
       },
       "raw": {
-        "beskrivelse": "UKM Nærøysund 2027 – Påmeldingen er ÅPEN! \r\n\r\nEr du mellom 10 - 20 år og har lyst til å vise fram det du brenner for? \r\nMeld deg på med musikk, dans, teater, kunst, foto/film, dikt, media – eller som arrangør! Scenen og galleriet er ditt!\r\n\r\nLørdag 06. mars kl. 16:00\r\nNærøysund Kulturhus, Kolvereid\r\n\r\nVi gleder oss til å se akkurat DEG på UKM!\r\n\r\nFrist for påmelding er 19.02.27",
+        "beskrivelse": "UKM Nærøysund 2027 – Påmeldingen er ÅPEN! \r\n\r\nEr du mellom 10 - 20 år og har lyst til å vise fram det du brenner for? \r\nMeld deg på med musikk, dans, teater, kunst, foto/film, dikt, media – eller som arrangør! Scenen og galleriet er ditt!\r\n\r\nLørdag 06. mars kl. 16:00\r\nNærøysund Kulturhus, Kolvereid\r\n\r\nVi gleder oss til å se akkurat DEG på UKM!\r\n\r\nFrist for påmelding er 15.02.27",
         "fylke": {
           "active": true,
           "attributes": null,
@@ -12853,15 +12771,15 @@
             "type": "kommune"
           }
         ],
-        "paameldingsfrist_1": 1803081540,
+        "paameldingsfrist_1": 1802735940,
         "paameldingsfrist_1_date": {
-          "date": "2027-02-19 23:59:00.000000",
+          "date": "2027-02-15 23:59:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
-        "paameldingsfrist_2": 1803081540,
+        "paameldingsfrist_2": 1802735940,
         "paameldingsfrist_2_date": {
-          "date": "2027-02-19 23:59:00.000000",
+          "date": "2027-02-15 23:59:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
@@ -20618,5 +20536,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-18T10:38:44.344894+00:00"
+  "generated_at": "2026-12-19T10:07:54.038145+00:00"
 }
