@@ -1,57 +1,8 @@
 {
-  "antall_arrangementer": 194,
-  "antall_deltakernavn_i_innslag": 256,
-  "antall_innslag": 710,
+  "antall_arrangementer": 193,
+  "antall_deltakernavn_i_innslag": 262,
+  "antall_innslag": 718,
   "arrangementer": [
-    {
-      "antall_innslag": 5,
-      "arrangement_id": "10017",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-hole-manga-workshoppaholebibliotek",
-      "innslag": [
-        {
-          "beskrivelse": "",
-          "deltakernavn": [
-            "Emma Hallberg"
-          ],
-          "id": "262510",
-          "navn": "Emma Hallberg"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [
-            "Hanne Kari Snoen"
-          ],
-          "id": "262863",
-          "navn": "Hanne Kari Snoen"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [
-            "Heine Felberg Johnsen"
-          ],
-          "id": "262528",
-          "navn": "Heine Felberg Johnsen"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [
-            "Thomas André Moen"
-          ],
-          "id": "262529",
-          "navn": "Thomas André Moen"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [
-            "Vladimir Nosenko"
-          ],
-          "id": "262998",
-          "navn": "Vladimir Nosenko"
-        }
-      ],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10017",
-      "navn": "Manga-workshop på Hole bibliotek"
-    },
     {
       "antall_innslag": 10,
       "arrangement_id": "9890",
@@ -146,7 +97,7 @@
       "navn": "Foto Workshop med Petter Wikøren"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "9988",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-kongsberg-workshopistreaming",
       "innslag": [
@@ -154,6 +105,12 @@
           "beskrivelse": "",
           "deltakernavn": [],
           "id": "263188",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "263310",
           "navn": "Person innslag"
         }
       ],
@@ -565,7 +522,7 @@
       "navn": "UKM-festivalen i Vestfold"
     },
     {
-      "antall_innslag": 37,
+      "antall_innslag": 39,
       "arrangement_id": "9977",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-aure-smola-ukmaureogsmola2027",
       "innslag": [
@@ -710,6 +667,14 @@
           "navn": "FotoMartin"
         },
         {
+          "beskrivelse": "Jeg liker å holde på med kreativitet, og spesielt artig med kunst er å lage forskjellige tegninger.",
+          "deltakernavn": [
+            "Håkon Follestad Ørbog"
+          ],
+          "id": "263270",
+          "navn": "Håkon Follestad Ørbog"
+        },
+        {
           "beskrivelse": "Jeg liker å male, og maler ofte hjemme. Jeg har hatt mange store prosjekt som har blitt gjennomført.",
           "deltakernavn": [
             "Ida Regine Meese"
@@ -777,6 +742,14 @@
           ],
           "id": "262729",
           "navn": "Les Dix Étoiles"
+        },
+        {
+          "beskrivelse": "Jeg liker og spille gitar",
+          "deltakernavn": [
+            "Madeleine Sletta"
+          ],
+          "id": "263313",
+          "navn": "Madeleine"
         },
         {
           "beskrivelse": ".",
@@ -1168,7 +1141,7 @@
       "navn": "BOKN - KICK OFF 2027"
     },
     {
-      "antall_innslag": 50,
+      "antall_innslag": 51,
       "arrangement_id": "9868",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-asker-asker",
       "innslag": [
@@ -1272,6 +1245,12 @@
           "beskrivelse": "Jeg er med i styre på klubben på sætre",
           "deltakernavn": [],
           "id": "262993",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Jeg jobbet på UKM Norge Asker i fjor, hvor jeg hjalp til med å ta imot folk, slippe inn besøkende og sørge for at ting var organisert. Jeg trivdes veldig godt med å jobbe der og ble kjent med mange av de som jobber der. Jeg har derfor litt erfaring fra før og kjenner allerede flere i teamet. Jeg er positiv og liker å hjelpe til der det trengs. Jeg ønsker veldig gjerne å være med igjen i 2027!",
+          "deltakernavn": [],
+          "id": "263298",
           "navn": "Arrangør innslag"
         },
         {
@@ -1485,7 +1464,7 @@
       "navn": "Workshop i hennamaling på Holmlia Kulturhavn"
     },
     {
-      "antall_innslag": 30,
+      "antall_innslag": 31,
       "arrangement_id": "9900",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland",
       "innslag": [
@@ -1505,6 +1484,15 @@
           ],
           "id": "262423",
           "navn": "Alma"
+        },
+        {
+          "beskrivelse": "Vi er to sparkly unicorns, vi er som twins og vi veit ikkje heilt kva meir vi skal skrive, anna at vi er glad heile tiden, i kverandre og i UKM",
+          "deltakernavn": [
+            "Alma Dagestad",
+            "Emma Meyer Eide"
+          ],
+          "id": "263140",
+          "navn": "Alma og Emma"
         },
         {
           "beskrivelse": "Heii jeg heter Anke! Jeg har veldig lyst til å jobbe på Ukm, jeg er snill og hjelpsom mot andre! Jeg har stått mye i kiosk og diverse på håndball dugnader men, eg har veldig lyst og vere med i år og hjelpe dere med hva som helst!",
@@ -2279,7 +2267,7 @@
       "navn": "UKM Stryn 2027"
     },
     {
-      "antall_innslag": 11,
+      "antall_innslag": 10,
       "arrangement_id": "9820",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-ardal-ukmardal2027",
       "innslag": [
@@ -2299,12 +2287,6 @@
           "beskrivelse": "",
           "deltakernavn": [],
           "id": "262458",
-          "navn": "Musikk innslag"
-        },
-        {
-          "beskrivelse": "Eg forelska meg i sjangeren jazz etter eg sang From The Start av Laufey på min første UKM. Sidan da, er jazz sjangeren den eg syng mest på. Har sunget med den ikoniske «Jazz Trio».",
-          "deltakernavn": [],
-          "id": "262505",
           "navn": "Musikk innslag"
         },
         {
@@ -2543,7 +2525,7 @@
       "navn": "Kvam 2027"
     },
     {
-      "antall_innslag": 17,
+      "antall_innslag": 18,
       "arrangement_id": "9911",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gausdal-oyer-oyer",
       "innslag": [
@@ -2648,6 +2630,12 @@
           "deltakernavn": [],
           "id": "263153",
           "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "En kreativ og rar person?",
+          "deltakernavn": [],
+          "id": "263314",
+          "navn": "Utstilling innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9911",
@@ -3269,7 +3257,7 @@
       "navn": "UKM Bjørnafjorden 2027"
     },
     {
-      "antall_innslag": 11,
+      "antall_innslag": 12,
       "arrangement_id": "9851",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten",
       "innslag": [
@@ -3337,6 +3325,12 @@
           "beskrivelse": "Jeg elsker og synge på scena",
           "deltakernavn": [],
           "id": "262156",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg dr en transperson og jeg har ikke startet med testosteron enda. Jeg har aldri sunget offentlig før og har vært veldig redd for å opptre og synge foran andre, men jeg skal gjøre mitt beste.Jeg tenker UKM er en bra sjanse.",
+          "deltakernavn": [],
+          "id": "263306",
           "navn": "Musikk innslag"
         }
       ],
@@ -3576,7 +3570,7 @@
       "navn": "Stavanger"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "9913",
       "arrangement_url": "https://www.ukm.no/arrangement/2026-kongsberg-kongsberg",
       "innslag": [
@@ -3585,6 +3579,12 @@
           "deltakernavn": [],
           "id": "262010",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Jeg har spilt piano i 3 år, og skal fremmføre clair de lune",
+          "deltakernavn": [],
+          "id": "263311",
+          "navn": "Musikk innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9913",
@@ -3607,7 +3607,7 @@
       "navn": "Høyanger"
     },
     {
-      "antall_innslag": 9,
+      "antall_innslag": 10,
       "arrangement_id": "9954",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-rana-ukmmoirana2027",
       "innslag": [
@@ -3631,7 +3631,7 @@
           "navn": "Aurora nilsson"
         },
         {
-          "beskrivelse": "Vi er elever under Balance Mosjøen Danseforening. 2 av oss har danset før på UKM, året før dette. Vi syntest det var en så koselig opplevelse, at vi hadde lyst å få med oss fler til å danse med oss under UKM 2027.\nVi skal danse en dans som er koregrafert av oss selv. Vi skal vise et ganske trist tema, men vi vil vise dette temaet i dans. Det kan være mange som føler seg truffet av dette temaet, noen du skjenner, eller deg selv.\nMange av oss har danset siden vi var veldig små (over 10 år). Og vi alle liker hvordan det er så befriende å danse, å dette vil vi vise videre til andre på UKM.",
+          "beskrivelse": "Vi er noen som elsker å danse. Vi alle har gått på dansing lenge, og alle er en del av Balance Mosjøen Danseforening.",
           "deltakernavn": [
             "Lilliana Marken",
             "Malin Ottesen",
@@ -3639,8 +3639,20 @@
             "Nora Vinje",
             "Ylva Paulsen"
           ],
-          "id": "261926",
-          "navn": "Dansegruppe: Force De Danse, Dans: 116 123"
+          "id": "263294",
+          "navn": "Force De Dans"
+        },
+        {
+          "beskrivelse": "Vi er en dansegruppe fra Balance mosjøen danseforening.",
+          "deltakernavn": [
+            "Lilliana Marken",
+            "Malin Ottesen",
+            "Mie Lund-Molin",
+            "Nora Vinje",
+            "Ylva Paulsen"
+          ],
+          "id": "263296",
+          "navn": "Force de dans"
         },
         {
           "beskrivelse": "",
@@ -4264,7 +4276,7 @@
       "navn": "Bykle og Valle"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10023",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-namsos-namsoslokalfestival2027",
       "innslag": [
@@ -4275,6 +4287,14 @@
           ],
           "id": "263021",
           "navn": "Heine Vikan"
+        },
+        {
+          "beskrivelse": "jeg har vært arrangør på ukm i fjor, da jeg var scenearbeider og artistvert",
+          "deltakernavn": [
+            "Ola Martin Landsem"
+          ],
+          "id": "263293",
+          "navn": "Ola Martin Landsem"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10023",
@@ -4537,10 +4557,16 @@
       "navn": "Nordre Follo UKM"
     },
     {
-      "antall_innslag": 4,
+      "antall_innslag": 7,
       "arrangement_id": "10034",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger",
       "innslag": [
+        {
+          "beskrivelse": "Jeg har veldig lite erfaring med lys",
+          "deltakernavn": [],
+          "id": "263303",
+          "navn": "Arrangør innslag"
+        },
         {
           "beskrivelse": "Tatt bilder siden jeg var rundt 12, tar mye bilder av fly, konsert om jeg kan, bil og mange andre ting, var med helt til landsfinale UKM ifjor.",
           "deltakernavn": [],
@@ -4554,6 +4580,12 @@
           "navn": "Musikk innslag"
         },
         {
+          "beskrivelse": "Eg er ein gutt :)",
+          "deltakernavn": [],
+          "id": "262369",
+          "navn": "Utstilling innslag"
+        },
+        {
           "beskrivelse": "Gut ved svelgen kunstklubb",
           "deltakernavn": [],
           "id": "262370",
@@ -4563,6 +4595,12 @@
           "beskrivelse": "14, har vore med før og elskar å male",
           "deltakernavn": [],
           "id": "262633",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Eg er ein gutt",
+          "deltakernavn": [],
+          "id": "263302",
           "navn": "Utstilling innslag"
         }
       ],
@@ -5124,10 +5162,19 @@
       "navn": "SHOW MOSS"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "10130",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-storfjord-omasvuotna-omasvuono-storfjord-omasvuotna-omasvuono",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Jeg har jobbet en gang før som lysoperatør på UKM og har erfaring fra en del skolearrangementer.",
+          "deltakernavn": [
+            "Mads Andersen"
+          ],
+          "id": "263300",
+          "navn": "Mads Andersen"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10130",
       "navn": "Storfjord - Omasvuotna - Omasvuono"
     },
@@ -6363,5 +6410,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-19T10:07:54.038145+00:00"
+  "oppdatert": "2026-12-20T10:14:00.943266+00:00"
 }

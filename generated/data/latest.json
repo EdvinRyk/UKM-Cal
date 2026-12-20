@@ -3112,94 +3112,6 @@
       "event": {
         "all_day": false,
         "calendars": [
-          "buskerud"
-        ],
-        "description": "Manga-workshop på Hole bibliotek\n\nlørdag 19. desember kl. 10:30 - 14:00\n\nHole Bibliotek\n\nHole\n\nNy runde med MANGA-workshop på Hole Bibliotek!\nGRATIS å delta på, og deltakerne får også lunsj.\n\nUKM-workshop i MANGA-tegning med Hiwar\nLørdag 19.november - 1030-1400\nAldersgruppe: 7.-10.trinn\nMaks antall: 15\nPåmeldingsfrist: 09.desember\n\nHiwar har laget svart/hvitt-manga; Mantikorens Kongerike, utgitt av Outland.\nHan jobber også som tegneserielærer på Bjerkely Folkehøyskole.\n\nManga-workshop på Hole bibliotek: https://sys.ukm.no/2026-hole-manga-workshoppaholebibliotek/files/2026/11/Hiwar-Nheli-Forfatterportrett_med-bok-1200x900.png\n\nhttps://delta.ukm.no/ukmid/pamelding/3310-10017/\n\nKontaktpersoner\nAnders Marius Blystad\nTelefon: 93235117\nE-post: Anders.Blystad@gran.kommune.no\n\nMarthe Haugan Bekkemoen\nTelefon: 90946737\nE-post: marthe.bekkemoen@hole.kommune.no\n\nOle Kristian Breili\nTelefon: 41557741\nE-post: ole.breili@hole.kommune.no\n\nPåmeldingsfrist – delta: 09.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2026-hole-manga-workshoppaholebibliotek",
-        "end": "2026-12-19T14:00:00+01:00",
-        "expires": "2026-12-19T14:00:00+01:00",
-        "id": "10017",
-        "location": "Hole Bibliotek",
-        "start": "2026-12-19T10:30:00+01:00",
-        "status": "CONFIRMED",
-        "title": "Manga-workshop på Hole bibliotek",
-        "uid": "ukm-arrangement-10017@ukm-kalendere",
-        "url": "https://www.ukm.no/arrangement/2026-hole-manga-workshoppaholebibliotek"
-      },
-      "page": {
-        "displayed_times": [
-          "10:30",
-          "14:00"
-        ],
-        "text": "Manga-workshop på Hole bibliotek\n\nlørdag 19. desember kl. 10:30 - 14:00\n\nHole Bibliotek\n\nHole\n\nNy runde med MANGA-workshop på Hole Bibliotek!\nGRATIS å delta på, og deltakerne får også lunsj.\n\nUKM-workshop i MANGA-tegning med Hiwar\nLørdag 19.november - 1030-1400\nAldersgruppe: 7.-10.trinn\nMaks antall: 15\nPåmeldingsfrist: 09.desember\n\nHiwar har laget svart/hvitt-manga; Mantikorens Kongerike, utgitt av Outland.\nHan jobber også som tegneserielærer på Bjerkely Folkehøyskole.\n\nManga-workshop på Hole bibliotek: https://sys.ukm.no/2026-hole-manga-workshoppaholebibliotek/files/2026/11/Hiwar-Nheli-Forfatterportrett_med-bok-1200x900.png\n\nhttps://delta.ukm.no/ukmid/pamelding/3310-10017/\n\nKontaktpersoner\nAnders Marius Blystad\nTelefon: 93235117\nE-post: Anders.Blystad@gran.kommune.no\n\nMarthe Haugan Bekkemoen\nTelefon: 90946737\nE-post: marthe.bekkemoen@hole.kommune.no\n\nOle Kristian Breili\nTelefon: 41557741\nE-post: ole.breili@hole.kommune.no",
-        "title": "Manga-workshop på Hole bibliotek"
-      },
-      "raw": {
-        "beskrivelse": "Ny runde med MANGA-workshop på Hole Bibliotek!\r\nGRATIS å delta på, og deltakerne får også lunsj. \r\n\r\nUKM-workshop i MANGA-tegning med Hiwar\r\nLørdag 19.november - 1030-1400\r\nAldersgruppe: 7.-10.trinn\r\nMaks antall: 15\r\nPåmeldingsfrist: 09.desember\r\n\r\nHiwar har laget svart/hvitt-manga; Mantikorens Kongerike, utgitt av Outland. \r\nHan jobber også som tegneserielærer på Bjerkely Folkehøyskole.",
-        "fylke": {
-          "active": true,
-          "attributes": null,
-          "fake": false,
-          "id": 33,
-          "kommuner": {
-            "id": null
-          },
-          "link": "buskerud",
-          "navn": "Buskerud",
-          "nettverk_omrade": null
-        },
-        "id": 10017,
-        "kommuner": [
-          {
-            "fylke_id": 33,
-            "fylke_navn": "Buskerud",
-            "id": 3310,
-            "navn": "Hole",
-            "path": "/hole/"
-          }
-        ],
-        "navn": "Manga-workshop på Hole bibliotek",
-        "paamelding_lenker": [
-          {
-            "id": 3310,
-            "lenke": "https://delta.ukm.no/ukmid/pamelding/3310-10017/",
-            "type": "kommune"
-          }
-        ],
-        "paameldingsfrist_1": 1796860740,
-        "paameldingsfrist_1_date": {
-          "date": "2026-12-09 23:59:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "paameldingsfrist_2": 1801919729,
-        "paameldingsfrist_2_date": {
-          "date": "2027-02-06 13:15:29.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "path": "2026-hole-manga-workshoppaholebibliotek",
-        "start": 1797676200,
-        "start_date": {
-          "date": "2026-12-19 10:30:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "sted": "Hole Bibliotek",
-        "stop": 1797688800,
-        "stop_date": {
-          "date": "2026-12-19 14:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "type": "kommune",
-        "url": "https://sys.ukm.no/2026-hole-manga-workshoppaholebibliotek/",
-        "utvidet_gui": false
-      }
-    },
-    {
-      "event": {
-        "all_day": false,
-        "calendars": [
           "telemark"
         ],
         "description": "CREW - Tokke og Vinje\n\nlørdag 19. desember kl. 12:00 - lørdag 13. mars kl. 22:00\n\nVinje, Tokke\n\nUKM-Crew – bli med bak scena!\n\nUKM står for Ung-Kultur-Møtast og UKM-Crew er ei gruppe ungdom som møtest jamleg for å lære korleis ein arrangerer konsertar, workshops og sceneproduksjonar. Du treng ikkje kunne noko frå før. Det viktigaste er at du er nysgjerrig, har lyst til å lære og vil vere med i eit godt fellesskap.\n\nMe har stort fokus på det sosiale, samarbeid og å bli trygge på kvarandre. På samlingane jobbar me saman med ulike oppgåver, lærer nye ting og planlegg UKM i Tokke og Vinje. Målet er at crewet skal vere med og styre heile UKM i mars!\n\nKva kan du gjere i UKM-Crew?\n\nDet finst mange roller, og me treng ungdom med ulike interesser og styrkar:\n\n- Lyd og lys\n- Rigging av scene og utstyr\n- Planlegging og organisering\n- Kontakt med deltakarar og workshophaldarar\n- Søknader og økonomi\n- Kunstutstillingar og dekor\n- Konferansier og programleiing\n- Praktiske oppgåver under arrangement\n\nKanskje veit du akkurat kva du har lyst til. Kanskje anar du ikkje kva noko av dette er. Begge delar er heilt greitt! Me finn ei oppgåve som passar for deg.\n\nMen ver førebudd: Du kjem til å jobbe. Du kjem til å bere, rigge, planleggje og stå på når festivalen går av stabelen. Du kan bli sliten i både rygg og bein, men du kjem også til å lære mykje, få nye vener og oppleve ting dei færraste ungdomar får vere med på. Dette er kanskje det næraste ein ungdom kjem Kompani Lauritzen!\n\nKvifor vere med?\n\nI fjor blei Vinje kåra til Årets UKM-kommune i Telemark på grunn av satsinga på ungdomscrew. Nokre av ungdomane fekk òg vere med på UKM Landsfestivalen i Trondheim og jobbe i ei stor profesjonell produksjon.\n\nI år er Tokke med på laget, og saman skal me bli endå sterkare!\n\nPraktisk informasjon:\n\nDet er avgrensa tal på plassar i UKM-Crew, så du må melde deg på for å vere med.\n\nFram til lokalfestivalen blir det 4 samlingar, med oppstart 7. november. Etter påmelding får du tilsendt semesterplan.\n\nSamlingane blir på laurdagar og inneheld:\n\n- Sosiale aktivitetar\n- Kurs og opplæring\n- Arbeid og planlegging\n- Mat og moro\n\nViktig å vite:\n\n✅ UKM er alltid rusfritt.\n\n✅ Du må vere så sjølvstendig at du kan overnatte utan føresette.\n\n✅ Du vil få ansvar, og det er viktig at du er villig til å ta det ansvaret.\n\n✅ Det vil alltid vere vaksne til stades.\n\n✅ Aldersgrense: frå 8. klasse til og med 20 år.\n\nCREW - Tokke og Vinje: https://sys.ukm.no/2026-tokke-vinje-crew-tokkeogvinje/files/2026/09/1000011069-1.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4036-9890/\n\nKontaktpersoner\nJardar Østbø Juberg\nTelefon: 99412608\nE-post: jardar.ostbo.juberg@tokke.kommune.no\n\nStine Mondal Ljostad\nTelefon: 90873194\nE-post: stine.ljostad@vinje.kommune.no\n\nPåmelding – Tokke: https://delta.ukm.no/ukmid/pamelding/4034-9890/\nPåmeldingsfrist – delta: 25.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 25.12.2026 kl. 11:51\nArrangementsside: https://www.ukm.no/arrangement/2026-tokke-vinje-crew-tokkeogvinje",
@@ -20536,5 +20448,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-19T10:07:54.038145+00:00"
+  "generated_at": "2026-12-20T10:14:00.943266+00:00"
 }
