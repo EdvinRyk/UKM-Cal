@@ -391,7 +391,7 @@
       "calendars": [
         "oslo"
       ],
-      "description": "Frist for å melde seg på bak scenen til Nordstrand.\nPåmeldingsfrist: 21.12.2026 kl. 23:59 (norsk tid).\n\nNordstrand\n\nfredag 5. februar kl. 18:00 - 22:00\n\nLambertseter fritidsklubb\n\nUKM Nordstrand er en møteplass for unge som ønsker å vise fram det de brenner for. Her kan ungdom delta med musikk, dans, kunst, film og andre kreative uttrykk, og få muligheten til å møte andre unge og dele talentene sine.\n\nhttps://delta.ukm.no/ukmid/pamelding/308-9880/\n\nKontaktpersoner\nAbid Albarkane\nTelefon: 96818926\nE-post: abid.albarkane@bns.oslo.kommune.no\n\nElise Breivik Skarbø\nTelefon: 99093836\nE-post: elise.breivik.skarbo@bns.oslo.kommune.no\n\nPåmeldingsfrist – delta: 21.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 21.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-nordstrand-nordstrand",
+      "description": "Frist for å melde seg på bak scenen til Nordstrand.\nPåmeldingsfrist: 21.12.2026 kl. 23:59 (norsk tid).\n\nNordstrand\n\nfredag 5. februar kl. 18:00 - 22:00\n\nLambertseter fritidsklubb\n\nUKM Nordstrand er en møteplass for unge som ønsker å vise fram det de brenner for. Her kan ungdom delta med musikk, dans, kunst, film og andre kreative uttrykk, og få muligheten til å møte andre unge og dele talentene sine.\n\nKontaktpersoner\nAbid Albarkane\nTelefon: 96818926\nE-post: abid.albarkane@bns.oslo.kommune.no\n\nElise Breivik Skarbø\nTelefon: 99093836\nE-post: elise.breivik.skarbo@bns.oslo.kommune.no\n\nPåmeldingsfrist – delta: 21.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 21.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-nordstrand-nordstrand",
       "end": null,
       "expires": "2027-02-05T22:00:00+01:00",
       "id": "9880-bak-scenen-frist",
@@ -2154,6 +2154,24 @@
     {
       "all_day": false,
       "calendars": [
+        "trondelag"
+      ],
+      "description": "Frist for å melde seg på bak scenen til UKM Frøya/Hitra lokalfestival 2027.\nPåmeldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nUKM Frøya/Hitra lokalfestival 2027\n\nlørdag 13. mars kl. 12:00 - 17:00\n\nFillan skole\n\nHitra, Frøya\n\nUKM festivalen begynner å nærme seg. Dette blir en kjempefin dag med masse kunst og kultur under samme tak!\nHer deltar unge med alle slags kulturinnslag, og det er en kjempefin arena for deg som for eksempel liker musikk, dans eller kunst å møte folk med samme interesser.\n\nI år arrangeres UKM 13.mars på Fillan skole.\nKunstutstillingen åpner klokken 12, og forestillingene starter klokken 13:00 og 14:30!\n\nBillettpris\nOver 20 år: 100 kr\nUnder 20 år: gratis\n\nObs! med denne billetten har du tilgang på hele arrangementer. Altså både kunstutstillingen og to forestillinger.\n\nKiosk\nUnder festivalen er det mulighet å kjøpe mat i kiosken. Her er det bare Vipps det går ann å betale med.\nFor at unge under 15 år skal ha mulighet til å betale til bedrifter/lag/foreninger, må denne funksjonen være aktivert av begge foresatte i deres egen Vipps-app.\n\nHar du spørsmål?\nKontakt UKM-kontaktene:\nLone Haranes: Lone.hammer.haranes@hitra.kommune.no (mailto:Lone.hammer.haranes@hitra.kommune.no)\nAurora Arnstad: Aurora.arnstad@froya.kommune.no (mailto:Aurora.arnstad@froya.kommune.no)\n\nhttps://delta.ukm.no/ukmid/pamelding/5056-10155/\n\nKontaktpersoner\nAurora Hallgeirsdatter Arnstad\nTelefon: 90974050\nE-post: aurora.arnstad@froya.kommune.no\n\nErlend Broholm\nE-post: erlend.broholm@hitra.kommune.no\n\nLone Hammer Haranes\nTelefon: 47860859\nE-post: lone.hammer.haranes@hitra.kommune.no\n\nToril Antonsen Aae\nTelefon: 91780570\nE-post: toril.antonsen.aae@froya.kommune.no\n\nPåmelding – Frøya: https://delta.ukm.no/ukmid/pamelding/5014-10155/\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-froya-hitra-froya-hitra",
+      "end": null,
+      "expires": "2027-03-13T17:00:00+01:00",
+      "id": "10155-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Fillan skole, Hitra, Frøya",
+      "parent_uid": "ukm-arrangement-10155@ukm-kalendere",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Frøya/Hitra lokalfestival 2027",
+      "uid": "ukm-bak-scenen-frist-10155@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-froya-hitra-froya-hitra"
+    },
+    {
+      "all_day": false,
+      "calendars": [
         "telemark"
       ],
       "description": "Frist for å melde seg på bak scenen til Tokke og Vinje.\nPåmeldingsfrist: 08.03.2027 kl. 23:59 (norsk tid).\n\nTokke og Vinje\n\nlørdag 13. mars kl. 12:00 - 20:00\n\nVinjehuset\n\nVinje, Tokke\n\nUng Kultur Møtast atter ein gong på Vinjehuset. Velkomen til å melde deg på med det du ynskjer bidra med på ein hei riv dundrande flott konsert eller utstilling av ljod/ljos, rigging, song, dans, band, 3-D-printing, konferansier, kunst og alt du måtte ynskje av kultur!\n\nTokke og Vinje: https://sys.ukm.no/2027-tokke-vinje-tokkeogvinje/files/2026/09/IMG_0284-1-1800x1350.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4036-9858/\n\nKontaktpersoner\nJardar Østbø Juberg\nTelefon: 99412608\nE-post: jardar.ostbo.juberg@tokke.kommune.no\n\nStine Mondal Ljostad\nTelefon: 90873194\nE-post: stine.ljostad@vinje.kommune.no\n\nPåmelding – Tokke: https://delta.ukm.no/ukmid/pamelding/4034-9858/\nPåmeldingsfrist – delta: 08.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 08.03.2027 kl. 23:59\nArrangementsbilde: https://sys.ukm.no/2027-tokke-vinje-tokkeogvinje/files/2026/09/IMG_0284-1-1200x900.jpg\nArrangementsside: https://www.ukm.no/arrangement/2027-tokke-vinje-tokkeogvinje",
@@ -2443,6 +2461,24 @@
     {
       "all_day": false,
       "calendars": [
+        "telemark"
+      ],
+      "description": "Frist for å melde seg på bak scenen til Hjartdal og Notodden.\nPåmeldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nHjartdal og Notodden\n\nsøndag 14. mars kl. 11:00 - 22:00\n\nNotodden Teater\n\nHjartdal, Notodden\n\nFelles lokalmønstring for Hjartdal og Notodden.\n\nHjartdal og Notodden: https://sys.ukm.no/2027-hjartdal-notoddehjartdalognotodden/files/2026/12/Skjermbilde-2026-12-21-135227.png\n\nhttps://delta.ukm.no/ukmid/pamelding/4024-10156/\n\nKontaktpersoner\nFrode Flatland\nTelefon: 97169934\nE-post: frode.flatland@hjartdal.kommune.no\n\nTorgeir Fossli\nTelefon: 97053251\nE-post: torfossl@online.no\n\nPåmelding – Notodden: https://delta.ukm.no/ukmid/pamelding/4005-10156/\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-hjartdal-notoddehjartdalognotodden",
+      "end": null,
+      "expires": "2027-03-14T22:00:00+01:00",
+      "id": "10156-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Notodden Teater, Hjartdal",
+      "parent_uid": "ukm-arrangement-10156@ukm-kalendere",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Hjartdal og Notodden",
+      "uid": "ukm-bak-scenen-frist-10156@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-hjartdal-notoddehjartdalognotodden"
+    },
+    {
+      "all_day": false,
+      "calendars": [
         "trondelag"
       ],
       "description": "Frist for å melde seg på bak scenen til UKM Orkland 2027.\nPåmeldingsfrist: 24.12.2026 kl. 23:59 (norsk tid).\n\nUKM Orkland 2027\n\nsøndag 14. mars kl. 12:00 - 16:00\n\nAllfarveien 5\n\nOrkland\n\nEr du mellom 10 og 20 år kan du melde deg på for å delta lokalt. Du kan bli med videre til regionssamling det året du fyller 13 år. Tilhører du en gruppe må halvparten fylle 13 år det året.\n\n(Scroll ned til VIDEOARKIV for å se fjorårets video!)\n\nUKM Orkland 2027: https://sys.ukm.no/2027-orkland-ukmorkland2027/files/2026/09/DSC7587-1200x675.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/5059-9889/\n\nKontaktpersoner\nStefan Røstvik\nTelefon: 94251540\nE-post: stefan.rostvik@orkland.kommune.no\n\nPåmeldingsfrist – delta: 07.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 24.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-orkland-ukmorkland2027",
@@ -2499,7 +2535,7 @@
       "calendars": [
         "innlandet"
       ],
-      "description": "Frist for å melde seg på bak scenen til UKM 2027 TRYSIL.\nPåmeldingsfrist: 17.11.2026 kl. 23:59 (norsk tid).\n\nUKM 2027 TRYSIL\n\nsøndag 14. mars kl. 16:00 - 19:00\n\nKulturhuset Hagelund\n\nTrysil\n\nUKM 2027 TRYSIL: https://sys.ukm.no/2027-trysil-trysil/files/2026/10/Insitula-2-fotograf-Monika-Soberg-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3421-9821/\n\nKontaktpersoner\nAnne Norderhaug Sætre\nTelefon: 90515159\nE-post: ase@trysil.kommune.no\n\nBeathe Sande - Hovedkontakt UKM TRYSIL\nTelefon: 47456499\nE-post: beathe.helen.sande@trysil.kommune.no\n\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 17.11.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-trysil-trysil",
+      "description": "Frist for å melde seg på bak scenen til UKM 2027 TRYSIL.\nPåmeldingsfrist: 17.11.2026 kl. 23:59 (norsk tid).\n\nUKM 2027 TRYSIL\n\nsøndag 14. mars kl. 16:00 - 19:00\n\nKulturhuset Hagelund\n\nTrysil\n\nHelgen 12.–14. mars 2027 er det klart for UKM i Trysil! Vi håper mange ungdommer har lyst til å delta, vise fram det de liker å drive med og være en del av en sosial og kreativ helg.\n\nPå UKM kan du delta med nesten hva som helst, så lenge det kan vises fram på en scene, et lerret eller i en utstilling. Enten du driver med musikk, dans, kunst, foto, film, mekking, snekring eller noe helt annet, finnes det muligheter for å være med. Her handler det ikke om å være best, men om å dele interesser, prøve noe nytt og ha det gøy sammen!\n\nDette skjer gjennom helgen:\n\nFredag 12. mars: Vi starter med kick-off for alle deltakerne, med taco, snacks og morsomme aktiviteter. En fin anledning til å bli kjent med andre!\n\nLørdag 13. mars: Lydprøver, workshops og åpning av UKM-utstillingen kl. 12.00. Ungdomsrådet holder også kafé i kulturhuset.\n\nSøndag 14. mars: UKM-forestilling kl. 16.00, hvor ungdommene får vise fram sine sceneinnslag. Det blir også kafé i kulturhuset.\n\nTrenger du husband?\n\nHar du lyst til å synge eller spille et instrument på scenen, men trenger noen som kan spille sammen med deg? Da kan du få backing av husbandet vårt!\n\nViktig: Hvis du ønsker husband, må vi vite dette senest 15. januar 2027.\n\nMeld deg på UKM Trysil!\n\nUKM er for ungdom mellom 13 og 20 år, men i Trysil kan du delta lokalt allerede fra du er 10 år.\n\nPåmeldingsfrist: 1. februar 2027\n\nVi ønsker at flest mulig ungdommer skal få muligheten til å vise fram det de liker å drive med. Så ta sjansen, meld deg på og bli en del av UKM Trysil 2027!\n\nVi gleder oss til å se hva dere har å by på!\n\nUKM 2027 TRYSIL: https://sys.ukm.no/2027-trysil-trysil/files/2026/10/Insitula-2-fotograf-Monika-Soberg-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3421-9821/\n\nKontaktpersoner\nAnne Norderhaug Sætre\nTelefon: 90515159\nE-post: ase@trysil.kommune.no\n\nBeathe Sande - Hovedkontakt UKM TRYSIL\nTelefon: 47456499\nE-post: beathe.helen.sande@trysil.kommune.no\n\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 17.11.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-trysil-trysil",
       "end": null,
       "expires": "2027-03-14T19:00:00+01:00",
       "id": "9821-bak-scenen-frist",
@@ -3212,94 +3248,6 @@
       "event": {
         "all_day": false,
         "calendars": [
-          "trondelag"
-        ],
-        "description": "Workshop i vinyltrykk\n\nmandag 21. desember kl. 18:00 - 22:00\n\nLevanger\n\nhttps://delta.ukm.no/ukmid/pamelding/5037-10131/\n\nKontaktpersoner\nHåvard Ness\nTelefon: 90033683\nE-post: haanes@levanger.kommune.no\n\nMarius Eide Stjern\nTelefon: 47864662\nE-post: marius.stjern@levanger.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2026-levanger-workshopivinyltrykk",
-        "end": "2026-12-21T22:00:00+01:00",
-        "expires": "2026-12-21T22:00:00+01:00",
-        "id": "10131",
-        "location": ", Levanger",
-        "start": "2026-12-21T18:00:00+01:00",
-        "status": "CONFIRMED",
-        "title": "Workshop i vinyltrykk",
-        "uid": "ukm-arrangement-10131@ukm-kalendere",
-        "url": "https://www.ukm.no/arrangement/2026-levanger-workshopivinyltrykk"
-      },
-      "page": {
-        "displayed_times": [
-          "18:00",
-          "22:00"
-        ],
-        "text": "Workshop i vinyltrykk\n\nmandag 21. desember kl. 18:00 - 22:00\n\nLevanger\n\nhttps://delta.ukm.no/ukmid/pamelding/5037-10131/\n\nKontaktpersoner\nHåvard Ness\nTelefon: 90033683\nE-post: haanes@levanger.kommune.no\n\nMarius Eide Stjern\nTelefon: 47864662\nE-post: marius.stjern@levanger.kommune.no",
-        "title": "Workshop i vinyltrykk"
-      },
-      "raw": {
-        "beskrivelse": "",
-        "fylke": {
-          "active": true,
-          "attributes": null,
-          "fake": false,
-          "id": 50,
-          "kommuner": {
-            "id": null
-          },
-          "link": "trondelag",
-          "navn": "Trøndelag - Trööndelage",
-          "nettverk_omrade": null
-        },
-        "id": 10131,
-        "kommuner": [
-          {
-            "fylke_id": 50,
-            "fylke_navn": "Trøndelag - Trööndelage",
-            "id": 5037,
-            "navn": "Levanger",
-            "path": "/levanger/"
-          }
-        ],
-        "navn": "Workshop i vinyltrykk",
-        "paamelding_lenker": [
-          {
-            "id": 5037,
-            "lenke": "https://delta.ukm.no/ukmid/pamelding/5037-10131/",
-            "type": "kommune"
-          }
-        ],
-        "paameldingsfrist_1": 1805028962,
-        "paameldingsfrist_1_date": {
-          "date": "2027-03-14 12:56:02.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "paameldingsfrist_2": 1805028962,
-        "paameldingsfrist_2_date": {
-          "date": "2027-03-14 12:56:02.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "path": "2026-levanger-workshopivinyltrykk",
-        "start": 1797876000,
-        "start_date": {
-          "date": "2026-12-21 18:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "sted": "",
-        "stop": 1797890400,
-        "stop_date": {
-          "date": "2026-12-21 22:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "type": "kommune",
-        "url": "https://sys.ukm.no/2026-levanger-workshopivinyltrykk/",
-        "utvidet_gui": false
-      }
-    },
-    {
-      "event": {
-        "all_day": false,
-        "calendars": [
           "oslo"
         ],
         "description": "GAMING KVELD PÅ B7\n\ntirsdag 22. desember kl. 18:00 - 22:00\n\nVestre Aker\n\nhttps://delta.ukm.no/ukmid/pamelding/324-9966/\n\nKontaktpersoner\nBalita Serge Buhendwa\nTelefon: 99866660\nE-post: villagepointproduction@gmail.com\n\nNaimo Abdulkadir Shiiq Omar\nTelefon: 41213779\nE-post: naciimonora@gmail.com\n\nArrangementsside: https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveldpab7",
@@ -3833,6 +3781,94 @@
         },
         "type": "kommune",
         "url": "https://sys.ukm.no/2027-kongsberg-kreativmoteplass/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
+          "trondelag"
+        ],
+        "description": "Matkunstkurs med Grete Oddrun Ekker\n\nlørdag 16. januar kl. 10:00 - 15:00\n\nNamdalseid skole\n\nNamsos\n\nLær om farger, høyder, kontraster og symmetri på tallerken.\nVi lærer om presis kutting og bruk av pinsett i matlaging.\nKreative teknikker og dekorativ mat.\nGode og friske råvarer blir omdannet til kunstverk.\nVi avslutter dagen med å nyte den fargerike maten.\n\nKurset er gratis.\nAldersgrense: 6. klasse - 18 år.\nKun 8 plasser - først til mølla.\n\nMatkunstkurs med Grete Oddrun Ekker: https://sys.ukm.no/2027-namsos-matkunstkurs/files/2026/12/Skjermbilde-2026-12-21-kl.-11.32.05-e1797849306656.png\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10153/\n\nKontaktpersoner\nJan Åge Kolstad\nTelefon: 91388316\nE-post: jan-age.kolstad@namdalseid.kommune.no\n\nPåmeldingsfrist – delta: 12.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-namsos-matkunstkurs",
+        "end": "2027-01-16T15:00:00+01:00",
+        "expires": "2027-01-16T15:00:00+01:00",
+        "id": "10153",
+        "location": "Namdalseid skole, Namsos",
+        "start": "2027-01-16T10:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "Matkunstkurs med Grete Oddrun Ekker",
+        "uid": "ukm-arrangement-10153@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-namsos-matkunstkurs"
+      },
+      "page": {
+        "displayed_times": [
+          "10:00",
+          "15:00"
+        ],
+        "text": "Matkunstkurs med Grete Oddrun Ekker\n\nlørdag 16. januar kl. 10:00 - 15:00\n\nNamdalseid skole\n\nNamsos\n\nLær om farger, høyder, kontraster og symmetri på tallerken.\nVi lærer om presis kutting og bruk av pinsett i matlaging.\nKreative teknikker og dekorativ mat.\nGode og friske råvarer blir omdannet til kunstverk.\nVi avslutter dagen med å nyte den fargerike maten.\n\nKurset er gratis.\nAldersgrense: 6. klasse - 18 år.\nKun 8 plasser - først til mølla.\n\nMatkunstkurs med Grete Oddrun Ekker: https://sys.ukm.no/2027-namsos-matkunstkurs/files/2026/12/Skjermbilde-2026-12-21-kl.-11.32.05-e1797849306656.png\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10153/\n\nKontaktpersoner\nJan Åge Kolstad\nTelefon: 91388316\nE-post: jan-age.kolstad@namdalseid.kommune.no",
+        "title": "Matkunstkurs med Grete Oddrun Ekker"
+      },
+      "raw": {
+        "beskrivelse": "Lær om farger, høyder, kontraster og symmetri på tallerken.\r\nVi lærer om presis kutting og bruk av pinsett i matlaging.\r\nKreative teknikker og dekorativ mat.\r\nGode og friske råvarer blir omdannet til kunstverk.\r\nVi avslutter dagen med å nyte den fargerike maten.\r\n\r\nKurset er gratis.\r\nAldersgrense: 6. klasse - 18 år.\r\nKun 8 plasser - først til mølla.",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 50,
+          "kommuner": {
+            "id": null
+          },
+          "link": "trondelag",
+          "navn": "Trøndelag - Trööndelage",
+          "nettverk_omrade": null
+        },
+        "id": 10153,
+        "kommuner": [
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5007,
+            "navn": "Namsos",
+            "path": "/namsos/"
+          }
+        ],
+        "navn": "Matkunstkurs med Grete Oddrun Ekker",
+        "paamelding_lenker": [
+          {
+            "id": 5007,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5007-10153/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1799798340,
+        "paameldingsfrist_1_date": {
+          "date": "2027-01-12 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1805627475,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-21 11:11:15.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-namsos-matkunstkurs",
+        "start": 1800093600,
+        "start_date": {
+          "date": "2027-01-16 10:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "Namdalseid skole",
+        "stop": 1800111600,
+        "stop_date": {
+          "date": "2027-01-16 15:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-namsos-matkunstkurs/",
         "utvidet_gui": false
       }
     },
@@ -6122,7 +6158,7 @@
         "calendars": [
           "oslo"
         ],
-        "description": "Nordstrand\n\nfredag 5. februar kl. 18:00 - 22:00\n\nLambertseter fritidsklubb\n\nUKM Nordstrand er en møteplass for unge som ønsker å vise fram det de brenner for. Her kan ungdom delta med musikk, dans, kunst, film og andre kreative uttrykk, og få muligheten til å møte andre unge og dele talentene sine.\n\nhttps://delta.ukm.no/ukmid/pamelding/308-9880/\n\nKontaktpersoner\nAbid Albarkane\nTelefon: 96818926\nE-post: abid.albarkane@bns.oslo.kommune.no\n\nElise Breivik Skarbø\nTelefon: 99093836\nE-post: elise.breivik.skarbo@bns.oslo.kommune.no\n\nPåmeldingsfrist – delta: 21.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 21.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-nordstrand-nordstrand",
+        "description": "Nordstrand\n\nfredag 5. februar kl. 18:00 - 22:00\n\nLambertseter fritidsklubb\n\nUKM Nordstrand er en møteplass for unge som ønsker å vise fram det de brenner for. Her kan ungdom delta med musikk, dans, kunst, film og andre kreative uttrykk, og få muligheten til å møte andre unge og dele talentene sine.\n\nKontaktpersoner\nAbid Albarkane\nTelefon: 96818926\nE-post: abid.albarkane@bns.oslo.kommune.no\n\nElise Breivik Skarbø\nTelefon: 99093836\nE-post: elise.breivik.skarbo@bns.oslo.kommune.no\n\nPåmeldingsfrist – delta: 21.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 21.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-nordstrand-nordstrand",
         "end": "2027-02-05T22:00:00+01:00",
         "expires": "2027-02-05T22:00:00+01:00",
         "id": "9880",
@@ -6138,7 +6174,7 @@
           "18:00",
           "22:00"
         ],
-        "text": "Nordstrand\n\nfredag 5. februar kl. 18:00 - 22:00\n\nLambertseter fritidsklubb\n\nUKM Nordstrand er en møteplass for unge som ønsker å vise fram det de brenner for. Her kan ungdom delta med musikk, dans, kunst, film og andre kreative uttrykk, og få muligheten til å møte andre unge og dele talentene sine.\n\nhttps://delta.ukm.no/ukmid/pamelding/308-9880/\n\nKontaktpersoner\nAbid Albarkane\nTelefon: 96818926\nE-post: abid.albarkane@bns.oslo.kommune.no\n\nElise Breivik Skarbø\nTelefon: 99093836\nE-post: elise.breivik.skarbo@bns.oslo.kommune.no",
+        "text": "Nordstrand\n\nfredag 5. februar kl. 18:00 - 22:00\n\nLambertseter fritidsklubb\n\nUKM Nordstrand er en møteplass for unge som ønsker å vise fram det de brenner for. Her kan ungdom delta med musikk, dans, kunst, film og andre kreative uttrykk, og få muligheten til å møte andre unge og dele talentene sine.\n\nKontaktpersoner\nAbid Albarkane\nTelefon: 96818926\nE-post: abid.albarkane@bns.oslo.kommune.no\n\nElise Breivik Skarbø\nTelefon: 99093836\nE-post: elise.breivik.skarbo@bns.oslo.kommune.no",
         "title": "Nordstrand"
       },
       "raw": {
@@ -6166,13 +6202,7 @@
           }
         ],
         "navn": "Nordstrand",
-        "paamelding_lenker": [
-          {
-            "id": 308,
-            "lenke": "https://delta.ukm.no/ukmid/pamelding/308-9880/",
-            "type": "kommune"
-          }
-        ],
+        "paamelding_lenker": [],
         "paameldingsfrist_1": 1797897540,
         "paameldingsfrist_1_date": {
           "date": "2026-12-21 23:59:00.000000",
@@ -15575,7 +15605,7 @@
         "calendars": [
           "nordland"
         ],
-        "description": "Gildeskål, Meløy og Rødøy\n\nlørdag 13. mars kl. 11:00 - 19:00\n\nInndyr Ungdomshus\n\nGildeskål, Meløy, Rødøy\n\nVelkommen til UKM lokalmønstring på Inndyr.\n\nhttps://delta.ukm.no/ukmid/pamelding/1838-10133/\n\nKontaktpersoner\nSandra Eilertsen\nKontaktperson Gildeskål\nTelefon: 48002171\nE-post: eilsan@gildeskal.kommune.no\n\nPåmelding – Meløy: https://delta.ukm.no/ukmid/pamelding/1837-10133/\nPåmelding – Rødøy: https://delta.ukm.no/ukmid/pamelding/1836-10133/\nArrangementsside: https://www.ukm.no/arrangement/2027-gildeskal-meloy-gildeskalmeloyogrodoy",
+        "description": "Gildeskål, Meløy og Rødøy\n\nlørdag 13. mars kl. 11:00 - 19:00\n\nInndyr Ungdomshus\n\nGildeskål, Meløy, Rødøy\n\nVelkommen til UKM lokalmønstring for Gildeskål, Meløy og Rødøy!\nUng Kultur Møtes er for ungdom mellom 10 - 20 år, og man kan melde seg på med mange forskjellige kulturuttrykk. Feks sang, dans, teater, tegning, håndtverk, instrumenter, video, foto etc.\nPå UKM får man vise frem det man driver med, og møte andre ungdom med samme interesser.\n\nhttps://delta.ukm.no/ukmid/pamelding/1838-10133/\n\nKontaktpersoner\nSandra Eilertsen\nKontaktperson Gildeskål\nTelefon: 48002171\nE-post: eilsan@gildeskal.kommune.no\n\nPåmelding – Meløy: https://delta.ukm.no/ukmid/pamelding/1837-10133/\nPåmelding – Rødøy: https://delta.ukm.no/ukmid/pamelding/1836-10133/\nArrangementsside: https://www.ukm.no/arrangement/2027-gildeskal-meloy-gildeskalmeloyogrodoy",
         "end": "2027-03-13T19:00:00+01:00",
         "expires": "2027-03-13T19:00:00+01:00",
         "id": "10133",
@@ -15591,11 +15621,11 @@
           "11:00",
           "19:00"
         ],
-        "text": "Gildeskål, Meløy og Rødøy\n\nlørdag 13. mars kl. 11:00 - 19:00\n\nInndyr Ungdomshus\n\nGildeskål, Meløy, Rødøy\n\nVelkommen til UKM lokalmønstring på Inndyr.\n\nhttps://delta.ukm.no/ukmid/pamelding/1838-10133/\n\nKontaktpersoner\nSandra Eilertsen\nKontaktperson Gildeskål\nTelefon: 48002171\nE-post: eilsan@gildeskal.kommune.no",
+        "text": "Gildeskål, Meløy og Rødøy\n\nlørdag 13. mars kl. 11:00 - 19:00\n\nInndyr Ungdomshus\n\nGildeskål, Meløy, Rødøy\n\nVelkommen til UKM lokalmønstring for Gildeskål, Meløy og Rødøy!\nUng Kultur Møtes er for ungdom mellom 10 - 20 år, og man kan melde seg på med mange forskjellige kulturuttrykk. Feks sang, dans, teater, tegning, håndtverk, instrumenter, video, foto etc.\nPå UKM får man vise frem det man driver med, og møte andre ungdom med samme interesser.\n\nhttps://delta.ukm.no/ukmid/pamelding/1838-10133/\n\nKontaktpersoner\nSandra Eilertsen\nKontaktperson Gildeskål\nTelefon: 48002171\nE-post: eilsan@gildeskal.kommune.no",
         "title": "Gildeskål, Meløy og Rødøy"
       },
       "raw": {
-        "beskrivelse": "Velkommen til UKM lokalmønstring på Inndyr.",
+        "beskrivelse": "Velkommen til UKM lokalmønstring for Gildeskål, Meløy og Rødøy!\r\nUng Kultur Møtes er for ungdom mellom 10 - 20 år, og man kan melde seg på med mange forskjellige kulturuttrykk. Feks sang, dans, teater, tegning, håndtverk, instrumenter, video, foto etc.\r\nPå UKM får man vise frem det man driver med, og møte andre ungdom med samme interesser.",
         "fylke": {
           "active": true,
           "attributes": null,
@@ -15942,6 +15972,106 @@
         },
         "type": "kommune",
         "url": "https://sys.ukm.no/2027-alna-alna/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
+          "trondelag"
+        ],
+        "description": "UKM Frøya/Hitra lokalfestival 2027\n\nlørdag 13. mars kl. 12:00 - 17:00\n\nFillan skole\n\nHitra, Frøya\n\nUKM festivalen begynner å nærme seg. Dette blir en kjempefin dag med masse kunst og kultur under samme tak!\nHer deltar unge med alle slags kulturinnslag, og det er en kjempefin arena for deg som for eksempel liker musikk, dans eller kunst å møte folk med samme interesser.\n\nI år arrangeres UKM 13.mars på Fillan skole.\nKunstutstillingen åpner klokken 12, og forestillingene starter klokken 13:00 og 14:30!\n\nBillettpris\nOver 20 år: 100 kr\nUnder 20 år: gratis\n\nObs! med denne billetten har du tilgang på hele arrangementer. Altså både kunstutstillingen og to forestillinger.\n\nKiosk\nUnder festivalen er det mulighet å kjøpe mat i kiosken. Her er det bare Vipps det går ann å betale med.\nFor at unge under 15 år skal ha mulighet til å betale til bedrifter/lag/foreninger, må denne funksjonen være aktivert av begge foresatte i deres egen Vipps-app.\n\nHar du spørsmål?\nKontakt UKM-kontaktene:\nLone Haranes: Lone.hammer.haranes@hitra.kommune.no (mailto:Lone.hammer.haranes@hitra.kommune.no)\nAurora Arnstad: Aurora.arnstad@froya.kommune.no (mailto:Aurora.arnstad@froya.kommune.no)\n\nhttps://delta.ukm.no/ukmid/pamelding/5056-10155/\n\nKontaktpersoner\nAurora Hallgeirsdatter Arnstad\nTelefon: 90974050\nE-post: aurora.arnstad@froya.kommune.no\n\nErlend Broholm\nE-post: erlend.broholm@hitra.kommune.no\n\nLone Hammer Haranes\nTelefon: 47860859\nE-post: lone.hammer.haranes@hitra.kommune.no\n\nToril Antonsen Aae\nTelefon: 91780570\nE-post: toril.antonsen.aae@froya.kommune.no\n\nPåmelding – Frøya: https://delta.ukm.no/ukmid/pamelding/5014-10155/\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-froya-hitra-froya-hitra",
+        "end": "2027-03-13T17:00:00+01:00",
+        "expires": "2027-03-13T17:00:00+01:00",
+        "id": "10155",
+        "location": "Fillan skole, Hitra, Frøya",
+        "start": "2027-03-13T12:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "UKM Frøya/Hitra lokalfestival 2027",
+        "uid": "ukm-arrangement-10155@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-froya-hitra-froya-hitra"
+      },
+      "page": {
+        "displayed_times": [
+          "12:00",
+          "17:00"
+        ],
+        "text": "UKM Frøya/Hitra lokalfestival 2027\n\nlørdag 13. mars kl. 12:00 - 17:00\n\nFillan skole\n\nHitra, Frøya\n\nUKM festivalen begynner å nærme seg. Dette blir en kjempefin dag med masse kunst og kultur under samme tak!\nHer deltar unge med alle slags kulturinnslag, og det er en kjempefin arena for deg som for eksempel liker musikk, dans eller kunst å møte folk med samme interesser.\n\nI år arrangeres UKM 13.mars på Fillan skole.\nKunstutstillingen åpner klokken 12, og forestillingene starter klokken 13:00 og 14:30!\n\nBillettpris\nOver 20 år: 100 kr\nUnder 20 år: gratis\n\nObs! med denne billetten har du tilgang på hele arrangementer. Altså både kunstutstillingen og to forestillinger.\n\nKiosk\nUnder festivalen er det mulighet å kjøpe mat i kiosken. Her er det bare Vipps det går ann å betale med.\nFor at unge under 15 år skal ha mulighet til å betale til bedrifter/lag/foreninger, må denne funksjonen være aktivert av begge foresatte i deres egen Vipps-app.\n\nHar du spørsmål?\nKontakt UKM-kontaktene:\nLone Haranes: Lone.hammer.haranes@hitra.kommune.no (mailto:Lone.hammer.haranes@hitra.kommune.no)\nAurora Arnstad: Aurora.arnstad@froya.kommune.no (mailto:Aurora.arnstad@froya.kommune.no)\n\nhttps://delta.ukm.no/ukmid/pamelding/5056-10155/\n\nKontaktpersoner\nAurora Hallgeirsdatter Arnstad\nTelefon: 90974050\nE-post: aurora.arnstad@froya.kommune.no\n\nErlend Broholm\nE-post: erlend.broholm@hitra.kommune.no\n\nLone Hammer Haranes\nTelefon: 47860859\nE-post: lone.hammer.haranes@hitra.kommune.no\n\nToril Antonsen Aae\nTelefon: 91780570\nE-post: toril.antonsen.aae@froya.kommune.no",
+        "title": "UKM Frøya/Hitra lokalfestival 2027"
+      },
+      "raw": {
+        "beskrivelse": "UKM festivalen begynner å nærme seg. Dette blir en kjempefin dag med masse kunst og kultur under samme tak!\r\nHer deltar unge med alle slags kulturinnslag, og det er en kjempefin arena for deg som for eksempel liker musikk, dans eller kunst å møte folk med samme interesser. \r\n\r\nI år arrangeres UKM 13.mars på Fillan skole.\r\nKunstutstillingen åpner klokken 12, og forestillingene starter klokken 13:00 og 14:30! \r\n\r\nBillettpris\r\nOver 20 år: 100 kr\r\nUnder 20 år: gratis\r\n\r\nObs! med denne billetten har du tilgang på hele arrangementer. Altså både kunstutstillingen og to forestillinger.\r\n\r\n\r\nKiosk\r\nUnder festivalen er det mulighet å kjøpe mat i kiosken. Her er det bare Vipps det går ann å betale med. \r\nFor at unge under 15 år skal ha mulighet til å betale til bedrifter/lag/foreninger, må denne funksjonen være aktivert av begge foresatte i deres egen Vipps-app.\r\n\r\nHar du spørsmål?\r\nKontakt UKM-kontaktene:\r\nLone Haranes: Lone.hammer.haranes@hitra.kommune.no\r\nAurora Arnstad: Aurora.arnstad@froya.kommune.no",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 50,
+          "kommuner": {
+            "id": null
+          },
+          "link": "trondelag",
+          "navn": "Trøndelag - Trööndelage",
+          "nettverk_omrade": null
+        },
+        "id": 10155,
+        "kommuner": [
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5056,
+            "navn": "Hitra",
+            "path": "/hitra/"
+          },
+          {
+            "fylke_id": 50,
+            "fylke_navn": "Trøndelag - Trööndelage",
+            "id": 5014,
+            "navn": "Frøya",
+            "path": "/froya/"
+          }
+        ],
+        "navn": "UKM Frøya/Hitra lokalfestival 2027",
+        "paamelding_lenker": [
+          {
+            "id": 5056,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5056-10155/",
+            "type": "kommune"
+          },
+          {
+            "id": 5014,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/5014-10155/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1803945540,
+        "paameldingsfrist_1_date": {
+          "date": "2027-03-01 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1803945540,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-01 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-froya-hitra-froya-hitra",
+        "start": 1804939200,
+        "start_date": {
+          "date": "2027-03-13 12:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "Fillan skole",
+        "stop": 1804957200,
+        "stop_date": {
+          "date": "2027-03-13 17:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-froya-hitra-froya-hitra/",
         "utvidet_gui": false
       }
     },
@@ -17410,6 +17540,106 @@
       "event": {
         "all_day": false,
         "calendars": [
+          "telemark"
+        ],
+        "description": "Hjartdal og Notodden\n\nsøndag 14. mars kl. 11:00 - 22:00\n\nNotodden Teater\n\nHjartdal, Notodden\n\nFelles lokalmønstring for Hjartdal og Notodden.\n\nHjartdal og Notodden: https://sys.ukm.no/2027-hjartdal-notoddehjartdalognotodden/files/2026/12/Skjermbilde-2026-12-21-135227.png\n\nhttps://delta.ukm.no/ukmid/pamelding/4024-10156/\n\nKontaktpersoner\nFrode Flatland\nTelefon: 97169934\nE-post: frode.flatland@hjartdal.kommune.no\n\nTorgeir Fossli\nTelefon: 97053251\nE-post: torfossl@online.no\n\nPåmelding – Notodden: https://delta.ukm.no/ukmid/pamelding/4005-10156/\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-hjartdal-notoddehjartdalognotodden",
+        "end": "2027-03-14T22:00:00+01:00",
+        "expires": "2027-03-14T22:00:00+01:00",
+        "id": "10156",
+        "location": "Notodden Teater, Hjartdal",
+        "start": "2027-03-14T11:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "Hjartdal og Notodden",
+        "uid": "ukm-arrangement-10156@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-hjartdal-notoddehjartdalognotodden"
+      },
+      "page": {
+        "displayed_times": [
+          "11:00",
+          "22:00"
+        ],
+        "text": "Hjartdal og Notodden\n\nsøndag 14. mars kl. 11:00 - 22:00\n\nNotodden Teater\n\nHjartdal, Notodden\n\nFelles lokalmønstring for Hjartdal og Notodden.\n\nHjartdal og Notodden: https://sys.ukm.no/2027-hjartdal-notoddehjartdalognotodden/files/2026/12/Skjermbilde-2026-12-21-135227.png\n\nhttps://delta.ukm.no/ukmid/pamelding/4024-10156/\n\nKontaktpersoner\nFrode Flatland\nTelefon: 97169934\nE-post: frode.flatland@hjartdal.kommune.no\n\nTorgeir Fossli\nTelefon: 97053251\nE-post: torfossl@online.no",
+        "title": "Hjartdal og Notodden"
+      },
+      "raw": {
+        "beskrivelse": "Felles lokalmønstring for Hjartdal og Notodden.",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 40,
+          "kommuner": {
+            "id": null
+          },
+          "link": "telemark",
+          "navn": "Telemark",
+          "nettverk_omrade": null
+        },
+        "id": 10156,
+        "kommuner": [
+          {
+            "fylke_id": 40,
+            "fylke_navn": "Telemark",
+            "id": 4024,
+            "navn": "Hjartdal",
+            "path": "/hjartdal/"
+          },
+          {
+            "fylke_id": 40,
+            "fylke_navn": "Telemark",
+            "id": 4005,
+            "navn": "Notodden",
+            "path": "/notodden/"
+          }
+        ],
+        "navn": "Hjartdal og Notodden",
+        "paamelding_lenker": [
+          {
+            "id": 4024,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/4024-10156/",
+            "type": "kommune"
+          },
+          {
+            "id": 4005,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/4005-10156/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1803945540,
+        "paameldingsfrist_1_date": {
+          "date": "2027-03-01 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1803945540,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-01 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-hjartdal-notoddehjartdalognotodden",
+        "start": 1805022000,
+        "start_date": {
+          "date": "2027-03-14 11:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "Notodden Teater",
+        "stop": 1805061600,
+        "stop_date": {
+          "date": "2027-03-14 22:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-hjartdal-notoddehjartdalognotodden/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
           "trondelag"
         ],
         "description": "UKM Orkland 2027\n\nsøndag 14. mars kl. 12:00 - 16:00\n\nAllfarveien 5\n\nOrkland\n\nEr du mellom 10 og 20 år kan du melde deg på for å delta lokalt. Du kan bli med videre til regionssamling det året du fyller 13 år. Tilhører du en gruppe må halvparten fylle 13 år det året.\n\n(Scroll ned til VIDEOARKIV for å se fjorårets video!)\n\nUKM Orkland 2027: https://sys.ukm.no/2027-orkland-ukmorkland2027/files/2026/09/DSC7587-1200x675.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/5059-9889/\n\nKontaktpersoner\nStefan Røstvik\nTelefon: 94251540\nE-post: stefan.rostvik@orkland.kommune.no\n\nPåmeldingsfrist – delta: 07.03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 24.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-orkland-ukmorkland2027",
@@ -17676,7 +17906,7 @@
         "calendars": [
           "innlandet"
         ],
-        "description": "UKM 2027 TRYSIL\n\nsøndag 14. mars kl. 16:00 - 19:00\n\nKulturhuset Hagelund\n\nTrysil\n\nUKM 2027 TRYSIL: https://sys.ukm.no/2027-trysil-trysil/files/2026/10/Insitula-2-fotograf-Monika-Soberg-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3421-9821/\n\nKontaktpersoner\nAnne Norderhaug Sætre\nTelefon: 90515159\nE-post: ase@trysil.kommune.no\n\nBeathe Sande - Hovedkontakt UKM TRYSIL\nTelefon: 47456499\nE-post: beathe.helen.sande@trysil.kommune.no\n\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 17.11.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-trysil-trysil",
+        "description": "UKM 2027 TRYSIL\n\nsøndag 14. mars kl. 16:00 - 19:00\n\nKulturhuset Hagelund\n\nTrysil\n\nHelgen 12.–14. mars 2027 er det klart for UKM i Trysil! Vi håper mange ungdommer har lyst til å delta, vise fram det de liker å drive med og være en del av en sosial og kreativ helg.\n\nPå UKM kan du delta med nesten hva som helst, så lenge det kan vises fram på en scene, et lerret eller i en utstilling. Enten du driver med musikk, dans, kunst, foto, film, mekking, snekring eller noe helt annet, finnes det muligheter for å være med. Her handler det ikke om å være best, men om å dele interesser, prøve noe nytt og ha det gøy sammen!\n\nDette skjer gjennom helgen:\n\nFredag 12. mars: Vi starter med kick-off for alle deltakerne, med taco, snacks og morsomme aktiviteter. En fin anledning til å bli kjent med andre!\n\nLørdag 13. mars: Lydprøver, workshops og åpning av UKM-utstillingen kl. 12.00. Ungdomsrådet holder også kafé i kulturhuset.\n\nSøndag 14. mars: UKM-forestilling kl. 16.00, hvor ungdommene får vise fram sine sceneinnslag. Det blir også kafé i kulturhuset.\n\nTrenger du husband?\n\nHar du lyst til å synge eller spille et instrument på scenen, men trenger noen som kan spille sammen med deg? Da kan du få backing av husbandet vårt!\n\nViktig: Hvis du ønsker husband, må vi vite dette senest 15. januar 2027.\n\nMeld deg på UKM Trysil!\n\nUKM er for ungdom mellom 13 og 20 år, men i Trysil kan du delta lokalt allerede fra du er 10 år.\n\nPåmeldingsfrist: 1. februar 2027\n\nVi ønsker at flest mulig ungdommer skal få muligheten til å vise fram det de liker å drive med. Så ta sjansen, meld deg på og bli en del av UKM Trysil 2027!\n\nVi gleder oss til å se hva dere har å by på!\n\nUKM 2027 TRYSIL: https://sys.ukm.no/2027-trysil-trysil/files/2026/10/Insitula-2-fotograf-Monika-Soberg-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3421-9821/\n\nKontaktpersoner\nAnne Norderhaug Sætre\nTelefon: 90515159\nE-post: ase@trysil.kommune.no\n\nBeathe Sande - Hovedkontakt UKM TRYSIL\nTelefon: 47456499\nE-post: beathe.helen.sande@trysil.kommune.no\n\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 17.11.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-trysil-trysil",
         "end": "2027-03-14T19:00:00+01:00",
         "expires": "2027-03-14T19:00:00+01:00",
         "id": "9821",
@@ -17692,11 +17922,11 @@
           "16:00",
           "19:00"
         ],
-        "text": "UKM 2027 TRYSIL\n\nsøndag 14. mars kl. 16:00 - 19:00\n\nKulturhuset Hagelund\n\nTrysil\n\nUKM 2027 TRYSIL: https://sys.ukm.no/2027-trysil-trysil/files/2026/10/Insitula-2-fotograf-Monika-Soberg-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3421-9821/\n\nKontaktpersoner\nAnne Norderhaug Sætre\nTelefon: 90515159\nE-post: ase@trysil.kommune.no\n\nBeathe Sande - Hovedkontakt UKM TRYSIL\nTelefon: 47456499\nE-post: beathe.helen.sande@trysil.kommune.no",
+        "text": "UKM 2027 TRYSIL\n\nsøndag 14. mars kl. 16:00 - 19:00\n\nKulturhuset Hagelund\n\nTrysil\n\nHelgen 12.–14. mars 2027 er det klart for UKM i Trysil! Vi håper mange ungdommer har lyst til å delta, vise fram det de liker å drive med og være en del av en sosial og kreativ helg.\n\nPå UKM kan du delta med nesten hva som helst, så lenge det kan vises fram på en scene, et lerret eller i en utstilling. Enten du driver med musikk, dans, kunst, foto, film, mekking, snekring eller noe helt annet, finnes det muligheter for å være med. Her handler det ikke om å være best, men om å dele interesser, prøve noe nytt og ha det gøy sammen!\n\nDette skjer gjennom helgen:\n\nFredag 12. mars: Vi starter med kick-off for alle deltakerne, med taco, snacks og morsomme aktiviteter. En fin anledning til å bli kjent med andre!\n\nLørdag 13. mars: Lydprøver, workshops og åpning av UKM-utstillingen kl. 12.00. Ungdomsrådet holder også kafé i kulturhuset.\n\nSøndag 14. mars: UKM-forestilling kl. 16.00, hvor ungdommene får vise fram sine sceneinnslag. Det blir også kafé i kulturhuset.\n\nTrenger du husband?\n\nHar du lyst til å synge eller spille et instrument på scenen, men trenger noen som kan spille sammen med deg? Da kan du få backing av husbandet vårt!\n\nViktig: Hvis du ønsker husband, må vi vite dette senest 15. januar 2027.\n\nMeld deg på UKM Trysil!\n\nUKM er for ungdom mellom 13 og 20 år, men i Trysil kan du delta lokalt allerede fra du er 10 år.\n\nPåmeldingsfrist: 1. februar 2027\n\nVi ønsker at flest mulig ungdommer skal få muligheten til å vise fram det de liker å drive med. Så ta sjansen, meld deg på og bli en del av UKM Trysil 2027!\n\nVi gleder oss til å se hva dere har å by på!\n\nUKM 2027 TRYSIL: https://sys.ukm.no/2027-trysil-trysil/files/2026/10/Insitula-2-fotograf-Monika-Soberg-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3421-9821/\n\nKontaktpersoner\nAnne Norderhaug Sætre\nTelefon: 90515159\nE-post: ase@trysil.kommune.no\n\nBeathe Sande - Hovedkontakt UKM TRYSIL\nTelefon: 47456499\nE-post: beathe.helen.sande@trysil.kommune.no",
         "title": "UKM 2027 TRYSIL"
       },
       "raw": {
-        "beskrivelse": "",
+        "beskrivelse": "Helgen 12.–14. mars 2027 er det klart for UKM i Trysil! Vi håper mange ungdommer har lyst til å delta, vise fram det de liker å drive med og være en del av en sosial og kreativ helg.\r\n\r\nPå UKM kan du delta med nesten hva som helst, så lenge det kan vises fram på en scene, et lerret eller i en utstilling. Enten du driver med musikk, dans, kunst, foto, film, mekking, snekring eller noe helt annet, finnes det muligheter for å være med. Her handler det ikke om å være best, men om å dele interesser, prøve noe nytt og ha det gøy sammen!\r\n\r\nDette skjer gjennom helgen: \r\n\r\nFredag 12. mars: Vi starter med kick-off for alle deltakerne, med taco, snacks og morsomme aktiviteter. En fin anledning til å bli kjent med andre!\r\n\r\nLørdag 13. mars: Lydprøver, workshops og åpning av UKM-utstillingen kl. 12.00. Ungdomsrådet holder også kafé i kulturhuset.\r\n\r\nSøndag 14. mars: UKM-forestilling kl. 16.00, hvor ungdommene får vise fram sine sceneinnslag. Det blir også kafé i kulturhuset.\r\n\r\nTrenger du husband?\r\n\r\nHar du lyst til å synge eller spille et instrument på scenen, men trenger noen som kan spille sammen med deg? Da kan du få backing av husbandet vårt!\r\n\r\nViktig: Hvis du ønsker husband, må vi vite dette senest 15. januar 2027.\r\n\r\nMeld deg på UKM Trysil!\r\n\r\nUKM er for ungdom mellom 13 og 20 år, men i Trysil kan du delta lokalt allerede fra du er 10 år.\r\n\r\nPåmeldingsfrist: 1. februar 2027\r\n\r\nVi ønsker at flest mulig ungdommer skal få muligheten til å vise fram det de liker å drive med. Så ta sjansen, meld deg på og bli en del av UKM Trysil 2027!\r\n\r\nVi gleder oss til å se hva dere har å by på!",
         "fylke": {
           "active": true,
           "attributes": null,
@@ -20448,5 +20678,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-20T10:14:00.943266+00:00"
+  "generated_at": "2026-12-22T11:44:32.652026+00:00"
 }

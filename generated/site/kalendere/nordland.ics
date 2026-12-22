@@ -414,22 +414,26 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10133@ukm-kalendere
-DTSTAMP:20261214T210614Z
+DTSTAMP:20261222T114432Z
 CREATED:20261214T210614Z
-LAST-MODIFIED:20261214T210614Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T114432Z
+SEQUENCE:1
 DTSTART:20270313T100000Z
 DTEND:20270313T180000Z
 SUMMARY:Gildeskål\, Meløy og Rødøy
 DESCRIPTION:Gildeskål\, Meløy og Rødøy\n\nlørdag 13. mars kl. 11:00 - 
  19:00\n\nInndyr Ungdomshus\n\nGildeskål\, Meløy\, Rødøy\n\nVelkommen t
- il UKM lokalmønstring på Inndyr.\n\nhttps://delta.ukm.no/ukmid/pamelding
- /1838-10133/\n\nKontaktpersoner\nSandra Eilertsen\nKontaktperson Gildeskå
- l\nTelefon: 48002171\nE-post: eilsan@gildeskal.kommune.no\n\nPåmelding 
- – Meløy: https://delta.ukm.no/ukmid/pamelding/1837-10133/\nPåmelding 
- – Rødøy: https://delta.ukm.no/ukmid/pamelding/1836-10133/\nArrangement
- sside: https://www.ukm.no/arrangement/2027-gildeskal-meloy-gildeskalmeloyo
- grodoy
+ il UKM lokalmønstring for Gildeskål\, Meløy og Rødøy!\nUng Kultur Mø
+ tes er for ungdom mellom 10 - 20 år\, og man kan melde seg på med mange 
+ forskjellige kulturuttrykk. Feks sang\, dans\, teater\, tegning\, håndtve
+ rk\, instrumenter\, video\, foto etc.\nPå UKM får man vise frem det man 
+ driver med\, og møte andre ungdom med samme interesser.\n\nhttps://delta.
+ ukm.no/ukmid/pamelding/1838-10133/\n\nKontaktpersoner\nSandra Eilertsen\nK
+ ontaktperson Gildeskål\nTelefon: 48002171\nE-post: eilsan@gildeskal.kommu
+ ne.no\n\nPåmelding – Meløy: https://delta.ukm.no/ukmid/pamelding/1837-
+ 10133/\nPåmelding – Rødøy: https://delta.ukm.no/ukmid/pamelding/1836-
+ 10133/\nArrangementsside: https://www.ukm.no/arrangement/2027-gildeskal-me
+ loy-gildeskalmeloyogrodoy
 LOCATION:Inndyr Ungdomshus\, Gildeskål\, Meløy\, Rødøy
 URL:https://www.ukm.no/arrangement/2027-gildeskal-meloy-gildeskalmeloyogrod
  oy

@@ -43,26 +43,6 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9706@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-arrangement-10131@ukm-kalendere
-DTSTAMP:20261216T002942Z
-CREATED:20261214T210614Z
-LAST-MODIFIED:20261216T002942Z
-SEQUENCE:1
-DTSTART:20261221T170000Z
-DTEND:20261221T210000Z
-SUMMARY:Workshop i vinyltrykk
-DESCRIPTION:Workshop i vinyltrykk\n\nmandag 21. desember kl. 18:00 - 22:00\
- n\nLevanger\n\nhttps://delta.ukm.no/ukmid/pamelding/5037-10131/\n\nKontakt
- personer\nHåvard Ness\nTelefon: 90033683\nE-post: haanes@levanger.kommune
- .no\n\nMarius Eide Stjern\nTelefon: 47864662\nE-post: marius.stjern@levang
- er.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2026-lev
- anger-workshopivinyltrykk
-LOCATION:\, Levanger
-URL:https://www.ukm.no/arrangement/2026-levanger-workshopivinyltrykk
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9889@ukm-kalendere
 DTSTAMP:20261125T052713Z
 CREATED:20261025T121149Z
@@ -192,6 +172,33 @@ URL:https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9960@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10153@ukm-kalendere
+DTSTAMP:20261222T114432Z
+CREATED:20261222T114432Z
+LAST-MODIFIED:20261222T114432Z
+SEQUENCE:0
+DTSTART:20270116T090000Z
+DTEND:20270116T140000Z
+SUMMARY:Matkunstkurs med Grete Oddrun Ekker
+DESCRIPTION:Matkunstkurs med Grete Oddrun Ekker\n\nlørdag 16. januar kl. 1
+ 0:00 - 15:00\n\nNamdalseid skole\n\nNamsos\n\nLær om farger\, høyder\, k
+ ontraster og symmetri på tallerken.\nVi lærer om presis kutting og bruk 
+ av pinsett i matlaging.\nKreative teknikker og dekorativ mat.\nGode og fri
+ ske råvarer blir omdannet til kunstverk.\nVi avslutter dagen med å nyte 
+ den fargerike maten.\n\nKurset er gratis.\nAldersgrense: 6. klasse - 18 å
+ r.\nKun 8 plasser - først til mølla.\n\nMatkunstkurs med Grete Oddrun Ek
+ ker: https://sys.ukm.no/2027-namsos-matkunstkurs/files/2026/12/Skjermbilde
+ -2026-12-21-kl.-11.32.05-e1797849306656.png\n\nhttps://delta.ukm.no/ukmid/
+ pamelding/5007-10153/\n\nKontaktpersoner\nJan Åge Kolstad\nTelefon: 91388
+ 316\nE-post: jan-age.kolstad@namdalseid.kommune.no\n\nPåmeldingsfrist –
+  delta: 12.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrange
+ ment/2027-namsos-matkunstkurs
+LOCATION:Namdalseid skole\, Namsos
+URL:https://www.ukm.no/arrangement/2027-namsos-matkunstkurs
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10045@ukm-kalendere
@@ -1014,6 +1021,48 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10140@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10155@ukm-kalendere
+DTSTAMP:20261222T114432Z
+CREATED:20261222T114432Z
+LAST-MODIFIED:20261222T114432Z
+SEQUENCE:0
+DTSTART:20270301T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Frøya/Hitra lokalfestival 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Frøya/Hitra loka
+ lfestival 2027.\nPåmeldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nUK
+ M Frøya/Hitra lokalfestival 2027\n\nlørdag 13. mars kl. 12:00 - 17:00\n\
+ nFillan skole\n\nHitra\, Frøya\n\nUKM festivalen begynner å nærme seg. 
+ Dette blir en kjempefin dag med masse kunst og kultur under samme tak!\nHe
+ r deltar unge med alle slags kulturinnslag\, og det er en kjempefin arena 
+ for deg som for eksempel liker musikk\, dans eller kunst å møte folk med
+  samme interesser.\n\nI år arrangeres UKM 13.mars på Fillan skole.\nKuns
+ tutstillingen åpner klokken 12\, og forestillingene starter klokken 13:00
+  og 14:30!\n\nBillettpris\nOver 20 år: 100 kr\nUnder 20 år: gratis\n\nOb
+ s! med denne billetten har du tilgang på hele arrangementer. Altså både
+  kunstutstillingen og to forestillinger.\n\nKiosk\nUnder festivalen er det
+  mulighet å kjøpe mat i kiosken. Her er det bare Vipps det går ann å b
+ etale med.\nFor at unge under 15 år skal ha mulighet til å betale til be
+ drifter/lag/foreninger\, må denne funksjonen være aktivert av begge fore
+ satte i deres egen Vipps-app.\n\nHar du spørsmål?\nKontakt UKM-kontakten
+ e:\nLone Haranes: Lone.hammer.haranes@hitra.kommune.no (mailto:Lone.hammer
+ .haranes@hitra.kommune.no)\nAurora Arnstad: Aurora.arnstad@froya.kommune.n
+ o (mailto:Aurora.arnstad@froya.kommune.no)\n\nhttps://delta.ukm.no/ukmid/p
+ amelding/5056-10155/\n\nKontaktpersoner\nAurora Hallgeirsdatter Arnstad\nT
+ elefon: 90974050\nE-post: aurora.arnstad@froya.kommune.no\n\nErlend Brohol
+ m\nE-post: erlend.broholm@hitra.kommune.no\n\nLone Hammer Haranes\nTelefon
+ : 47860859\nE-post: lone.hammer.haranes@hitra.kommune.no\n\nToril Antonsen
+  Aae\nTelefon: 91780570\nE-post: toril.antonsen.aae@froya.kommune.no\n\nP
+ åmelding – Frøya: https://delta.ukm.no/ukmid/pamelding/5014-10155/\nP
+ åmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidr
+ a bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/a
+ rrangement/2027-froya-hitra-froya-hitra
+LOCATION:Fillan skole\, Hitra\, Frøya
+URL:https://www.ukm.no/arrangement/2027-froya-hitra-froya-hitra
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10155@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9971@ukm-kalendere
 DTSTAMP:20261107T050755Z
 CREATED:20261026T045449Z
@@ -1407,6 +1456,46 @@ DESCRIPTION:Leka\n\nfredag 12. mars kl. 18:00 - 22:00\n\nhttps://delta.ukm.
  ka
 LOCATION:\, Leka
 URL:https://www.ukm.no/arrangement/2027-leka-leka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10155@ukm-kalendere
+DTSTAMP:20261222T114432Z
+CREATED:20261222T114432Z
+LAST-MODIFIED:20261222T114432Z
+SEQUENCE:0
+DTSTART:20270313T110000Z
+DTEND:20270313T160000Z
+SUMMARY:UKM Frøya/Hitra lokalfestival 2027
+DESCRIPTION:UKM Frøya/Hitra lokalfestival 2027\n\nlørdag 13. mars kl. 12:
+ 00 - 17:00\n\nFillan skole\n\nHitra\, Frøya\n\nUKM festivalen begynner å
+  nærme seg. Dette blir en kjempefin dag med masse kunst og kultur under s
+ amme tak!\nHer deltar unge med alle slags kulturinnslag\, og det er en kje
+ mpefin arena for deg som for eksempel liker musikk\, dans eller kunst å m
+ øte folk med samme interesser.\n\nI år arrangeres UKM 13.mars på Fillan
+  skole.\nKunstutstillingen åpner klokken 12\, og forestillingene starter 
+ klokken 13:00 og 14:30!\n\nBillettpris\nOver 20 år: 100 kr\nUnder 20 år:
+  gratis\n\nObs! med denne billetten har du tilgang på hele arrangementer.
+  Altså både kunstutstillingen og to forestillinger.\n\nKiosk\nUnder fest
+ ivalen er det mulighet å kjøpe mat i kiosken. Her er det bare Vipps det 
+ går ann å betale med.\nFor at unge under 15 år skal ha mulighet til å 
+ betale til bedrifter/lag/foreninger\, må denne funksjonen være aktivert 
+ av begge foresatte i deres egen Vipps-app.\n\nHar du spørsmål?\nKontakt 
+ UKM-kontaktene:\nLone Haranes: Lone.hammer.haranes@hitra.kommune.no (mailt
+ o:Lone.hammer.haranes@hitra.kommune.no)\nAurora Arnstad: Aurora.arnstad@fr
+ oya.kommune.no (mailto:Aurora.arnstad@froya.kommune.no)\n\nhttps://delta.u
+ km.no/ukmid/pamelding/5056-10155/\n\nKontaktpersoner\nAurora Hallgeirsdatt
+ er Arnstad\nTelefon: 90974050\nE-post: aurora.arnstad@froya.kommune.no\n\n
+ Erlend Broholm\nE-post: erlend.broholm@hitra.kommune.no\n\nLone Hammer Har
+ anes\nTelefon: 47860859\nE-post: lone.hammer.haranes@hitra.kommune.no\n\nT
+ oril Antonsen Aae\nTelefon: 91780570\nE-post: toril.antonsen.aae@froya.kom
+ mune.no\n\nPåmelding – Frøya: https://delta.ukm.no/ukmid/pamelding/501
+ 4-10155/\nPåmeldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfri
+ st – bidra bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://w
+ ww.ukm.no/arrangement/2027-froya-hitra-froya-hitra
+LOCATION:Fillan skole\, Hitra\, Frøya
+URL:https://www.ukm.no/arrangement/2027-froya-hitra-froya-hitra
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

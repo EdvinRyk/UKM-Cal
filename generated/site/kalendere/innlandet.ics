@@ -9,23 +9,45 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9821@ukm-kalendere
-DTSTAMP:20261025T121149Z
+DTSTAMP:20261222T114432Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261025T121149Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T114432Z
+SEQUENCE:1
 DTSTART:20261117T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – UKM 2027 TRYSIL
 DESCRIPTION:Frist for å melde seg på bak scenen til UKM 2027 TRYSIL.\nPå
  meldingsfrist: 17.11.2026 kl. 23:59 (norsk tid).\n\nUKM 2027 TRYSIL\n\nsø
- ndag 14. mars kl. 16:00 - 19:00\n\nKulturhuset Hagelund\n\nTrysil\n\nUKM 2
- 027 TRYSIL: https://sys.ukm.no/2027-trysil-trysil/files/2026/10/Insitula-2
- -fotograf-Monika-Soberg-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pameldi
- ng/3421-9821/\n\nKontaktpersoner\nAnne Norderhaug Sætre\nTelefon: 9051515
- 9\nE-post: ase@trysil.kommune.no\n\nBeathe Sande - Hovedkontakt UKM TRYSIL
- \nTelefon: 47456499\nE-post: beathe.helen.sande@trysil.kommune.no\n\nPåme
- ldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra ba
- k scenen: 17.11.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arran
- gement/2027-trysil-trysil
+ ndag 14. mars kl. 16:00 - 19:00\n\nKulturhuset Hagelund\n\nTrysil\n\nHelge
+ n 12.–14. mars 2027 er det klart for UKM i Trysil! Vi håper mange ungdo
+ mmer har lyst til å delta\, vise fram det de liker å drive med og være 
+ en del av en sosial og kreativ helg.\n\nPå UKM kan du delta med nesten hv
+ a som helst\, så lenge det kan vises fram på en scene\, et lerret eller 
+ i en utstilling. Enten du driver med musikk\, dans\, kunst\, foto\, film\,
+  mekking\, snekring eller noe helt annet\, finnes det muligheter for å v
+ ære med. Her handler det ikke om å være best\, men om å dele interesse
+ r\, prøve noe nytt og ha det gøy sammen!\n\nDette skjer gjennom helgen:\
+ n\nFredag 12. mars: Vi starter med kick-off for alle deltakerne\, med taco
+ \, snacks og morsomme aktiviteter. En fin anledning til å bli kjent med a
+ ndre!\n\nLørdag 13. mars: Lydprøver\, workshops og åpning av UKM-utstil
+ lingen kl. 12.00. Ungdomsrådet holder også kafé i kulturhuset.\n\nSønd
+ ag 14. mars: UKM-forestilling kl. 16.00\, hvor ungdommene får vise fram s
+ ine sceneinnslag. Det blir også kafé i kulturhuset.\n\nTrenger du husban
+ d?\n\nHar du lyst til å synge eller spille et instrument på scenen\, men
+  trenger noen som kan spille sammen med deg? Da kan du få backing av husb
+ andet vårt!\n\nViktig: Hvis du ønsker husband\, må vi vite dette senest
+  15. januar 2027.\n\nMeld deg på UKM Trysil!\n\nUKM er for ungdom mellom 
+ 13 og 20 år\, men i Trysil kan du delta lokalt allerede fra du er 10 år.
+ \n\nPåmeldingsfrist: 1. februar 2027\n\nVi ønsker at flest mulig ungdomm
+ er skal få muligheten til å vise fram det de liker å drive med. Så ta 
+ sjansen\, meld deg på og bli en del av UKM Trysil 2027!\n\nVi gleder oss 
+ til å se hva dere har å by på!\n\nUKM 2027 TRYSIL: https://sys.ukm.no/2
+ 027-trysil-trysil/files/2026/10/Insitula-2-fotograf-Monika-Soberg-1200x800
+ .jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3421-9821/\n\nKontaktpersoner
+ \nAnne Norderhaug Sætre\nTelefon: 90515159\nE-post: ase@trysil.kommune.no
+ \n\nBeathe Sande - Hovedkontakt UKM TRYSIL\nTelefon: 47456499\nE-post: bea
+ the.helen.sande@trysil.kommune.no\n\nPåmeldingsfrist – delta: 01.02.202
+ 7 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 17.11.2026 kl. 23:59\n
+ Arrangementsside: https://www.ukm.no/arrangement/2027-trysil-trysil
 LOCATION:Kulturhuset Hagelund\, Trysil
 URL:https://www.ukm.no/arrangement/2027-trysil-trysil
 STATUS:CONFIRMED
@@ -2140,22 +2162,45 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9821@ukm-kalendere
-DTSTAMP:20261025T111629Z
+DTSTAMP:20261222T114432Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
+LAST-MODIFIED:20261222T114432Z
+SEQUENCE:2
 DTSTART:20270314T150000Z
 DTEND:20270314T180000Z
 SUMMARY:UKM 2027 TRYSIL
 DESCRIPTION:UKM 2027 TRYSIL\n\nsøndag 14. mars kl. 16:00 - 19:00\n\nKultur
- huset Hagelund\n\nTrysil\n\nUKM 2027 TRYSIL: https://sys.ukm.no/2027-trysi
- l-trysil/files/2026/10/Insitula-2-fotograf-Monika-Soberg-1200x800.jpg\n\nh
- ttps://delta.ukm.no/ukmid/pamelding/3421-9821/\n\nKontaktpersoner\nAnne No
- rderhaug Sætre\nTelefon: 90515159\nE-post: ase@trysil.kommune.no\n\nBeath
- e Sande - Hovedkontakt UKM TRYSIL\nTelefon: 47456499\nE-post: beathe.helen
- .sande@trysil.kommune.no\n\nPåmeldingsfrist – delta: 01.02.2027 kl. 23:
- 59\nPåmeldingsfrist – bidra bak scenen: 17.11.2026 kl. 23:59\nArrangeme
- ntsside: https://www.ukm.no/arrangement/2027-trysil-trysil
+ huset Hagelund\n\nTrysil\n\nHelgen 12.–14. mars 2027 er det klart for UK
+ M i Trysil! Vi håper mange ungdommer har lyst til å delta\, vise fram de
+ t de liker å drive med og være en del av en sosial og kreativ helg.\n\nP
+ å UKM kan du delta med nesten hva som helst\, så lenge det kan vises fra
+ m på en scene\, et lerret eller i en utstilling. Enten du driver med musi
+ kk\, dans\, kunst\, foto\, film\, mekking\, snekring eller noe helt annet\
+ , finnes det muligheter for å være med. Her handler det ikke om å være
+  best\, men om å dele interesser\, prøve noe nytt og ha det gøy sammen!
+ \n\nDette skjer gjennom helgen:\n\nFredag 12. mars: Vi starter med kick-of
+ f for alle deltakerne\, med taco\, snacks og morsomme aktiviteter. En fin 
+ anledning til å bli kjent med andre!\n\nLørdag 13. mars: Lydprøver\, wo
+ rkshops og åpning av UKM-utstillingen kl. 12.00. Ungdomsrådet holder ogs
+ å kafé i kulturhuset.\n\nSøndag 14. mars: UKM-forestilling kl. 16.00\, 
+ hvor ungdommene får vise fram sine sceneinnslag. Det blir også kafé i k
+ ulturhuset.\n\nTrenger du husband?\n\nHar du lyst til å synge eller spill
+ e et instrument på scenen\, men trenger noen som kan spille sammen med de
+ g? Da kan du få backing av husbandet vårt!\n\nViktig: Hvis du ønsker hu
+ sband\, må vi vite dette senest 15. januar 2027.\n\nMeld deg på UKM Trys
+ il!\n\nUKM er for ungdom mellom 13 og 20 år\, men i Trysil kan du delta l
+ okalt allerede fra du er 10 år.\n\nPåmeldingsfrist: 1. februar 2027\n\nV
+ i ønsker at flest mulig ungdommer skal få muligheten til å vise fram de
+ t de liker å drive med. Så ta sjansen\, meld deg på og bli en del av UK
+ M Trysil 2027!\n\nVi gleder oss til å se hva dere har å by på!\n\nUKM 2
+ 027 TRYSIL: https://sys.ukm.no/2027-trysil-trysil/files/2026/10/Insitula-2
+ -fotograf-Monika-Soberg-1200x800.jpg\n\nhttps://delta.ukm.no/ukmid/pameldi
+ ng/3421-9821/\n\nKontaktpersoner\nAnne Norderhaug Sætre\nTelefon: 9051515
+ 9\nE-post: ase@trysil.kommune.no\n\nBeathe Sande - Hovedkontakt UKM TRYSIL
+ \nTelefon: 47456499\nE-post: beathe.helen.sande@trysil.kommune.no\n\nPåme
+ ldingsfrist – delta: 01.02.2027 kl. 23:59\nPåmeldingsfrist – bidra ba
+ k scenen: 17.11.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arran
+ gement/2027-trysil-trysil
 LOCATION:Kulturhuset Hagelund\, Trysil
 URL:https://www.ukm.no/arrangement/2027-trysil-trysil
 STATUS:CONFIRMED

@@ -361,6 +361,33 @@ STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10156@ukm-kalendere
+DTSTAMP:20261222T114432Z
+CREATED:20261222T114432Z
+LAST-MODIFIED:20261222T114432Z
+SEQUENCE:0
+DTSTART:20270301T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – Hjartdal og Notodden
+DESCRIPTION:Frist for å melde seg på bak scenen til Hjartdal og Notodden.
+ \nPåmeldingsfrist: 01.03.2027 kl. 23:59 (norsk tid).\n\nHjartdal og Notod
+ den\n\nsøndag 14. mars kl. 11:00 - 22:00\n\nNotodden Teater\n\nHjartdal\,
+  Notodden\n\nFelles lokalmønstring for Hjartdal og Notodden.\n\nHjartdal 
+ og Notodden: https://sys.ukm.no/2027-hjartdal-notoddehjartdalognotodden/fi
+ les/2026/12/Skjermbilde-2026-12-21-135227.png\n\nhttps://delta.ukm.no/ukmi
+ d/pamelding/4024-10156/\n\nKontaktpersoner\nFrode Flatland\nTelefon: 97169
+ 934\nE-post: frode.flatland@hjartdal.kommune.no\n\nTorgeir Fossli\nTelefon
+ : 97053251\nE-post: torfossl@online.no\n\nPåmelding – Notodden: https:/
+ /delta.ukm.no/ukmid/pamelding/4005-10156/\nPåmeldingsfrist – delta: 01.
+ 03.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 01.03.2027 kl. 2
+ 3:59\nArrangementsside: https://www.ukm.no/arrangement/2027-hjartdal-notod
+ dehjartdalognotodden
+LOCATION:Notodden Teater\, Hjartdal
+URL:https://www.ukm.no/arrangement/2027-hjartdal-notoddehjartdalognotodden
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10156@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9945@ukm-kalendere
 DTSTAMP:20261103T051258Z
 CREATED:20261025T121149Z
@@ -567,6 +594,31 @@ DESCRIPTION:UKM TINN 2027\n\nlørdag 13. mars kl. 18:00 - 21:00\n\nRjukanhu
  \nArrangementsside: https://www.ukm.no/arrangement/2027-tinn-ukmtinn2027
 LOCATION:Rjukanhuset\, Tinn
 URL:https://www.ukm.no/arrangement/2027-tinn-ukmtinn2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10156@ukm-kalendere
+DTSTAMP:20261222T114432Z
+CREATED:20261222T114432Z
+LAST-MODIFIED:20261222T114432Z
+SEQUENCE:0
+DTSTART:20270314T100000Z
+DTEND:20270314T210000Z
+SUMMARY:Hjartdal og Notodden
+DESCRIPTION:Hjartdal og Notodden\n\nsøndag 14. mars kl. 11:00 - 22:00\n\nN
+ otodden Teater\n\nHjartdal\, Notodden\n\nFelles lokalmønstring for Hjartd
+ al og Notodden.\n\nHjartdal og Notodden: https://sys.ukm.no/2027-hjartdal-
+ notoddehjartdalognotodden/files/2026/12/Skjermbilde-2026-12-21-135227.png\
+ n\nhttps://delta.ukm.no/ukmid/pamelding/4024-10156/\n\nKontaktpersoner\nFr
+ ode Flatland\nTelefon: 97169934\nE-post: frode.flatland@hjartdal.kommune.n
+ o\n\nTorgeir Fossli\nTelefon: 97053251\nE-post: torfossl@online.no\n\nPåm
+ elding – Notodden: https://delta.ukm.no/ukmid/pamelding/4005-10156/\nPå
+ meldingsfrist – delta: 01.03.2027 kl. 23:59\nPåmeldingsfrist – bidra 
+ bak scenen: 01.03.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arr
+ angement/2027-hjartdal-notoddehjartdalognotodden
+LOCATION:Notodden Teater\, Hjartdal
+URL:https://www.ukm.no/arrangement/2027-hjartdal-notoddehjartdalognotodden
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

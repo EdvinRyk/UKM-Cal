@@ -9,10 +9,10 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9880@ukm-kalendere
-DTSTAMP:20261025T121149Z
+DTSTAMP:20261222T114432Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261025T121149Z
-SEQUENCE:0
+LAST-MODIFIED:20261222T114432Z
+SEQUENCE:1
 DTSTART:20261221T225900Z
 SUMMARY:Påmeldingsfrist bak scenen – Nordstrand
 DESCRIPTION:Frist for å melde seg på bak scenen til Nordstrand.\nPåmeldi
@@ -20,13 +20,13 @@ DESCRIPTION:Frist for å melde seg på bak scenen til Nordstrand.\nPåmeldi
  ruar kl. 18:00 - 22:00\n\nLambertseter fritidsklubb\n\nUKM Nordstrand er e
  n møteplass for unge som ønsker å vise fram det de brenner for. Her kan
   ungdom delta med musikk\, dans\, kunst\, film og andre kreative uttrykk\,
-  og få muligheten til å møte andre unge og dele talentene sine.\n\nhttp
- s://delta.ukm.no/ukmid/pamelding/308-9880/\n\nKontaktpersoner\nAbid Albark
- ane\nTelefon: 96818926\nE-post: abid.albarkane@bns.oslo.kommune.no\n\nElis
- e Breivik Skarbø\nTelefon: 99093836\nE-post: elise.breivik.skarbo@bns.osl
- o.kommune.no\n\nPåmeldingsfrist – delta: 21.12.2026 kl. 23:59\nPåmeldi
- ngsfrist – bidra bak scenen: 21.12.2026 kl. 23:59\nArrangementsside: htt
- ps://www.ukm.no/arrangement/2027-nordstrand-nordstrand
+  og få muligheten til å møte andre unge og dele talentene sine.\n\nKont
+ aktpersoner\nAbid Albarkane\nTelefon: 96818926\nE-post: abid.albarkane@bns
+ .oslo.kommune.no\n\nElise Breivik Skarbø\nTelefon: 99093836\nE-post: elis
+ e.breivik.skarbo@bns.oslo.kommune.no\n\nPåmeldingsfrist – delta: 21.12.
+ 2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 21.12.2026 kl. 23:5
+ 9\nArrangementsside: https://www.ukm.no/arrangement/2027-nordstrand-nordst
+ rand
 LOCATION:Lambertseter fritidsklubb\, Nordstrand
 URL:https://www.ukm.no/arrangement/2027-nordstrand-nordstrand
 STATUS:CONFIRMED
@@ -144,10 +144,10 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9880@ukm-kalendere
-DTSTAMP:20261025T111629Z
+DTSTAMP:20261222T114432Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
+LAST-MODIFIED:20261222T114432Z
+SEQUENCE:2
 DTSTART:20270205T170000Z
 DTEND:20270205T210000Z
 SUMMARY:Nordstrand
@@ -155,13 +155,12 @@ DESCRIPTION:Nordstrand\n\nfredag 5. februar kl. 18:00 - 22:00\n\nLambertset
  er fritidsklubb\n\nUKM Nordstrand er en møteplass for unge som ønsker å
   vise fram det de brenner for. Her kan ungdom delta med musikk\, dans\, ku
  nst\, film og andre kreative uttrykk\, og få muligheten til å møte andr
- e unge og dele talentene sine.\n\nhttps://delta.ukm.no/ukmid/pamelding/308
- -9880/\n\nKontaktpersoner\nAbid Albarkane\nTelefon: 96818926\nE-post: abid
- .albarkane@bns.oslo.kommune.no\n\nElise Breivik Skarbø\nTelefon: 99093836
- \nE-post: elise.breivik.skarbo@bns.oslo.kommune.no\n\nPåmeldingsfrist –
-  delta: 21.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 21.12
- .2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-nor
- dstrand-nordstrand
+ e unge og dele talentene sine.\n\nKontaktpersoner\nAbid Albarkane\nTelefon
+ : 96818926\nE-post: abid.albarkane@bns.oslo.kommune.no\n\nElise Breivik Sk
+ arbø\nTelefon: 99093836\nE-post: elise.breivik.skarbo@bns.oslo.kommune.no
+ \n\nPåmeldingsfrist – delta: 21.12.2026 kl. 23:59\nPåmeldingsfrist –
+  bidra bak scenen: 21.12.2026 kl. 23:59\nArrangementsside: https://www.ukm
+ .no/arrangement/2027-nordstrand-nordstrand
 LOCATION:Lambertseter fritidsklubb\, Nordstrand
 URL:https://www.ukm.no/arrangement/2027-nordstrand-nordstrand
 STATUS:CONFIRMED
