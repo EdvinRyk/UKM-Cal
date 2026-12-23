@@ -34,26 +34,6 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9880@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
-UID:ukm-arrangement-9966@ukm-kalendere
-DTSTAMP:20261025T111629Z
-CREATED:20261025T111128Z
-LAST-MODIFIED:20261025T111629Z
-SEQUENCE:1
-DTSTART:20261222T170000Z
-DTEND:20261222T210000Z
-SUMMARY:GAMING KVELD PÅ B7
-DESCRIPTION:GAMING KVELD PÅ B7\n\ntirsdag 22. desember kl. 18:00 - 22:00\n
- \nVestre Aker\n\nhttps://delta.ukm.no/ukmid/pamelding/324-9966/\n\nKontakt
- personer\nBalita Serge Buhendwa\nTelefon: 99866660\nE-post: villagepointpr
- oduction@gmail.com\n\nNaimo Abdulkadir Shiiq Omar\nTelefon: 41213779\nE-po
- st: naciimonora@gmail.com\n\nArrangementsside: https://www.ukm.no/arrangem
- ent/2026-vestreaker-ukmgamingkveldpab7
-LOCATION:\, Vestre Aker
-URL:https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveldpab7
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9951@ukm-kalendere
 DTSTAMP:20261025T121149Z
 CREATED:20261025T121149Z

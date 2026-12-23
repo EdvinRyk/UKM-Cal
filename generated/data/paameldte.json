@@ -1,7 +1,7 @@
 {
-  "antall_arrangementer": 195,
-  "antall_deltakernavn_i_innslag": 263,
-  "antall_innslag": 729,
+  "antall_arrangementer": 196,
+  "antall_deltakernavn_i_innslag": 262,
+  "antall_innslag": 740,
   "arrangementer": [
     {
       "antall_innslag": 10,
@@ -71,14 +71,6 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9890",
       "navn": "CREW - Tokke og Vinje"
-    },
-    {
-      "antall_innslag": 0,
-      "arrangement_id": "9966",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveldpab7",
-      "innslag": [],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9966",
-      "navn": "GAMING KVELD PÅ B7"
     },
     {
       "antall_innslag": 0,
@@ -221,7 +213,15 @@
       "navn": "Kreativ Møteplass"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 0,
+      "arrangement_id": "10160",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-hustadvika-gratiskinoforungdommeneihustadvika",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10160",
+      "navn": "Gratis kino for ungdommene i Hustadvika!"
+    },
+    {
+      "antall_innslag": 2,
       "arrangement_id": "10153",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-namsos-matkunstkurs",
       "innslag": [
@@ -229,6 +229,12 @@
           "beskrivelse": "",
           "deltakernavn": [],
           "id": "263341",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "263380",
           "navn": "Person innslag"
         }
       ],
@@ -244,7 +250,7 @@
       "navn": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!"
     },
     {
-      "antall_innslag": 47,
+      "antall_innslag": 49,
       "arrangement_id": "10019",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold",
       "innslag": [
@@ -327,6 +333,12 @@
           "navn": "Dans innslag"
         },
         {
+          "beskrivelse": "Vi er to jenter som danser på danseløven ballettskole, vi er fra Hof.",
+          "deltakernavn": [],
+          "id": "263367",
+          "navn": "Dans innslag"
+        },
+        {
           "beskrivelse": "Vi er en gruppe unge film skapere som liker å kødde rundt og ha det gøy med mediumet",
           "deltakernavn": [],
           "id": "262399",
@@ -337,12 +349,6 @@
           "deltakernavn": [],
           "id": "263333",
           "navn": "Film innslag"
-        },
-        {
-          "beskrivelse": "Jeg har gått på teater før jeg er snill, får ikke så lett nerver (kommer an på hvor mange det er😅)\nJeg liker lesing og dikting😊.",
-          "deltakernavn": [],
-          "id": "262486",
-          "navn": "Litteratur innslag"
         },
         {
           "beskrivelse": "Jeg er 19 år og har mange års erfaring med flerkamera i både klipp, regi, kamera og grafikk. Jeg har også vært med på landsfestivalen som flerkamera de to siste årene.",
@@ -513,6 +519,18 @@
           "navn": "Utstilling innslag"
         },
         {
+          "beskrivelse": "Jeg prøver meg på graffiti",
+          "deltakernavn": [],
+          "id": "262483",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Liker å være kreativ.",
+          "deltakernavn": [],
+          "id": "262519",
+          "navn": "Utstilling innslag"
+        },
+        {
           "beskrivelse": "4 portretter",
           "deltakernavn": [],
           "id": "262536",
@@ -533,6 +551,27 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10019",
       "navn": "UKM-festivalen i Vestfold"
+    },
+    {
+      "antall_innslag": 2,
+      "arrangement_id": "10161",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-farder-farderjanuar",
+      "innslag": [
+        {
+          "beskrivelse": "Jeg har alltid vært interessert i scenearbeider og jeg har ikke gjort det før men vet hva det går i. Kan litt grunnleggende med lys også men ikke mye.",
+          "deltakernavn": [],
+          "id": "263372",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Jeg driver med kunst på fritiden. jeg har altid likt å gjøre ting med hendene mine. Jeg går på kulturskolen i Færder og ønsker å vise frem et bilde jeg har laget",
+          "deltakernavn": [],
+          "id": "263368",
+          "navn": "Utstilling innslag"
+        }
+      ],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10161",
+      "navn": "UKM Færder/Vestfold"
     },
     {
       "antall_innslag": 40,
@@ -959,7 +998,7 @@
       "navn": "DX LAB - January Game Jam"
     },
     {
-      "antall_innslag": 31,
+      "antall_innslag": 32,
       "arrangement_id": "9960",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027",
       "innslag": [
@@ -1130,6 +1169,12 @@
           "deltakernavn": [],
           "id": "263217",
           "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Vi liker og synge",
+          "deltakernavn": [],
+          "id": "263381",
+          "navn": "Noe annet på scene innslag"
         },
         {
           "beskrivelse": "E heter Shwe er 15år og er veldig glad i å male og være kreativ!",
@@ -1497,7 +1542,7 @@
       "navn": "Workshop i hennamaling på Holmlia Kulturhavn"
     },
     {
-      "antall_innslag": 31,
+      "antall_innslag": 30,
       "arrangement_id": "9900",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland",
       "innslag": [
@@ -1550,14 +1595,6 @@
           ],
           "id": "262765",
           "navn": "Danita L. H"
-        },
-        {
-          "beskrivelse": "Vokalist",
-          "deltakernavn": [
-            "Daria Bacvinka"
-          ],
-          "id": "263096",
-          "navn": "Daria bacvinka"
         },
         {
           "beskrivelse": "Jeg har vært med som media på UKM i 3 år i år! Det her vært en utrolig fantastisk opplevelse, der jeg har lært mye om kamera, bilder og den slags, men også lære samarbeid mellom ulike grupper og personer og fått mange gode venner av å være med",
@@ -2114,7 +2151,7 @@
       "navn": "Ullensvang"
     },
     {
-      "antall_innslag": 29,
+      "antall_innslag": 30,
       "arrangement_id": "9973",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sola-ukmsola2027",
       "innslag": [
@@ -2260,6 +2297,12 @@
           "beskrivelse": "Ishaan elsker musikk. Han er glad med å synge en sang i UKM",
           "deltakernavn": [],
           "id": "262951",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "fake brick er et band. vi kommer fra jorden. vi bruker små bokstaver av en eller annen grunn",
+          "deltakernavn": [],
+          "id": "263374",
           "navn": "Musikk innslag"
         },
         {
@@ -2779,15 +2822,45 @@
       "navn": "UKM Inderøy 2027"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 7,
       "arrangement_id": "9909",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden",
       "innslag": [
+        {
+          "beskrivelse": ".",
+          "deltakernavn": [],
+          "id": "263358",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "jeg har vært med 3 ganger før",
+          "deltakernavn": [],
+          "id": "263359",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Dette er første år som arrangør, men jeg har vært med å tatt ansvar før, bl.a. med å arrangere og være vert for bokbad på skolen.",
+          "deltakernavn": [],
+          "id": "263360",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Jeg har deltatt på mange arrangementer",
+          "deltakernavn": [],
+          "id": "263366",
+          "navn": "Arrangør innslag"
+        },
         {
           "beskrivelse": "Vi er en gruppe som danser ballett rudt i bergen, denne gangen har vi lyst å vise noen spendene korte stykker som er fra balletten La fille du Pharaon",
           "deltakernavn": [],
           "id": "263012",
           "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Vil prøve noe nytt å utfordre meg skjøl med å være konferansier",
+          "deltakernavn": [],
+          "id": "263362",
+          "navn": "Konferansier innslag"
         },
         {
           "beskrivelse": "Jeg liker å synge solo til sanger jeg liker. Jeg er veldig energisk og drømmer om å stå på scene!",
@@ -5211,7 +5284,7 @@
           "navn": "Konferansier innslag"
         },
         {
-          "beskrivelse": "En kreativ fyr som liker å lage og spille musikk",
+          "beskrivelse": "En fyr som liker kultur og som savnet country I Ukm",
           "deltakernavn": [],
           "id": "261971",
           "navn": "Musikk innslag"
@@ -6499,5 +6572,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-22T11:44:32.652026+00:00"
+  "oppdatert": "2026-12-23T11:36:56.714922+00:00"
 }

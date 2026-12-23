@@ -8,6 +8,31 @@ X-WR-TIMEZONE:Europe/Oslo
 REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10161@ukm-kalendere
+DTSTAMP:20261223T113656Z
+CREATED:20261223T113656Z
+LAST-MODIFIED:20261223T113656Z
+SEQUENCE:0
+DTSTART:20261231T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Færder/Vestfold
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Færder/Vestfold.
+ \nPåmeldingsfrist: 31.12.2026 kl. 23:59 (norsk tid).\n\nUKM Færder/Vestf
+ old\n\nlørdag 16. januar kl. 12:00 - søndag 17. januar kl. 19:00\n\nHjer
+ tnes kino og kulturhus\n\nFærder\n\nhttps://delta.ukm.no/ukmid/pamelding/
+ 3911-10161/\n\nKontaktpersoner\nSigny Magnusdottir\nTelefon: 97964017\nE-p
+ ost: magnus_signy@hotmail.com\n\nAndrea Pihl\nProdusent UKM Færder\nTelef
+ on: 45850249\nE-post: andreapihl@icloud.com\n\nNikoline Sivertsen\nProduse
+ nt UKM Færder\nTelefon: 92081135\nE-post: sivertsen.nikoline@gmail.com\n\
+ nPåmeldingsfrist – delta: 31.12.2026 kl. 23:59\nPåmeldingsfrist – bi
+ dra bak scenen: 31.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no
+ /arrangement/2027-farder-farderjanuar
+LOCATION:Hjertnes kino og kulturhus\, Færder
+URL:https://www.ukm.no/arrangement/2027-farder-farderjanuar
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10161@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-10019@ukm-kalendere
 DTSTAMP:20261201T224734Z
 CREATED:20261110T051208Z
@@ -35,6 +60,29 @@ DESCRIPTION:UKM-festivalen i Vestfold\n\nlørdag 16. januar kl. 12:00 - sø
  -festivalenivestfold/files/2026/11/Milla-Grace-905x1200.jpg
 LOCATION:Hjertnes kino og kulturhus
 URL:https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ukm-arrangement-10161@ukm-kalendere
+DTSTAMP:20261223T113656Z
+CREATED:20261223T113656Z
+LAST-MODIFIED:20261223T113656Z
+SEQUENCE:0
+DTSTART:20270116T110000Z
+DTEND:20270117T180000Z
+SUMMARY:UKM Færder/Vestfold
+DESCRIPTION:UKM Færder/Vestfold\n\nlørdag 16. januar kl. 12:00 - søndag 
+ 17. januar kl. 19:00\n\nHjertnes kino og kulturhus\n\nFærder\n\nhttps://d
+ elta.ukm.no/ukmid/pamelding/3911-10161/\n\nKontaktpersoner\nSigny Magnusdo
+ ttir\nTelefon: 97964017\nE-post: magnus_signy@hotmail.com\n\nAndrea Pihl\n
+ Produsent UKM Færder\nTelefon: 45850249\nE-post: andreapihl@icloud.com\n\
+ nNikoline Sivertsen\nProdusent UKM Færder\nTelefon: 92081135\nE-post: siv
+ ertsen.nikoline@gmail.com\n\nPåmeldingsfrist – delta: 31.12.2026 kl. 23
+ :59\nPåmeldingsfrist – bidra bak scenen: 31.12.2026 kl. 23:59\nArrangem
+ entsside: https://www.ukm.no/arrangement/2027-farder-farderjanuar
+LOCATION:Hjertnes kino og kulturhus\, Færder
+URL:https://www.ukm.no/arrangement/2027-farder-farderjanuar
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

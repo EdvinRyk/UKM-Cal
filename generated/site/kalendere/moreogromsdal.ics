@@ -132,6 +132,26 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9953@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10160@ukm-kalendere
+DTSTAMP:20261223T113656Z
+CREATED:20261223T113656Z
+LAST-MODIFIED:20261223T113656Z
+SEQUENCE:0
+DTSTART:20270115T170000Z
+DTEND:20270115T210000Z
+SUMMARY:Gratis kino for ungdommene i Hustadvika!
+DESCRIPTION:Gratis kino for ungdommene i Hustadvika!\n\nfredag 15. januar k
+ l. 18:00 - 22:00\n\nHustadvika\n\nhttps://delta.ukm.no/ukmid/pamelding/157
+ 9-10160/\n\nKontaktpersoner\nEmelie Matilde Langnes\nTelefon: 98027111\nE-
+ post: emeliemathilde.langnes@eide.kommune.no\n\nArrangementsside: https://
+ www.ukm.no/arrangement/2027-hustadvika-gratiskinoforungdommeneihustadvika
+LOCATION:\, Hustadvika
+URL:https://www.ukm.no/arrangement/2027-hustadvika-gratiskinoforungdommenei
+ hustadvika
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9977@ukm-kalendere
 DTSTAMP:20261103T051258Z
 CREATED:20261026T111319Z

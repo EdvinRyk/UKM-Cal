@@ -173,6 +173,24 @@
     {
       "all_day": false,
       "calendars": [
+        "vestfold"
+      ],
+      "description": "Frist for å melde seg på bak scenen til UKM Færder/Vestfold.\nPåmeldingsfrist: 31.12.2026 kl. 23:59 (norsk tid).\n\nUKM Færder/Vestfold\n\nlørdag 16. januar kl. 12:00 - søndag 17. januar kl. 19:00\n\nHjertnes kino og kulturhus\n\nFærder\n\nhttps://delta.ukm.no/ukmid/pamelding/3911-10161/\n\nKontaktpersoner\nSigny Magnusdottir\nTelefon: 97964017\nE-post: magnus_signy@hotmail.com\n\nAndrea Pihl\nProdusent UKM Færder\nTelefon: 45850249\nE-post: andreapihl@icloud.com\n\nNikoline Sivertsen\nProdusent UKM Færder\nTelefon: 92081135\nE-post: sivertsen.nikoline@gmail.com\n\nPåmeldingsfrist – delta: 31.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 31.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-farder-farderjanuar",
+      "end": null,
+      "expires": "2027-01-17T19:00:00+01:00",
+      "id": "10161-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Hjertnes kino og kulturhus, Færder",
+      "parent_uid": "ukm-arrangement-10161@ukm-kalendere",
+      "start": "2026-12-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Færder/Vestfold",
+      "uid": "ukm-bak-scenen-frist-10161@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-farder-farderjanuar"
+    },
+    {
+      "all_day": false,
+      "calendars": [
         "moreogromsdal"
       ],
       "description": "Frist for å melde seg på bak scenen til Aure og Smøla 2027.\nPåmeldingsfrist: 10.01.2027 kl. 23:59 (norsk tid).\n\nAure og Smøla 2027\n\nlørdag 16. januar kl. 12:00 - 18:00\n\nAure Arena\n\nAure, Smøla\n\nUKM Aure og Smøla blir festival – med to arrangementer!\n\nLørdag 16. januar 2027 fylles Aure Arena med ungdom, kreativitet og kultur når UKM Aure og Smøla går av stabelen!\nI år deler vi arrangementet i to for å gi enda bedre plass til alle deltakerne.\n• Kl. 12.00: UKM junior – for elever på 4.–6. trinn\n• Kl. 16.00: UKM – for ungdom fra 7. trinn til og med 20 år\n\nUKM er mye mer enn sang og dans! Her kan du stå på scenen, stille ut kunst du har laget, vise frem film og fotografier eller bidra med lyd, lys og andre oppgaver bak scenen. Kanskje lager du TikTok-videoer, bygger imponerende verdener i Minecraft eller har en kreativ idé du har lyst til å vise frem? På UKM er det plass til mange slags interesser og uttrykk. Ungdom fra Aure og Smøla skaper festivalen sammen. Aure Arena fylles med scene, lyd og lys, kunstutstilling, kafé og greenroom for artistene. Det blir liv både på, bak og rundt scenen!\n\nVed å dele UKM i to ønsker vi å skape gode opplevelser for både de yngste og de eldste deltakerne. Juniorene får sin egen arena der de kan prøve seg og vise frem det de kan, mens de eldre ungdommene får sitt eget arrangement å fylle med kreativitet, energi og nye uttrykk. Deltakere fra 7. trinn og oppover kan være aktuelle for videre deltakelse på Fylkesfestivalen.\n\nHar du noe du vil vise frem, eller har du lyst til å være med på å lage festival? Du trenger ikke å være ekspert. Det viktigste er at du har lyst til å delta, prøve noe nytt eller lære noe sammen med andre.\n\nDu kan være med som arrangør fra 7. trinn og oppover.\n\nBli med og lag UKM Aure og Smøla 2027!\n\nAure og Smøla 2027: https://sys.ukm.no/2027-aure-smola-ukmaureogsmola2027/files/2026/11/UKM-forside.png\n\nhttps://delta.ukm.no/ukmid/pamelding/1576-9977/\n\nKontaktpersoner\nAnn Helen Stamnsve\nTelefon: 92897776\nE-post: ann.helen.stamnsve@smola.kommune.no\n\nRonja Elise Moe Betten\nTelefon: 97706376\nE-post: ronja.betten@smola.kommune.no\n\nSigrid Britt Golmen\nTelefon: 92087950\nE-post: sigrid.britt.flato.golmen@aure.kommune.no\n\nTrine Ulfsnes\nTelefon: 97703246\nE-post: trine.ulfsnes@aure.kommune.no\n\nPåmelding – Smøla: https://delta.ukm.no/ukmid/pamelding/1573-9977/\nPåmeldingsfrist – delta: 10.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 10.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-aure-smola-ukmaureogsmola2027",
@@ -3248,94 +3266,6 @@
       "event": {
         "all_day": false,
         "calendars": [
-          "oslo"
-        ],
-        "description": "GAMING KVELD PÅ B7\n\ntirsdag 22. desember kl. 18:00 - 22:00\n\nVestre Aker\n\nhttps://delta.ukm.no/ukmid/pamelding/324-9966/\n\nKontaktpersoner\nBalita Serge Buhendwa\nTelefon: 99866660\nE-post: villagepointproduction@gmail.com\n\nNaimo Abdulkadir Shiiq Omar\nTelefon: 41213779\nE-post: naciimonora@gmail.com\n\nArrangementsside: https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveldpab7",
-        "end": "2026-12-22T22:00:00+01:00",
-        "expires": "2026-12-22T22:00:00+01:00",
-        "id": "9966",
-        "location": ", Vestre Aker",
-        "start": "2026-12-22T18:00:00+01:00",
-        "status": "CONFIRMED",
-        "title": "GAMING KVELD PÅ B7",
-        "uid": "ukm-arrangement-9966@ukm-kalendere",
-        "url": "https://www.ukm.no/arrangement/2026-vestreaker-ukmgamingkveldpab7"
-      },
-      "page": {
-        "displayed_times": [
-          "18:00",
-          "22:00"
-        ],
-        "text": "GAMING KVELD PÅ B7\n\ntirsdag 22. desember kl. 18:00 - 22:00\n\nVestre Aker\n\nhttps://delta.ukm.no/ukmid/pamelding/324-9966/\n\nKontaktpersoner\nBalita Serge Buhendwa\nTelefon: 99866660\nE-post: villagepointproduction@gmail.com\n\nNaimo Abdulkadir Shiiq Omar\nTelefon: 41213779\nE-post: naciimonora@gmail.com",
-        "title": "GAMING KVELD PÅ B7"
-      },
-      "raw": {
-        "beskrivelse": "",
-        "fylke": {
-          "active": true,
-          "attributes": null,
-          "fake": false,
-          "id": 3,
-          "kommuner": {
-            "id": null
-          },
-          "link": "oslo",
-          "navn": "Oslo",
-          "nettverk_omrade": null
-        },
-        "id": 9966,
-        "kommuner": [
-          {
-            "fylke_id": 3,
-            "fylke_navn": "Oslo",
-            "id": 324,
-            "navn": "Vestre Aker",
-            "path": "/vestreaker/"
-          }
-        ],
-        "navn": "GAMING KVELD PÅ B7",
-        "paamelding_lenker": [
-          {
-            "id": 324,
-            "lenke": "https://delta.ukm.no/ukmid/pamelding/324-9966/",
-            "type": "kommune"
-          }
-        ],
-        "paameldingsfrist_1": 1800662340,
-        "paameldingsfrist_1_date": {
-          "date": "2027-01-22 23:59:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "paameldingsfrist_2": 1800662340,
-        "paameldingsfrist_2_date": {
-          "date": "2027-01-22 23:59:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "path": "2026-vestreaker-ukmgamingkveldpab7",
-        "start": 1797962400,
-        "start_date": {
-          "date": "2026-12-22 18:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "sted": "",
-        "stop": 1797976800,
-        "stop_date": {
-          "date": "2026-12-22 22:00:00.000000",
-          "timezone": "UTC",
-          "timezone_type": 3
-        },
-        "type": "kommune",
-        "url": "https://sys.ukm.no/2026-vestreaker-ukmgamingkveldpab7/",
-        "utvidet_gui": false
-      }
-    },
-    {
-      "event": {
-        "all_day": false,
-        "calendars": [
           "agder"
         ],
         "description": "Foto Workshop med Petter Wikøren\n\nfredag 8. januar kl. 16:00 - 17:00\n\nFokus Næringsselskap AS\n\nSirdal\n\n📸 Fotoworkshop med Petter Emil Wikøren\nHar du lyst til å bli flinkere til å ta bilder? Bli med på workshop med Petter Emil Wikøren, tidligere journalist og nå kommunikasjonsrådgiver. Han har lang erfaring med bilder som skal fortelle en historie, og nå deler han tipsene sine med deg.\nDu lærer både å ta gode bilder og å redigere dem etterpå. Du trenger ingen erfaring. Mobilen holder fint, men har du kamera, tar du det med!\n\nFredag 8. januar kl. 16–17 – Teori\nVi går gjennom det grunnleggende: lys, komposisjon, vinkler og hva som gjør et bilde interessant å se på.\n\nLørdag 9. januar kl. 10–13 – Praksis og redigering\nNå er det din tur. Vi går ut og fotograferer, og etterpå lærer du å redigere bildene dine så de får det lille ekstra.\n\n📍 Sted: Tonstad Fritidsklubb - Kjeller på Fokusbygget.\n🎒 Ta med: Mobil eller kamera (fulladet!), gjerne laptop eller nettbrett hvis du har\n💸 Gratis!\n\nhttps://delta.ukm.no/ukmid/pamelding/4228-10113/\n\nKontaktpersoner\nDan Olaf Søgård Solberg\nTelefon: 98849594\nE-post: dan.olaf.sogard.solberg@sirdal.kommune.no\n\nMarianne Tjørhom\nTelefon: 46668566\nE-post: marianne.tjorhom@sirdal.kommune.no\n\nPåmeldingsfrist – delta: 05.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-sirdal-fotoworkshopmedpetterwikoren",
@@ -3788,6 +3718,92 @@
       "event": {
         "all_day": false,
         "calendars": [
+          "moreogromsdal"
+        ],
+        "description": "Gratis kino for ungdommene i Hustadvika!\n\nfredag 15. januar kl. 18:00 - 22:00\n\nHustadvika\n\nhttps://delta.ukm.no/ukmid/pamelding/1579-10160/\n\nKontaktpersoner\nEmelie Matilde Langnes\nTelefon: 98027111\nE-post: emeliemathilde.langnes@eide.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-hustadvika-gratiskinoforungdommeneihustadvika",
+        "end": "2027-01-15T22:00:00+01:00",
+        "expires": "2027-01-15T22:00:00+01:00",
+        "id": "10160",
+        "location": ", Hustadvika",
+        "start": "2027-01-15T18:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "Gratis kino for ungdommene i Hustadvika!",
+        "uid": "ukm-arrangement-10160@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-hustadvika-gratiskinoforungdommeneihustadvika"
+      },
+      "page": {
+        "displayed_times": [
+          "18:00",
+          "22:00"
+        ],
+        "text": "Gratis kino for ungdommene i Hustadvika!\n\nfredag 15. januar kl. 18:00 - 22:00\n\nHustadvika\n\nhttps://delta.ukm.no/ukmid/pamelding/1579-10160/\n\nKontaktpersoner\nEmelie Matilde Langnes\nTelefon: 98027111\nE-post: emeliemathilde.langnes@eide.kommune.no",
+        "title": "Gratis kino for ungdommene i Hustadvika!"
+      },
+      "raw": {
+        "beskrivelse": "",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 15,
+          "kommuner": null,
+          "link": "moreogromsdal",
+          "navn": "Møre og Romsdal",
+          "nettverk_omrade": null
+        },
+        "id": 10160,
+        "kommuner": [
+          {
+            "fylke_id": 15,
+            "fylke_navn": "Møre og Romsdal",
+            "id": 1579,
+            "navn": "Hustadvika",
+            "path": "/hustadvika/"
+          }
+        ],
+        "navn": "Gratis kino for ungdommene i Hustadvika!",
+        "paamelding_lenker": [
+          {
+            "id": 1579,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/1579-10160/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1805721183,
+        "paameldingsfrist_1_date": {
+          "date": "2027-03-22 13:13:03.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1805721183,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-22 13:13:03.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-hustadvika-gratiskinoforungdommeneihustadvika",
+        "start": 1800036000,
+        "start_date": {
+          "date": "2027-01-15 18:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "",
+        "stop": 1800050400,
+        "stop_date": {
+          "date": "2027-01-15 22:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-hustadvika-gratiskinoforungdommeneihustadvika/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
           "trondelag"
         ],
         "description": "Matkunstkurs med Grete Oddrun Ekker\n\nlørdag 16. januar kl. 10:00 - 15:00\n\nNamdalseid skole\n\nNamsos\n\nLær om farger, høyder, kontraster og symmetri på tallerken.\nVi lærer om presis kutting og bruk av pinsett i matlaging.\nKreative teknikker og dekorativ mat.\nGode og friske råvarer blir omdannet til kunstverk.\nVi avslutter dagen med å nyte den fargerike maten.\n\nKurset er gratis.\nAldersgrense: 6. klasse - 18 år.\nKun 8 plasser - først til mølla.\n\nMatkunstkurs med Grete Oddrun Ekker: https://sys.ukm.no/2027-namsos-matkunstkurs/files/2026/12/Skjermbilde-2026-12-21-kl.-11.32.05-e1797849306656.png\n\nhttps://delta.ukm.no/ukmid/pamelding/5007-10153/\n\nKontaktpersoner\nJan Åge Kolstad\nTelefon: 91388316\nE-post: jan-age.kolstad@namdalseid.kommune.no\n\nPåmeldingsfrist – delta: 12.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-namsos-matkunstkurs",
@@ -3878,7 +3894,7 @@
         "calendars": [
           "akershus"
         ],
-        "description": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!\n\nlørdag 16. januar kl. 12:00 - 17:00\n\nLillestrøm kulturskole\n\nLillestrøm\n\nUKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\n\nROCKEKURS | 13–20 ÅR\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\nInstruktører annonseres snart!\n\nTegnekurs Manga 10-14 år\nLyst til å lære å tegne manga?\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\nBli med på mangakurs!\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\n\nTegnekurs - Manga 15-20 år\nTegneverksted\nEr du glad i å tegne? Dette kurset gir deg en innføring i mangas historie og teknikker, og hvordan du kan bygge opp historien og karakterene i din helt egen manga-fortelling! Her får deltakerne tett og personlig oppfølging fra tegneserieskaper Hiwar Nheli. Kurset passer for alle mellom 15 og 20 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\n\nKurs Breakdance 13-18 år\nVil du lære breaking av en norgesmester?\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\nKurset passer for ungdom mellom 13 og 18 år.\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\n\nMusikkproduksjon med Marcel Basima\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!\n\nWorkshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!: https://sys.ukm.no/2027-lillestrom-workshopsogkursilillestrom/files/2026/11/pexels-pavel-danilyuk-7802616-801x1200.jpg\n\nKontaktpersoner\nAxel Finn Arnesen\nTelefon: 91740823\nE-post: axelarnesen70@gmail.com\n\nIngrid Bølgen Halvorsen\nTelefon: 40847943\nE-post: ingridmargrethebolgen.halvorsen@lillestrom.kommune.no\n\nLars Tranum Arnegaard\nTelefon: 93472551\nE-post: laar03@lillestrom.kommune.no\n\nStian Haslie\nTelefon: 93234597\nE-post: stihasl@skedsmo.kommune.no\n\nStian Borgen\nStian er lokalkontakt i Lillestrøm, og har ansvar for det sosiale opplegget og mat til crew med base på Villa Cara\nTelefon: 97773356\nE-post: stian.borgen@lillestrom.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-lillestrom-workshopsogkursilillestrom",
+        "description": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!\n\nlørdag 16. januar kl. 12:00 - 17:00\n\nLillestrøm kulturskole\n\nLillestrøm\n\nUKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\n\nROCKEKURS | 13–20 ÅR\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\nInstruktører annonseres snart!\n\nTegnekurs Manga 10-14 år\nLyst til å lære å tegne manga?\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\nBli med på mangakurs!\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\nTidspunkt: Kl. 12-16. Felles pizza kl. 14-15.\n\nTegnekurs - Manga 15-20 år\nVil du komme i gang med å tegne din egen manga? Dette kurset egner seg perfekt for deg som vil begynne ferden inn i eget manga univers.\nKurset åpner med en gjennomgang av mangaens historie og særegenhet, før deltakerne lærer å utvikle og tegne egne karakterer, for så å begynne å utarbeide et handlingsforløp.\nInstruktør: Hiwar Nheli. Kurset passer for alle mellom 15 og 20 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\nTidspunkt: Kl. 12-16. Felles pizza kl. 14-15.\n\nKurs Breakdance 13-18 år\nVil du lære breaking av en norgesmester?\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\nKurset passer for ungdom mellom 13 og 18 år.\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\n\nMusikkproduksjon med Marcel Basima\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!\n\nWorkshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!: https://sys.ukm.no/2027-lillestrom-workshopsogkursilillestrom/files/2026/11/pexels-pavel-danilyuk-7802616-801x1200.jpg\n\nKontaktpersoner\nAxel Finn Arnesen\nTelefon: 91740823\nE-post: axelarnesen70@gmail.com\n\nIngrid Bølgen Halvorsen\nTelefon: 40847943\nE-post: ingridmargrethebolgen.halvorsen@lillestrom.kommune.no\n\nLars Tranum Arnegaard\nTelefon: 93472551\nE-post: laar03@lillestrom.kommune.no\n\nStian Haslie\nTelefon: 93234597\nE-post: stihasl@skedsmo.kommune.no\n\nStian Borgen\nStian er lokalkontakt i Lillestrøm, og har ansvar for det sosiale opplegget og mat til crew med base på Villa Cara\nTelefon: 97773356\nE-post: stian.borgen@lillestrom.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-lillestrom-workshopsogkursilillestrom",
         "end": "2027-01-16T17:00:00+01:00",
         "expires": "2027-01-16T17:00:00+01:00",
         "id": "10015",
@@ -3894,11 +3910,11 @@
           "12:00",
           "17:00"
         ],
-        "text": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!\n\nlørdag 16. januar kl. 12:00 - 17:00\n\nLillestrøm kulturskole\n\nLillestrøm\n\nUKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\n\nROCKEKURS | 13–20 ÅR\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\nInstruktører annonseres snart!\n\nTegnekurs Manga 10-14 år\nLyst til å lære å tegne manga?\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\nBli med på mangakurs!\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\n\nTegnekurs - Manga 15-20 år\nTegneverksted\nEr du glad i å tegne? Dette kurset gir deg en innføring i mangas historie og teknikker, og hvordan du kan bygge opp historien og karakterene i din helt egen manga-fortelling! Her får deltakerne tett og personlig oppfølging fra tegneserieskaper Hiwar Nheli. Kurset passer for alle mellom 15 og 20 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\n\nKurs Breakdance 13-18 år\nVil du lære breaking av en norgesmester?\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\nKurset passer for ungdom mellom 13 og 18 år.\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\n\nMusikkproduksjon med Marcel Basima\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!\n\nWorkshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!: https://sys.ukm.no/2027-lillestrom-workshopsogkursilillestrom/files/2026/11/pexels-pavel-danilyuk-7802616-801x1200.jpg\n\nKontaktpersoner\nAxel Finn Arnesen\nTelefon: 91740823\nE-post: axelarnesen70@gmail.com\n\nIngrid Bølgen Halvorsen\nTelefon: 40847943\nE-post: ingridmargrethebolgen.halvorsen@lillestrom.kommune.no\n\nLars Tranum Arnegaard\nTelefon: 93472551\nE-post: laar03@lillestrom.kommune.no\n\nStian Haslie\nTelefon: 93234597\nE-post: stihasl@skedsmo.kommune.no\n\nStian Borgen\nStian er lokalkontakt i Lillestrøm, og har ansvar for det sosiale opplegget og mat til crew med base på Villa Cara\nTelefon: 97773356\nE-post: stian.borgen@lillestrom.kommune.no",
+        "text": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!\n\nlørdag 16. januar kl. 12:00 - 17:00\n\nLillestrøm kulturskole\n\nLillestrøm\n\nUKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\n\nROCKEKURS | 13–20 ÅR\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\nInstruktører annonseres snart!\n\nTegnekurs Manga 10-14 år\nLyst til å lære å tegne manga?\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\nBli med på mangakurs!\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\nTidspunkt: Kl. 12-16. Felles pizza kl. 14-15.\n\nTegnekurs - Manga 15-20 år\nVil du komme i gang med å tegne din egen manga? Dette kurset egner seg perfekt for deg som vil begynne ferden inn i eget manga univers.\nKurset åpner med en gjennomgang av mangaens historie og særegenhet, før deltakerne lærer å utvikle og tegne egne karakterer, for så å begynne å utarbeide et handlingsforløp.\nInstruktør: Hiwar Nheli. Kurset passer for alle mellom 15 og 20 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\nTidspunkt: Kl. 12-16. Felles pizza kl. 14-15.\n\nKurs Breakdance 13-18 år\nVil du lære breaking av en norgesmester?\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\nKurset passer for ungdom mellom 13 og 18 år.\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\n\nMusikkproduksjon med Marcel Basima\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!\n\nWorkshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!: https://sys.ukm.no/2027-lillestrom-workshopsogkursilillestrom/files/2026/11/pexels-pavel-danilyuk-7802616-801x1200.jpg\n\nKontaktpersoner\nAxel Finn Arnesen\nTelefon: 91740823\nE-post: axelarnesen70@gmail.com\n\nIngrid Bølgen Halvorsen\nTelefon: 40847943\nE-post: ingridmargrethebolgen.halvorsen@lillestrom.kommune.no\n\nLars Tranum Arnegaard\nTelefon: 93472551\nE-post: laar03@lillestrom.kommune.no\n\nStian Haslie\nTelefon: 93234597\nE-post: stihasl@skedsmo.kommune.no\n\nStian Borgen\nStian er lokalkontakt i Lillestrøm, og har ansvar for det sosiale opplegget og mat til crew med base på Villa Cara\nTelefon: 97773356\nE-post: stian.borgen@lillestrom.kommune.no",
         "title": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!"
       },
       "raw": {
-        "beskrivelse": "UKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\r\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\r\n\r\nROCKEKURS | 13–20 ÅR\r\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\r\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\r\nInstruktører annonseres snart!\r\n\r\nTegnekurs Manga 10-14 år\r\nLyst til å lære å tegne manga?\r\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\r\nBli med på mangakurs!\r\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\r\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\r\n\r\nTegnekurs - Manga 15-20 år\r\nTegneverksted \r\nEr du glad i å tegne? Dette kurset gir deg en innføring i mangas historie og teknikker, og hvordan du kan bygge opp historien og karakterene i din helt egen manga-fortelling! Her får deltakerne tett og personlig oppfølging fra tegneserieskaper Hiwar Nheli. Kurset passer for alle mellom 15 og 20 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\r\n\r\nKurs Breakdance 13-18 år\r\nVil du lære breaking av en norgesmester?\r\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\r\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\r\nKurset passer for ungdom mellom 13 og 18 år.\r\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\r\n\r\nMusikkproduksjon med Marcel Basima\r\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!",
+        "beskrivelse": "UKM i Lillestrøm inviterer til gratis workshop 16. januar! Vi arrangerer fem parallelle kurs denne dagen innen dans, musikk og manga-tegning. Gratis pizza til alle deltakere kl. 14:00. Se på billettene og meld deg på det kurset som passer deg.\r\nPåmelding her: https://event.checkin.no/237120/ukm-workshop-2027-se-tidspunkter-for-de-ulike-kursene-i-beskrivelsen-i-billettene\r\n\r\nROCKEKURS | 13–20 ÅR\r\nSpiller du i band? Vil du utvikle deg som musiker og ta samspillet til et nytt nivå?\r\nBli med på rockekurs! Her får du muligheten til å utvikle ferdighetene dine, hente inspirasjon og bli enda bedre sammen med bandet ditt.\r\nInstruktører annonseres snart!\r\n\r\nTegnekurs Manga 10-14 år\r\nLyst til å lære å tegne manga?\r\nEr du glad i manga og anime, og har lyst til å lære å tegne dine egne karakterer?\r\nBli med på mangakurs!\r\nPå dette nybegynnerkurset får du utforske mangastilen, lære grunnleggende tegneteknikker og prøve deg på å skape dine egne karakterer.\r\nKurset passer for alle mellom 10 og 14 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\r\nTidspunkt: Kl. 12-16. Felles pizza kl. 14-15.\r\n\r\nTegnekurs - Manga 15-20 år \r\nVil du komme i gang med å tegne din egen manga? Dette kurset egner seg perfekt for deg som vil begynne ferden inn i eget manga univers.\r\nKurset åpner med en gjennomgang av mangaens historie og særegenhet, før deltakerne lærer å utvikle og tegne egne karakterer, for så å begynne å utarbeide et handlingsforløp. \r\nInstruktør: Hiwar Nheli. Kurset passer for alle mellom 15 og 20 år, og du trenger ingen erfaring fra før. Det viktigste er at du har lyst til å tegne!\r\nTidspunkt: Kl. 12-16. Felles pizza kl. 14-15.\r\n\r\nKurs Breakdance 13-18 år\r\nVil du lære breaking av en norgesmester?\r\nBli med på dansekurs med Elias Kleven Gausen (Rhythm Box), dobbelt norgesmester i breaking og tidligere landslagsdanser! [nrk.no]\r\nPå kurset får du utforske breaking, lære kule moves og utvikle din egen stil. Her handler det om rytme, kreativitet, mestring og danseglede!\r\nKurset passer for ungdom mellom 13 og 18 år.\r\nEnten du har danset før eller har lyst til å prøve breaking for første gang, er du velkommen!\r\n\r\nMusikkproduksjon med Marcel Basima\r\nLag musikk med produsenten bak noen av Norges største artister!Bli med på workshop i musikkproduksjon og låtskriving med Marcel Basima! Han har jobbet med artister som Karpe, Arif, Gabrielle og Stig Brenner.Sammen lager dere en låt helt fra bunnen av, fra beats og melodier til tekst og vokalinnspilling. Du får også tips om musikkproduksjon og muligheten til å stille spørsmål om musikkbransjen.Ingen forkunnskaper nødvendig!",
         "fylke": {
           "active": true,
           "attributes": null,
@@ -4026,6 +4042,94 @@
         "type": "fylke",
         "url": "https://sys.ukm.no/2027-vestfold-ukm-festivalenivestfold/",
         "utvidet_gui": true
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
+          "vestfold"
+        ],
+        "description": "UKM Færder/Vestfold\n\nlørdag 16. januar kl. 12:00 - søndag 17. januar kl. 19:00\n\nHjertnes kino og kulturhus\n\nFærder\n\nhttps://delta.ukm.no/ukmid/pamelding/3911-10161/\n\nKontaktpersoner\nSigny Magnusdottir\nTelefon: 97964017\nE-post: magnus_signy@hotmail.com\n\nAndrea Pihl\nProdusent UKM Færder\nTelefon: 45850249\nE-post: andreapihl@icloud.com\n\nNikoline Sivertsen\nProdusent UKM Færder\nTelefon: 92081135\nE-post: sivertsen.nikoline@gmail.com\n\nPåmeldingsfrist – delta: 31.12.2026 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 31.12.2026 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-farder-farderjanuar",
+        "end": "2027-01-17T19:00:00+01:00",
+        "expires": "2027-01-17T19:00:00+01:00",
+        "id": "10161",
+        "location": "Hjertnes kino og kulturhus, Færder",
+        "start": "2027-01-16T12:00:00+01:00",
+        "status": "CONFIRMED",
+        "title": "UKM Færder/Vestfold",
+        "uid": "ukm-arrangement-10161@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-farder-farderjanuar"
+      },
+      "page": {
+        "displayed_times": [
+          "12:00",
+          "19:00"
+        ],
+        "text": "UKM Færder/Vestfold\n\nlørdag 16. januar kl. 12:00 - søndag 17. januar kl. 19:00\n\nHjertnes kino og kulturhus\n\nFærder\n\nhttps://delta.ukm.no/ukmid/pamelding/3911-10161/\n\nKontaktpersoner\nSigny Magnusdottir\nTelefon: 97964017\nE-post: magnus_signy@hotmail.com\n\nAndrea Pihl\nProdusent UKM Færder\nTelefon: 45850249\nE-post: andreapihl@icloud.com\n\nNikoline Sivertsen\nProdusent UKM Færder\nTelefon: 92081135\nE-post: sivertsen.nikoline@gmail.com",
+        "title": "UKM Færder/Vestfold"
+      },
+      "raw": {
+        "beskrivelse": "",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 39,
+          "kommuner": {
+            "id": null
+          },
+          "link": "vestfold",
+          "navn": "Vestfold",
+          "nettverk_omrade": null
+        },
+        "id": 10161,
+        "kommuner": [
+          {
+            "fylke_id": 39,
+            "fylke_navn": "Vestfold",
+            "id": 3911,
+            "navn": "Færder",
+            "path": "/farder/"
+          }
+        ],
+        "navn": "UKM Færder/Vestfold",
+        "paamelding_lenker": [
+          {
+            "id": 3911,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/3911-10161/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1798761540,
+        "paameldingsfrist_1_date": {
+          "date": "2026-12-31 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1798761540,
+        "paameldingsfrist_2_date": {
+          "date": "2026-12-31 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-farder-farderjanuar",
+        "start": 1800100800,
+        "start_date": {
+          "date": "2027-01-16 12:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "Hjertnes kino og kulturhus",
+        "stop": 1800212400,
+        "stop_date": {
+          "date": "2027-01-17 19:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-farder-farderjanuar/",
+        "utvidet_gui": false
       }
     },
     {
@@ -20678,5 +20782,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-22T11:44:32.652026+00:00"
+  "generated_at": "2026-12-23T11:36:56.714922+00:00"
 }
