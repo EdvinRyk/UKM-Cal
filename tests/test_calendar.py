@@ -5,11 +5,12 @@ from pathlib import Path
 import tempfile
 import unittest
 from unittest.mock import patch
+from urllib.error import HTTPError
 
 from ukm_calendar.calendar import (OSLO, InvalidEventDates, backstage_deadline, cancelled, county_memberships,
                                    is_test_county, make_calendar, normalize, revisions, source_date)
 from ukm_calendar.publish import build, load
-from ukm_calendar.source import SourceError, event_page, search_all
+from ukm_calendar.source import Client, NotFoundError, SourceError, event_page, search_all
 
 try:
     from icalendar import Calendar
@@ -93,6 +94,12 @@ class SourceTests(unittest.TestCase):
         with self.assertRaises(SourceError):
             event_page('<main><h2>404</h2></main>', 'https://www.ukm.no/arrangement/missing')
 
+    def test_http_404_has_specific_not_found_error(self):
+        error = HTTPError("https://api.ukm.no/missing", 404, "Not Found", {}, None)
+        with patch("ukm_calendar.source.urlopen", side_effect=error):
+            with self.assertRaises(NotFoundError):
+                Client(attempts=1).text("https://api.ukm.no/missing")
+
 
 class PublishTests(unittest.TestCase):
     def test_invalid_event_date_is_skipped_and_reported(self):
@@ -127,6 +134,37 @@ class PublishTests(unittest.TestCase):
             {"id": 10111, "reason": "Arrangement 10111 slutter før det starter"}
         ])
         self.assertTrue(any("10111" in message and "utelates" in message for message in progress))
+
+    def test_stale_search_result_404_is_skipped_and_reported(self):
+        valid, page = fixture()
+        counties = [{**county, "active": True, "fake": False} for county in COUNTIES]
+
+        class Client:
+            def api(self, method, **params):
+                if method == "alle_fylker":
+                    return counties
+                if method == "alle_kommende_arrangementer":
+                    return [valid]
+                if method == "single_arrangement":
+                    raise NotFoundError("HTTP 404: stale event")
+                if method == "arrangement_innslag":
+                    return []
+                raise AssertionError(f"Unexpected API method: {method}")
+
+            def text(self, url):
+                return "<main><h1>Arrangement</h1></main>"
+
+        progress = []
+        with patch("ukm_calendar.publish.search_credentials", return_value=("app", "key")), \
+             patch("ukm_calendar.publish.search_all", return_value=(
+                 [{"path": "stale-event", "startDate": 1793116800000}], {"pages": 1, "hits": 1, "complete": True}
+             )), \
+             patch("ukm_calendar.publish.event_page", return_value=page):
+            _, records, metadata = load(Client(), NOW, progress=progress.append)
+
+        self.assertEqual([record["event"]["id"] for record in records], ["9902"])
+        self.assertIn({"path": "stale-event", "reason": "HTTP 404: stale event"}, metadata["skipped"])
+        self.assertTrue(any("stale-event" in message and "utelates" in message for message in progress))
 
 
 class CalendarTests(unittest.TestCase):

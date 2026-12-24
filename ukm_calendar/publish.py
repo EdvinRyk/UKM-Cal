@@ -14,7 +14,7 @@ from urllib.parse import quote, urljoin, urlparse
 from .calendar import (OSLO, InvalidEventDates, backstage_deadline, is_test_county, make_calendar, normalize,
                        revisions, short_name)
 from .registrations import public_entries, snapshot as registration_snapshot
-from .source import Client, Document, SourceError, WEB, event_page, search_all, search_credentials
+from .source import Client, Document, NotFoundError, SourceError, WEB, event_page, search_all, search_credentials
 
 
 def read_json(path, default):
@@ -75,13 +75,19 @@ def load(client, now, workers=4, progress=print):
             raise SourceError("Ugyldig arrangementspath")
         raw = raw_by_path.get(path)
         if raw is None:
-            raw = client.api("single_arrangement", path=path)
+            try:
+                raw = client.api("single_arrangement", path=path)
+            except NotFoundError as error:
+                return None, {"path": path, "reason": str(error)}
         if not isinstance(raw, dict) or raw.get("path") != path or not raw.get("id"):
             raise SourceError("Detalj-API-et returnerte feil arrangement: " + path)
         if is_test_county(raw, counties):
             return None, {"id": raw["id"], "reason": "UKM markerer fylket som fake"}
         # Fetch all candidate pages, including extended festival layouts.
-        page = event_page(client.text(WEB + "/arrangement/" + quote(path)), WEB + "/arrangement/" + path)
+        try:
+            page = event_page(client.text(WEB + "/arrangement/" + quote(path)), WEB + "/arrangement/" + path)
+        except NotFoundError as error:
+            return None, {"id": raw["id"], "path": path, "reason": str(error)}
         try:
             normalized = normalize(raw, page, counties, hit_by_path.get(path))
         except InvalidEventDates as error:
@@ -99,7 +105,7 @@ def load(client, now, workers=4, progress=print):
             if skip:
                 skipped.append(skip)
                 if skip["reason"] != "UKM markerer fylket som fake":
-                    progress(f"Advarsel: arrangement {skip['id']} utelates: {skip['reason']}")
+                    progress(f"Advarsel: arrangement {skip.get('id') or skip.get('path')} utelates: {skip['reason']}")
     ids = [r["event"]["id"] for r in records]
     if len(ids) != len(set(ids)):
         raise SourceError("Samme arrangements-ID har flere aktive sider")

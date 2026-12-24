@@ -18,6 +18,10 @@ class SourceError(RuntimeError):
     pass
 
 
+class NotFoundError(SourceError):
+    pass
+
+
 class Client:
     def __init__(self, attempts=3):
         self.attempts = attempts
@@ -35,6 +39,8 @@ class Client:
                         raise SourceError("For stort svar fra " + url)
                     return data.decode("utf-8")
             except (HTTPError, URLError, TimeoutError, ConnectionError) as error:
+                if isinstance(error, HTTPError) and error.code == 404:
+                    raise NotFoundError(f"HTTP 404: {url}") from error
                 if isinstance(error, HTTPError) and error.code not in (429, 500, 502, 503, 504):
                     raise SourceError(f"HTTP {error.code}: {url}") from error
                 if attempt == self.attempts - 1:
