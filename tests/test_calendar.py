@@ -380,10 +380,15 @@ class BackstageDeadlineTests(unittest.TestCase):
                 self.assertNotIn("registrations", item)
                 self.assertIn("title", item)
                 self.assertIn("start", item)
+                self.assertIn("location", item)
             page = (output / "site/index.html").read_text()
             self.assertIn("Utforsk arrangementskalenderen", page)
             self.assertIn('id="filter-all"', page)
             self.assertIn('id="filter-none"', page)
+            self.assertIn('id="calendar-tab"', page)
+            self.assertIn('id="map-tab"', page)
+            self.assertIn('id="event-map"', page)
+            self.assertIn("photon.komoot.io/api/", page)
 
 
 class AtomicBuildTests(unittest.TestCase):

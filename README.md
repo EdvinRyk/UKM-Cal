@@ -37,7 +37,9 @@ Kjøring av workflow fra en fork kan måtte aktiveres under Actions først. GitH
 
 ## Bruke kalenderne
 
-Nettsiden har også en månedskalender for å utforske arrangementene uten å abonnere. Slå fylker og nasjonale arrangementer av eller på, velg en dag for å se oppføringene, og gå mellom måneder. Valget huskes i nettleseren. Et arrangement som gjelder flere fylker vises bare én gang når flere av dem er valgt. Denne visningen er separat fra abonnementene: den endrer ikke iCalendar-filene eller kalenderne du allerede har lagt til.
+Nettsiden har en månedskalender og en kartvisning for å utforske arrangementene uten å abonnere. Slå fylker og nasjonale arrangementer av eller på; valget huskes i nettleseren. I kalenderen kan du velge en dag og gå mellom måneder. Kartet viser arrangementer som markører, med en liste over steder og lenker til arrangementssider. Arrangementer på samme sted deler markør. Et arrangement som gjelder flere fylker vises bare én gang når flere av dem er valgt. Denne visningen er separat fra abonnementene: den endrer ikke iCalendar-filene eller kalenderne du allerede har lagt til.
+
+Kartfliser leveres av OpenStreetMap, og stedene søkes opp via Photon når kartfanen åpnes. Oppslagene mellomlagres i nettleseren. Dersom et sted ikke kan plasseres, finnes det en lenke til OpenStreetMap-søk ved arrangementet.
 
 Åpne det publiserte nettstedet og velg **Legg til i Google Kalender**. Knappen viser riktig HTTPS-lenke og åpner en veiledning: kopier lenken, åpne Googles **Fra nettadresse**, lim inn lenken og velg **Legg til kalender**. Dette bruker [Googles dokumenterte abonnementsflyt](https://support.google.com/calendar/answer/37100?hl=no), og unngår snarveier med `cid` som Google kan avvise. Du kan også bruke **Kopier lenke** på kalenderkortet.
 
