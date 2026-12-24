@@ -1,7 +1,7 @@
 {
   "antall_arrangementer": 196,
-  "antall_deltakernavn_i_innslag": 262,
-  "antall_innslag": 740,
+  "antall_deltakernavn_i_innslag": 265,
+  "antall_innslag": 746,
   "arrangementer": [
     {
       "antall_innslag": 10,
@@ -553,7 +553,7 @@
       "navn": "UKM-festivalen i Vestfold"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 3,
       "arrangement_id": "10161",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-farder-farderjanuar",
       "innslag": [
@@ -567,6 +567,12 @@
           "beskrivelse": "Jeg driver med kunst på fritiden. jeg har altid likt å gjøre ting med hendene mine. Jeg går på kulturskolen i Færder og ønsker å vise frem et bilde jeg har laget",
           "deltakernavn": [],
           "id": "263368",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Veldig glad i å tegne og male",
+          "deltakernavn": [],
+          "id": "263384",
           "navn": "Utstilling innslag"
         }
       ],
@@ -711,6 +717,17 @@
           "navn": "Farge og liv"
         },
         {
+          "beskrivelse": "Spilt sammen en gang",
+          "deltakernavn": [
+            "Edel Malene Torset Roksvåg",
+            "Ian Boot",
+            "Linnea Boot",
+            "Lukas Skjølberg"
+          ],
+          "id": "262346",
+          "navn": "FEVER DREAM"
+        },
+        {
           "beskrivelse": "Jeg er en ung fotograf på en alder av 16 år. Jeg er en blid type, og tar hobbyen seriøst",
           "deltakernavn": [
             "Martin Budeng-Karlsvik"
@@ -794,14 +811,6 @@
           ],
           "id": "262729",
           "navn": "Les Dix Étoiles"
-        },
-        {
-          "beskrivelse": "Jeg liker og spille gitar",
-          "deltakernavn": [
-            "Madeleine Sletta"
-          ],
-          "id": "263313",
-          "navn": "Madeleine"
         },
         {
           "beskrivelse": ".",
@@ -2452,7 +2461,7 @@
       "navn": "UKM Samnanger 2027"
     },
     {
-      "antall_innslag": 24,
+      "antall_innslag": 25,
       "arrangement_id": "9706",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027",
       "innslag": [
@@ -2533,6 +2542,12 @@
           "deltakernavn": [],
           "id": "263066",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Vi er dansere som danser mye på fritiden, gikk i barnehage sammen og har vært venner siden det.",
+          "deltakernavn": [],
+          "id": "263393",
+          "navn": "Dans innslag"
         },
         {
           "beskrivelse": "3 år i UKM",
@@ -3465,7 +3480,7 @@
           "navn": "Musikk innslag"
         },
         {
-          "beskrivelse": "Jeg dr en transperson og jeg har ikke startet med testosteron enda. Jeg har aldri sunget offentlig før og har vært veldig redd for å opptre og synge foran andre, men jeg skal gjøre mitt beste.Jeg tenker UKM er en bra sjanse.",
+          "beskrivelse": "Jeg dr en transperson og jeg har ikke startet med testosteron enda. Jeg har aldri sunget offentlig før og har vært veldig redd for å opptre og synge foran andre, men jeg skal gjøre mitt beste.Jeg tenker UKM er en bra sjanse. Jeg er selvlært.",
           "deltakernavn": [],
           "id": "263306",
           "navn": "Musikk innslag"
@@ -4457,17 +4472,10 @@
       "navn": "Sauda og Suldal"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 0,
       "arrangement_id": "10141",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-ralingen-ukmralingen2027",
-      "innslag": [
-        {
-          "beskrivelse": "Vi er Musikkzone – et kreativt fellesskap med stor interesse for musikk, teater og scenekunst! Vi arrangerer konserter, lager forestillinger og jobber med ulike kreative prosjekter. Målet vårt er å skape gode kulturopplevelser, samarbeide og gi rom for kreativ utfoldelse.",
-          "deltakernavn": [],
-          "id": "263318",
-          "navn": "Musikk innslag"
-        }
-      ],
+      "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10141",
       "navn": "UKM Rælingen 2027"
     },
@@ -4796,7 +4804,7 @@
       "navn": "UKM Melhus 2027"
     },
     {
-      "antall_innslag": 24,
+      "antall_innslag": 25,
       "arrangement_id": "9910",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante",
       "innslag": [
@@ -4882,6 +4890,12 @@
           "beskrivelse": "Hei! Jeg konferansier i 2025 og 2026, og synes det er skikkelig gøy!",
           "deltakernavn": [],
           "id": "263018",
+          "navn": "Konferansier innslag"
+        },
+        {
+          "beskrivelse": "Selv om jeg ikke har tidligere arbeidserfaring, er jeg aktiv i både korps og volleyball, gjennom disse har jeg lært å ta ansvar og jobbe som et lag. En som har vært med på både konserter og turneringer, vet jeg hvor viktig det er å møte opp presis, være godt forberedt og bidra til et godt miljø. Jeg er lærevillig, blid, positiv, lærevillig og liker å møte nye mennesker. Jeg ønsker å få erfaring gjennom UKM, og jeg vil gjøre mitt beste for å være en god representant for arrangementet.",
+          "deltakernavn": [],
+          "id": "263390",
           "navn": "Konferansier innslag"
         },
         {
@@ -5311,7 +5325,7 @@
       "navn": "Storfjord - Omasvuotna - Omasvuono"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "9959",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-lorenskog-ukmlorenskog2027",
       "innslag": [
@@ -5320,6 +5334,12 @@
           "deltakernavn": [],
           "id": "262521",
           "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Metal, mystikk og fantasy renner gjennom åra mine.",
+          "deltakernavn": [],
+          "id": "263331",
+          "navn": "Utstilling innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9959",
@@ -5383,10 +5403,17 @@
       "navn": "Ullern 2027"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "10116",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-alna-alna",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Jeg heter Alisia, er 12 år gammel og elsker musikk. Jeg er spesielt interessert i alternativt og experimentell musikk. Jeg liker å prøve ut forskjellige musikksjangre og uttrykke meg kreativt gjennom sang.",
+          "deltakernavn": [],
+          "id": "263370",
+          "navn": "Musikk innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10116",
       "navn": "Alna"
     },
@@ -5881,7 +5908,7 @@
       "navn": "Hjartdal og Notodden"
     },
     {
-      "antall_innslag": 8,
+      "antall_innslag": 9,
       "arrangement_id": "9889",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-orkland-ukmorkland2027",
       "innslag": [
@@ -5932,6 +5959,12 @@
           "deltakernavn": [],
           "id": "263267",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Jeg er ei jente på 14 år i niende trinn Mariell neerland hildrum",
+          "deltakernavn": [],
+          "id": "263388",
+          "navn": "Arrangør innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9889",
@@ -5967,10 +6000,16 @@
       "navn": "UKM Søndre Nordstrand"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "9821",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trysil-trysil",
       "innslag": [
+        {
+          "beskrivelse": "Vi er et lite band fra musikk linja i tynset",
+          "deltakernavn": [],
+          "id": "262664",
+          "navn": "Musikk innslag"
+        },
         {
           "beskrivelse": "Jeg er en gutt som er interessert i musikk. Jeg har tidligere deltatt med rockebandet The Crocodiles / Kvilsten, men skal nå delta alene. Jeg har sunget hele livet, og melder meg på litt smått spontant!",
           "deltakernavn": [],
@@ -6572,5 +6611,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-23T11:36:56.714922+00:00"
+  "oppdatert": "2026-12-24T11:39:58.284956+00:00"
 }
