@@ -128,8 +128,27 @@ h1{font-size:clamp(36px,6vw,64px);line-height:1.08;letter-spacing:-.045em;margin
 .copy{border:1px solid var(--accent-border);background:transparent;border-radius:9px;color:var(--ink);padding:9px 12px;font:inherit;font-size:14px;cursor:pointer}
 .file{font-size:14px}.url{margin-top:16px;font-size:12px;overflow-wrap:anywhere;color:var(--muted)}footer{margin-top:44px;border-top:1px solid var(--border);padding-top:24px;font-size:14px}
 a:focus-visible,button:focus-visible{outline:3px solid #e09f24;outline-offset:4px}.preview{padding:12px;background:var(--preview);border-radius:8px}
+.calendar-section{margin:56px 0}.calendar-section>p{max-width:760px}.calendar-layout{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(240px,.8fr);gap:20px;margin-top:22px}
+.calendar-panel,.filter-panel,.agenda{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px;min-width:0}
+.calendar-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:16px}.calendar-toolbar h3{margin:0;text-transform:capitalize;font-size:20px}
+.calendar-toolbar button,.filter-actions button{border:1px solid var(--accent-border);background:transparent;border-radius:8px;color:var(--ink);padding:8px 11px;font:inherit;cursor:pointer}
+.calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.weekday{text-align:center;color:var(--muted);font-size:12px;padding:6px 0}
+.day{min-height:74px;border:1px solid transparent;border-radius:8px;background:var(--paper);color:var(--ink);padding:7px;text-align:left;font:inherit;cursor:pointer}
+.day.outside{color:var(--muted);opacity:.65}.day.today{border-color:var(--accent-border)}.day.selected{background:var(--national);border-color:var(--green)}.day-number{font-size:13px}.event-dots{display:flex;gap:3px;flex-wrap:wrap;margin-top:8px}.event-dot{width:7px;height:7px;border-radius:50%;background:var(--green)}.day-count{font-size:11px;color:var(--muted)}
+.filter-panel h3,.agenda h3{margin:0 0 12px;font-size:18px}.filter-actions{display:flex;gap:8px;margin-bottom:12px}.calendar-filters{display:grid;gap:7px;max-height:330px;overflow:auto}
+.calendar-filter{display:flex;gap:9px;align-items:center;font-size:14px;cursor:pointer}.calendar-filter input{accent-color:var(--green);width:17px;height:17px}.filter-count{color:var(--muted);font-size:13px;margin:12px 0 0}
+.agenda{margin-top:20px}.agenda-list{display:grid;gap:10px}.agenda-event{border-left:3px solid var(--accent-border);padding:8px 12px;background:var(--paper);border-radius:0 8px 8px 0}.agenda-event.deadline{border-color:#e0b35b}.agenda-event.cancelled{border-color:#d98989}.agenda-event.cancelled a{text-decoration:line-through}.agenda-event a{font-weight:650}.agenda-event p{margin:3px 0 0;color:var(--muted);font-size:14px}.empty-agenda,.calendar-error{color:var(--muted)}
+@media(max-width:760px){.calendar-layout{grid-template-columns:1fr}.calendar-filters{grid-template-columns:repeat(auto-fit,minmax(150px,1fr));max-height:240px}.day{min-height:58px;padding:5px}.calendar-panel,.filter-panel,.agenda{padding:14px}}
 dialog{width:560px;max-width:calc(100% - 32px);max-height:calc(100% - 32px);overflow:auto;border:1px solid var(--border);border-radius:18px;padding:28px;background:var(--card);color:var(--ink)}dialog::backdrop{background:rgb(0 0 0 / .75)}.dialog-close{float:right;border:0;background:transparent;color:var(--ink);font:28px/1 system-ui;cursor:pointer;padding:0 0 12px 16px}.steps{padding-left:22px}.steps li{padding-left:4px;margin:18px 0}.feed-input{width:100%;margin:10px 0;padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--paper);color:var(--ink);font:14px/1.5 ui-monospace,monospace}.dialog-note{font-size:14px;color:var(--muted)}
 """
+
+
+def browser_calendar(counties, events):
+    calendars = [{"slug": "nasjonalt", "name": "Nasjonale arrangementer"}]
+    calendars.extend({"slug": c["link"], "name": short_name(c["navn"])} for c in counties)
+    public_fields = ("id", "title", "url", "location", "start", "end", "all_day", "calendars", "kind", "status")
+    return {"version": 1, "calendars": calendars,
+            "events": [{key: event[key] for key in public_fields if key in event} for event in events]}
 
 
 def index_html(counties, events, generated_at, base_url):
@@ -161,6 +180,27 @@ def index_html(counties, events, generated_at, base_url):
 <p class="muted">Google bestemmer når nye opplysninger hentes, så endringer kan vises senere enn tidspunktet ovenfor. Bruk abonnement for løpende oppdateringer; import av en nedlastet fil gir en engangskopi.</p>
 <p class="muted">Fylkeskalenderne inneholder lokale og regionale arrangementer. Den nasjonale kalenderen inneholder bare arrangementer UKM har klassifisert på landsnivå.</p></div>
 <p id="preview" class="preview" hidden>Dette er en lokal forhåndsvisning. Kalenderne må publiseres på en offentlig HTTPS-adresse før Google kan abonnere.</p>
+<section class="calendar-section" aria-labelledby="calendar-heading">
+<h2 id="calendar-heading">Utforsk arrangementskalenderen</h2>
+<p class="muted">Velg hvilke fylker og nasjonale arrangementer som skal vises. Et arrangement som gjelder flere fylker vises bare én gang. Velg en dag for å lese mer.</p>
+<p id="calendar-loading" class="muted" role="status">Laster arrangementer …</p>
+<p id="calendar-error" class="calendar-error" role="alert" hidden>Kalenderen kunne ikke lastes. Prøv å oppdatere siden.</p>
+<div id="calendar-app" hidden>
+<div class="calendar-layout">
+<section class="calendar-panel" aria-label="Månedskalender">
+<div class="calendar-toolbar"><button id="month-prev" type="button" aria-label="Forrige måned">←</button><h3 id="month-label"></h3><button id="month-next" type="button" aria-label="Neste måned">→</button></div>
+<div id="calendar-grid" class="calendar-grid" role="grid" aria-label="Arrangementer per dag"></div>
+</section>
+<aside class="filter-panel" aria-labelledby="filter-heading">
+<h3 id="filter-heading">Vis kalendere</h3>
+<div class="filter-actions"><button id="filter-all" type="button">Alle</button><button id="filter-none" type="button">Ingen</button></div>
+<div id="calendar-filters" class="calendar-filters"></div>
+<p id="filter-count" class="filter-count" aria-live="polite"></p>
+</aside>
+</div>
+<section class="agenda" aria-labelledby="agenda-heading"><h3 id="agenda-heading"></h3><div id="agenda-list" class="agenda-list"></div></section>
+</div>
+</section>
 <div class="grid">{''.join(cards)}</div><p id="feedback" role="status" aria-live="polite"></p>
 <footer><p>Kilde: <a href="https://www.ukm.no/arrangement">UKMs offentlige arrangementssider</a>. Oversikten er en uavhengig tjeneste. Kontakt arrangøren via UKM for spørsmål om innholdet.</p>
 <p>Bare kommende og pågående arrangementer tas med. En passert påmeldingsfrist beholdes frem til arrangementet er avsluttet. Et tomt abonnement fylles automatisk når UKM publiserer aktuelle arrangementer. <a href="status.json">Oppdateringsstatus</a>.</p></footer>
@@ -208,6 +248,130 @@ document.querySelectorAll('[data-copy]').forEach(el => el.addEventListener('clic
   catch {{ out.textContent = 'Kopier denne lenken: ' + feed(el.dataset.copy); }}
 }}));
 document.querySelector('#preview').hidden = !local || !!publicBase;
+const monthNames = new Intl.DateTimeFormat('nb-NO', {{month:'long',year:'numeric',timeZone:'Europe/Oslo'}});
+const osloParts = new Intl.DateTimeFormat('en-GB', {{timeZone:'Europe/Oslo',year:'numeric',month:'2-digit',day:'2-digit'}});
+const osloTimeParts = new Intl.DateTimeFormat('en-GB', {{timeZone:'Europe/Oslo',hourCycle:'h23',hour:'2-digit',minute:'2-digit'}});
+const dayFormat = new Intl.DateTimeFormat('nb-NO', {{day:'numeric',month:'long',year:'numeric',timeZone:'Europe/Oslo'}});
+const timeFormat = new Intl.DateTimeFormat('nb-NO', {{hour:'2-digit',minute:'2-digit',timeZone:'Europe/Oslo'}});
+const pad = value => String(value).padStart(2,'0');
+const keyOf = date => date.getUTCFullYear() + '-' + pad(date.getUTCMonth()+1) + '-' + pad(date.getUTCDate());
+const dateFromKey = key => {{ const [y,m,d] = key.split('-').map(Number); return new Date(Date.UTC(y,m-1,d,12)); }};
+const keyForEvent = value => {{
+  if (value.length === 10) return value;
+  const parts = Object.fromEntries(osloParts.formatToParts(new Date(value)).map(part => [part.type,part.value]));
+  return parts.year+'-'+parts.month+'-'+parts.day;
+}};
+const eventDates = event => {{
+  const first = keyForEvent(event.start);
+  let last = event.end ? keyForEvent(event.end) : first;
+  if (event.all_day && event.end) last = keyOf(new Date(dateFromKey(event.end).getTime()-86400000));
+  else if (event.end && last !== first) {{
+    const endParts = Object.fromEntries(osloTimeParts.formatToParts(new Date(event.end)).map(part => [part.type,part.value]));
+    if (endParts.hour === '00' && endParts.minute === '00') last = keyOf(new Date(dateFromKey(last).getTime()-86400000));
+  }}
+  const days = [];
+  for (let cursor = dateFromKey(first); keyOf(cursor) <= last; cursor = new Date(cursor.getTime()+86400000)) days.push(keyOf(cursor));
+  return days;
+}};
+const dateCaption = key => dayFormat.format(dateFromKey(key));
+const calendarGrid = document.querySelector('#calendar-grid');
+const filterWrap = document.querySelector('#calendar-filters');
+const storageKey = 'ukm-calendar-enabled-v1';
+let records = [], enabled = new Set(), month = null, selectedDay = null, calendarCount = 0;
+function eventTime(event) {{
+  if (event.all_day) return 'Hele dagen';
+  return timeFormat.format(new Date(event.start));
+}}
+function renderAgenda(events) {{
+  const list = document.querySelector('#agenda-list');
+  document.querySelector('#agenda-heading').textContent = 'Arrangementer ' + dateCaption(selectedDay);
+  list.replaceChildren();
+  if (!events.length) {{
+    const empty = document.createElement('p'); empty.className = 'empty-agenda';
+    empty.textContent = enabled.size ? 'Ingen arrangementer denne dagen.' : 'Velg minst én kalender for å vise arrangementer.';
+    list.append(empty); return;
+  }}
+  for (const event of [...events].sort((a,b) => a.start.localeCompare(b.start))) {{
+    const item = document.createElement('article');
+    item.className = 'agenda-event' + (event.kind === 'backstage_deadline' ? ' deadline' : '');
+    if (event.status === 'CANCELLED') item.classList.add('cancelled');
+    const link = document.createElement('a'); link.href = event.url; link.target = '_blank'; link.rel = 'noopener'; link.textContent = event.title;
+    const detail = document.createElement('p');
+    detail.textContent = [eventTime(event), event.location, event.kind === 'backstage_deadline' ? 'Påmeldingsfrist bak scenen' : '', event.status === 'CANCELLED' ? 'Avlyst' : ''].filter(Boolean).join(' · ');
+    item.append(link, detail); list.append(item);
+  }}
+}}
+function visibleEvents() {{ return records.filter(event => event.calendars.some(slug => enabled.has(slug))); }}
+function renderCalendar() {{
+  const year = month.getUTCFullYear(), monthIndex = month.getUTCMonth();
+  document.querySelector('#month-label').textContent = monthNames.format(new Date(Date.UTC(year,monthIndex,1)));
+  calendarGrid.replaceChildren();
+  for (const label of ['ma','ti','on','to','fr','lø','sø']) {{
+    const weekday = document.createElement('div'); weekday.className = 'weekday'; weekday.textContent = label; calendarGrid.append(weekday);
+  }}
+  const filtered = visibleEvents(), byDay = new Map();
+  for (const event of filtered) for (const key of eventDates(event)) {{
+    if (!byDay.has(key)) byDay.set(key,[]);
+    byDay.get(key).push(event);
+  }}
+  const first = new Date(Date.UTC(year,monthIndex,1));
+  const mondayOffset = (first.getUTCDay()+6)%7;
+  const start = new Date(first.getTime()-mondayOffset*86400000);
+  const today = osloParts.format(new Date()).replaceAll('/','-');
+  for (let index=0; index<42; index++) {{
+    const day = new Date(start.getTime()+index*86400000), key = keyOf(day), dayEvents = byDay.get(key) || [];
+    const button = document.createElement('button'); button.type = 'button'; button.className = 'day';
+    button.setAttribute('aria-label',dateCaption(key) + (dayEvents.length ? ', ' + dayEvents.length + ' arrangementer' : ''));
+    if (day.getUTCMonth() !== monthIndex) button.classList.add('outside');
+    if (key === today) button.classList.add('today');
+    if (key === selectedDay) button.classList.add('selected');
+    const number = document.createElement('span'); number.className = 'day-number'; number.textContent = day.getUTCDate(); button.append(number);
+    if (dayEvents.length) {{
+      const dots = document.createElement('span'); dots.className = 'event-dots'; dots.setAttribute('aria-hidden','true');
+      for (let i=0; i<Math.min(dayEvents.length,3); i++) {{ const dot = document.createElement('i'); dot.className = 'event-dot'; dots.append(dot); }}
+      button.append(dots);
+      if (dayEvents.length > 3) {{ const count = document.createElement('span'); count.className = 'day-count'; count.textContent = '+'+(dayEvents.length-3); button.append(count); }}
+    }}
+    button.addEventListener('click', () => {{ selectedDay = key; renderCalendar(); renderAgenda(byDay.get(key)||[]); }});
+    calendarGrid.append(button);
+  }}
+  const selectedEvents = byDay.get(selectedDay) || [];
+  renderAgenda(selectedEvents);
+  document.querySelector('#filter-count').textContent = enabled.size + ' av ' + calendarCount + ' kalendere valgt';
+}}
+function applyFilters() {{
+  enabled = new Set([...filterWrap.querySelectorAll('input:checked')].map(input => input.value));
+  try {{ localStorage.setItem(storageKey, JSON.stringify([...enabled])); }} catch {{ /* Storage is optional. */ }}
+  renderCalendar();
+}}
+function renderFilters(calendars) {{
+  let saved = null;
+  try {{ const stored = localStorage.getItem(storageKey); saved = stored === null ? null : JSON.parse(stored); }} catch {{ saved = null; }}
+  const slugs = new Set(calendars.map(calendar => calendar.slug));
+  const initial = new Set(Array.isArray(saved) ? saved.filter(slug => slugs.has(slug)) : []);
+  const chosen = saved === null ? slugs : initial;
+  for (const calendar of calendars) {{
+    const label = document.createElement('label'); label.className = 'calendar-filter';
+    const input = document.createElement('input'); input.type = 'checkbox'; input.value = calendar.slug; input.checked = chosen.has(calendar.slug);
+    input.addEventListener('change', applyFilters);
+    const name = document.createElement('span'); name.textContent = calendar.name;
+    label.append(input,name); filterWrap.append(label);
+  }}
+  document.querySelector('#filter-all').addEventListener('click', () => {{ filterWrap.querySelectorAll('input').forEach(input => input.checked = true); applyFilters(); }});
+  document.querySelector('#filter-none').addEventListener('click', () => {{ filterWrap.querySelectorAll('input').forEach(input => input.checked = false); applyFilters(); }});
+}}
+document.querySelector('#month-prev').addEventListener('click', () => {{ month = new Date(Date.UTC(month.getUTCFullYear(),month.getUTCMonth()-1,1,12)); selectedDay = keyOf(month); renderCalendar(); }});
+document.querySelector('#month-next').addEventListener('click', () => {{ month = new Date(Date.UTC(month.getUTCFullYear(),month.getUTCMonth()+1,1,12)); selectedDay = keyOf(month); renderCalendar(); }});
+fetch(new URL('calendar.json',base)).then(response => {{ if (!response.ok) throw new Error('HTTP '+response.status); return response.json(); }}).then(data => {{
+  if (data.version !== 1 || !Array.isArray(data.calendars) || !Array.isArray(data.events)) throw new Error('Invalid calendar data');
+  records = data.events;
+  calendarCount = data.calendars.length;
+  const today = keyForEvent(new Date().toISOString());
+  selectedDay = today;   const current = dateFromKey(today); month = new Date(Date.UTC(current.getUTCFullYear(),current.getUTCMonth(),1,12));
+  renderFilters(data.calendars);
+  enabled = new Set([...filterWrap.querySelectorAll('input:checked')].map(input => input.value));
+  document.querySelector('#calendar-loading').hidden = true; document.querySelector('#calendar-app').hidden = false; renderCalendar();
+}}).catch(() => {{ document.querySelector('#calendar-loading').hidden = true; document.querySelector('#calendar-error').hidden = false; }});
 </script></body></html>'''
 
 
@@ -252,6 +416,7 @@ def build(output, counties, records, metadata, now, base_url="", allow_empty=Fal
             if not content.endswith(b"END:VCALENDAR\r\n") or any(len(line) > 75 for line in content.split(b"\r\n")):
                 raise SourceError("Kalenderfilen besto ikke validering")
             (site / "kalendere" / (slug + ".ics")).write_bytes(content)
+        write_json(site / "calendar.json", browser_calendar(counties, events))
         (site / "index.html").write_text(index_html(counties, events, stamp, base_url))
         (site / ".nojekyll").touch()
         write_json(site / "status.json", status)

@@ -1,0 +1,4961 @@
+{
+  "calendars": [
+    {
+      "name": "Nasjonale arrangementer",
+      "slug": "nasjonalt"
+    },
+    {
+      "name": "Agder",
+      "slug": "agder"
+    },
+    {
+      "name": "Akershus",
+      "slug": "akershus"
+    },
+    {
+      "name": "Buskerud",
+      "slug": "buskerud"
+    },
+    {
+      "name": "Finnmark",
+      "slug": "finnmark"
+    },
+    {
+      "name": "Innlandet",
+      "slug": "innlandet"
+    },
+    {
+      "name": "Møre og Romsdal",
+      "slug": "moreogromsdal"
+    },
+    {
+      "name": "Nordland",
+      "slug": "nordland"
+    },
+    {
+      "name": "Oslo",
+      "slug": "oslo"
+    },
+    {
+      "name": "Rogaland",
+      "slug": "rogaland"
+    },
+    {
+      "name": "Telemark",
+      "slug": "telemark"
+    },
+    {
+      "name": "Troms",
+      "slug": "troms"
+    },
+    {
+      "name": "Trøndelag",
+      "slug": "trondelag"
+    },
+    {
+      "name": "Vestfold",
+      "slug": "vestfold"
+    },
+    {
+      "name": "Vestland",
+      "slug": "vestland"
+    },
+    {
+      "name": "Østfold",
+      "slug": "ostfold"
+    }
+  ],
+  "events": [
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "9890",
+      "location": ", Vinje, Tokke",
+      "start": "2026-12-19T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "CREW - Tokke og Vinje",
+      "url": "https://www.ukm.no/arrangement/2026-tokke-vinje-crew-tokkeogvinje"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-01-08T17:00:00+01:00",
+      "id": "10113",
+      "location": "Fokus Næringsselskap AS, Sirdal",
+      "start": "2027-01-08T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Foto Workshop med Petter Wikøren",
+      "url": "https://www.ukm.no/arrangement/2027-sirdal-fotoworkshopmedpetterwikoren"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-01-09T17:00:00+01:00",
+      "id": "9988",
+      "location": "Sitronpressa/Gamle Kongsberg Kino",
+      "start": "2027-01-09T13:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Lær å streame – fra scratch!",
+      "url": "https://www.ukm.no/arrangement/2026-kongsberg-workshopistreaming"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-01-10T15:00:00+01:00",
+      "id": "10120",
+      "location": "Forandringshuset Levanger",
+      "start": "2027-01-10T11:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Workshop i NEGLEDESIGN",
+      "url": "https://www.ukm.no/arrangement/2027-levanger-levanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-01-11T22:00:00+01:00",
+      "id": "9961",
+      "location": "Sogndal Kulturhus, Luster",
+      "start": "2027-01-11T10:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Luster og Sogndal - UngArrangør, Media og Konferansier - Oppstart",
+      "url": "https://www.ukm.no/arrangement/2027-luster-sogndal-lusterogsogndal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-01-11T20:00:00+01:00",
+      "id": "10102",
+      "location": "Sitronpressa/Gamle Kongsberg Kino",
+      "start": "2027-01-11T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Kreativ Møteplass",
+      "url": "https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": "2027-01-15T22:00:00+01:00",
+      "id": "10160",
+      "location": ", Hustadvika",
+      "start": "2027-01-15T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Gratis kino for ungdommene i Hustadvika!",
+      "url": "https://www.ukm.no/arrangement/2027-hustadvika-gratiskinoforungdommeneihustadvika"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-01-16T15:00:00+01:00",
+      "id": "10153",
+      "location": "Namdalseid skole, Namsos",
+      "start": "2027-01-16T10:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Matkunstkurs med Grete Oddrun Ekker",
+      "url": "https://www.ukm.no/arrangement/2027-namsos-matkunstkurs"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-01-16T17:00:00+01:00",
+      "id": "10015",
+      "location": "Lillestrøm kulturskole",
+      "start": "2027-01-16T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Workshops og kurs i Lillestrøm. Klikk for å finne det som passer deg!",
+      "url": "https://www.ukm.no/arrangement/2027-lillestrom-workshopsogkursilillestrom"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestfold"
+      ],
+      "end": "2027-01-17T19:00:00+01:00",
+      "id": "10019",
+      "location": "Hjertnes kino og kulturhus",
+      "start": "2027-01-16T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM-festivalen i Vestfold",
+      "url": "https://www.ukm.no/arrangement/2027-vestfold-ukm-festivalenivestfold"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestfold"
+      ],
+      "end": "2027-01-17T19:00:00+01:00",
+      "id": "10161",
+      "location": "Hjertnes kino og kulturhus, Færder",
+      "start": "2027-01-16T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Færder/Vestfold",
+      "url": "https://www.ukm.no/arrangement/2027-farder-farderjanuar"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": "2027-01-16T18:00:00+01:00",
+      "id": "9977",
+      "location": "Aure Arena, Smøla",
+      "start": "2027-01-16T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Aure og Smøla 2027",
+      "url": "https://www.ukm.no/arrangement/2027-aure-smola-ukmaureogsmola2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-01-16T19:00:00+01:00",
+      "id": "9901",
+      "location": "Kaupanger Ringebu",
+      "start": "2027-01-16T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Ringebu",
+      "url": "https://www.ukm.no/arrangement/2027-ringebu-ringebu"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-01-16T22:00:00+01:00",
+      "id": "10045",
+      "location": ", Namsos",
+      "start": "2027-01-16T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Kick-off",
+      "url": "https://www.ukm.no/arrangement/2027-namsos-kick-off"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-01-24T16:00:00+01:00",
+      "id": "10098",
+      "location": ", Øvre Eiker",
+      "start": "2027-01-23T10:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Workshop om stemmebruk",
+      "url": "https://www.ukm.no/arrangement/2027-ovreeiker-lardegasnakke"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-01-25T20:00:00+01:00",
+      "id": "10103",
+      "location": "Sitronpressa/Gamle Kongsberg Kino",
+      "start": "2027-01-25T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Kreativ Møteplass",
+      "url": "https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass2"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-01-30T16:00:00+01:00",
+      "id": "10150",
+      "location": "Oppdal kulturhus",
+      "start": "2027-01-28T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "DX LAB - January Game Jam",
+      "url": "https://www.ukm.no/arrangement/2027-oppdal-dxlab-januarygamejam"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-01-30T20:00:00+01:00",
+      "id": "9960",
+      "location": "Oppdal kulturhus",
+      "start": "2027-01-28T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Oppdal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-01-28T20:00:00+01:00",
+      "id": "10128",
+      "location": "Boknatunvegen 3",
+      "start": "2027-01-28T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "BOKN - KICK OFF 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bokn-ukmbokn-kickoff2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-01-30T20:00:00+01:00",
+      "id": "9868",
+      "location": "Asker Kulturhus",
+      "start": "2027-01-29T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Asker 2027",
+      "url": "https://www.ukm.no/arrangement/2027-asker-asker"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-01-29T20:00:00+01:00",
+      "id": "10055",
+      "location": "Holmlia Kulturhavn, Søndre Nordstrand",
+      "start": "2027-01-29T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Workshop i hennamaling på Holmlia Kulturhavn",
+      "url": "https://www.ukm.no/arrangement/2027-sondrenordstrand-kunstkulturverkstedpaholmliakulturhavn"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-01-30T19:00:00+01:00",
+      "id": "9900",
+      "location": "Leknes barneskule, Alver, Austrheim, Masfjorden, Gulen",
+      "start": "2027-01-30T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Nordhordland lokalfestival",
+      "url": "https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-01-30T22:00:00+01:00",
+      "id": "9980",
+      "location": "Varen Randaberg kulturscene, Kvitsøy",
+      "start": "2027-01-30T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Kvitsøy og Randaberg",
+      "url": "https://www.ukm.no/arrangement/2027-kvitsoy-randaberkvitsoyograndaberg"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-01T22:00:00+01:00",
+      "id": "10087",
+      "location": ", Stjørdal",
+      "start": "2027-02-01T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Stjørdal 2027 // Biblioteket/Carbon",
+      "url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027biblioteketcarbon"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-02T17:30:00+01:00",
+      "id": "9855",
+      "location": "Bjugn Kulturhus, Ørland",
+      "start": "2027-02-02T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Ørland kunstutstilling",
+      "url": "https://www.ukm.no/arrangement/2027-orland-orlandkunst"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-02T22:00:00+01:00",
+      "id": "10086",
+      "location": ", Stjørdal",
+      "start": "2027-02-02T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Stjørdal 2027 // Vektersalen",
+      "url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027vektersalen"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-02T20:00:00+01:00",
+      "id": "9853",
+      "location": "Bjugn Kulturhus, Ørland",
+      "start": "2027-02-02T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Ørland forestilling",
+      "url": "https://www.ukm.no/arrangement/2027-orland-orland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-02-03T21:00:00+01:00",
+      "id": "10089",
+      "location": "Ottestad Ungdomshuset, Stange",
+      "start": "2027-02-03T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Juleverksted på Ungdomshuset",
+      "url": "https://www.ukm.no/arrangement/2027-stange-juleverkstedpaungdomshuset"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-03T20:00:00+01:00",
+      "id": "10027",
+      "location": "Hokksund ungdomsskole (HUS), Øvre Eiker",
+      "start": "2027-02-03T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Jazzimpro for blåsere med Petter Anton Næss",
+      "url": "https://www.ukm.no/arrangement/2027-ovreeiker-jazzimproforblaseremedpetterantonnass"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-03T22:00:00+01:00",
+      "id": "10085",
+      "location": "Stjørdal kirke",
+      "start": "2027-02-03T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Stjørdal 2027 // Stjørdal kirke",
+      "url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordalkimenkirke"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-02-06T22:00:00+01:00",
+      "id": "9940",
+      "location": "Storstova, Hå, Gjesdal, Klepp, Time",
+      "start": "2027-02-05T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Jæren 2027",
+      "url": "https://www.ukm.no/arrangement/2027-gjesdal-ha-kleppukmjaren2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-05T19:00:00+01:00",
+      "id": "10124",
+      "location": "Veggli skole, Nore og Uvdal, Rollag",
+      "start": "2027-02-05T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Numedal",
+      "url": "https://www.ukm.no/arrangement/2027-noreoguvdal-rollukmnumedal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-05T22:00:00+01:00",
+      "id": "10030",
+      "location": "Lyngveien 42, Øvre Eiker",
+      "start": "2027-02-05T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Åpen dansesal med Lise",
+      "url": "https://www.ukm.no/arrangement/2027-ovreeiker-apendansesalmedlise"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-02-05T20:00:00+01:00",
+      "id": "10061",
+      "location": "Forandringshuset Holmlia, Søndre Nordstrand",
+      "start": "2027-02-05T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Workshop i musikkproduksjon",
+      "url": "https://www.ukm.no/arrangement/2027-sondrenordstrand-sondrenordstrand3"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-02-05T22:00:00+01:00",
+      "id": "9880",
+      "location": "Lambertseter fritidsklubb, Nordstrand",
+      "start": "2027-02-05T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Nordstrand",
+      "url": "https://www.ukm.no/arrangement/2027-nordstrand-nordstrand"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-02-05T20:30:00+01:00",
+      "id": "9887",
+      "location": "Sirdal Kulturhus",
+      "start": "2027-02-05T18:30:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Sirdal UKM 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sirdal-ukmsirdal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "finnmark"
+      ],
+      "end": "2027-02-05T21:00:00+01:00",
+      "id": "10002",
+      "location": "Samfundshuset SA, Sør-Varanger",
+      "start": "2027-02-05T19:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Sør-Varanger",
+      "url": "https://www.ukm.no/arrangement/2027-sor-varanger-sor-varanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": "2027-02-06T19:00:00+01:00",
+      "id": "10110",
+      "location": "Rauma Kulturhus",
+      "start": "2027-02-06T10:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Rauma 2027",
+      "url": "https://www.ukm.no/arrangement/2027-rauma-ukmrauma2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-06T17:00:00+01:00",
+      "id": "9992",
+      "location": "Sitronpressa/Gamle Kongsberg Kino",
+      "start": "2027-02-06T13:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Workshop i Improvisasjonsteater",
+      "url": "https://www.ukm.no/arrangement/2026-kongsberg-workshopiimprovisasjonsteater"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-06T17:00:00+01:00",
+      "id": "10010",
+      "location": ", Ullensvang",
+      "start": "2027-02-06T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Ullensvang",
+      "url": "https://www.ukm.no/arrangement/2027-ullensvang-ullensvang"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-02-06T16:30:00+01:00",
+      "id": "9973",
+      "location": "Kongshaugvegen 32, Sola",
+      "start": "2027-02-06T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Sola 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sola-ukmsola2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-06T20:00:00+01:00",
+      "id": "10069",
+      "location": "Stryn",
+      "start": "2027-02-06T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Stryn 2027",
+      "url": "https://www.ukm.no/arrangement/2027-stryn-ukmstryn2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-06T19:00:00+01:00",
+      "id": "9820",
+      "location": "Årdal Kulturhus",
+      "start": "2027-02-06T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Årdal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ardal-ukmardal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-06T18:00:00+01:00",
+      "id": "9987",
+      "location": "Samnanger barneskule",
+      "start": "2027-02-06T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Samnanger 2027",
+      "url": "https://www.ukm.no/arrangement/2027-samnanger-ukmsamnanger2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-06T22:00:00+01:00",
+      "id": "9706",
+      "location": "Vikhammer ungdomsskole, Malvik",
+      "start": "2027-02-06T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Malvik 2027",
+      "url": "https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-07T19:30:00+01:00",
+      "id": "10112",
+      "location": "Norheimsund idrettshall, Kvam",
+      "start": "2027-02-07T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Kvam 2027",
+      "url": "https://www.ukm.no/arrangement/2027-kvam-kvam2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-02-07T21:00:00+01:00",
+      "id": "9911",
+      "location": "Gausdal Kulturhus, Øyer",
+      "start": "2027-02-07T19:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Gausdal & Øyer 2027",
+      "url": "https://www.ukm.no/arrangement/2027-gausdal-oyer-oyer"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-08T20:00:00+01:00",
+      "id": "10104",
+      "location": "Sitronpressa/Gamle Kongsberg Kino",
+      "start": "2027-02-08T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Kreativ Møteplass",
+      "url": "https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass3"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-02-09T22:00:00+01:00",
+      "id": "10122",
+      "location": "Oshallen",
+      "start": "2027-02-09T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Os",
+      "url": "https://www.ukm.no/arrangement/2027-os-ukmos"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": "2027-02-12T22:00:00+01:00",
+      "id": "9830",
+      "location": ", Svalbard",
+      "start": "2027-02-09T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Svalbard",
+      "url": "https://www.ukm.no/arrangement/2027-svalbard-svalbard"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-09T21:00:00+01:00",
+      "id": "9854",
+      "location": "Alf Nebbs gate 1, Ørland",
+      "start": "2027-02-09T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Ørland Gaming",
+      "url": "https://www.ukm.no/arrangement/2027-orland-orlandgaming"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-10T20:00:00+01:00",
+      "id": "10028",
+      "location": "Hokksund ungdomsskole (HUS), Øvre Eiker",
+      "start": "2027-02-10T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Jazzimpro for blåsere med Petter Anton Næss",
+      "url": "https://www.ukm.no/arrangement/2027-ovreeiker-jazzimpro2forblaseremedpetterantonnass"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-02-12T22:00:00+01:00",
+      "id": "10114",
+      "location": ", Østensjø",
+      "start": "2027-02-12T17:30:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM-LAB",
+      "url": "https://www.ukm.no/arrangement/2027-ostensjo-ukm-lab"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-12T22:00:00+01:00",
+      "id": "10000",
+      "location": "Geilo Kulturhus, Hol",
+      "start": "2027-02-12T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Hol 2027",
+      "url": "https://www.ukm.no/arrangement/2027-hol-ukmhol2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-02-12T22:00:00+01:00",
+      "id": "10101",
+      "location": ", Ringsaker",
+      "start": "2027-02-12T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Ringsaker",
+      "url": "https://www.ukm.no/arrangement/2027-ringsaker-ringsakerukm"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-14T18:00:00+01:00",
+      "id": "10094",
+      "location": "Inderøy kulturhus AS",
+      "start": "2027-02-13T10:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Inderøy 2027",
+      "url": "https://www.ukm.no/arrangement/2027-inderoy-ukminderoy2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-13T13:00:00+01:00",
+      "id": "9909",
+      "location": ", Askøy, Øygarden",
+      "start": "2027-02-13T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Askøy og Øygarden",
+      "url": "https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": "2027-02-13T21:00:00+01:00",
+      "id": "9953",
+      "location": "Surnadal kulturhus",
+      "start": "2027-02-13T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Surnadal",
+      "url": "https://www.ukm.no/arrangement/2027-surnadal-surnadal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-13T18:00:00+01:00",
+      "id": "10043",
+      "location": "Gate 1 121, Kinn",
+      "start": "2027-02-13T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Kinn 2027",
+      "url": "https://www.ukm.no/arrangement/2027-kinn-ukmkinn2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": "2027-02-13T16:30:00+01:00",
+      "id": "9884",
+      "location": "Gullbring Kulturhus, Midt-Telemark",
+      "start": "2027-02-13T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Midt-Telemark",
+      "url": "https://www.ukm.no/arrangement/2026-midt-telemark-ukmmidt-telemark2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-13T22:00:00+01:00",
+      "id": "9943",
+      "location": "Festiviteten kulturhus – Levanger",
+      "start": "2027-02-13T17:30:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Lokalmønstring Levanger",
+      "url": "https://www.ukm.no/arrangement/2027-levanger-lokalmonstringlevanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-02-13T21:00:00+01:00",
+      "id": "10082",
+      "location": "Vennesla Kulturhus, Iveland",
+      "start": "2027-02-13T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Vennesla og Iveland",
+      "url": "https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-13T20:00:00+01:00",
+      "id": "9838",
+      "location": "Kulturhuset Kuben - Grong",
+      "start": "2027-02-13T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Grong",
+      "url": "https://www.ukm.no/arrangement/2027-grong-grong"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-02-14T22:00:00+01:00",
+      "id": "9919",
+      "location": "Kulturverket Flammen, Nittedal",
+      "start": "2027-02-14T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Nittedal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-nittedal-ukmnittedal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-02-15T22:00:00+01:00",
+      "id": "10135",
+      "location": ", Grue, Våler, Åsnes",
+      "start": "2027-02-15T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Solør 2027",
+      "url": "https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-16T22:00:00+01:00",
+      "id": "9885",
+      "location": "Voss kulturhus, Eidfjord, Ulvik",
+      "start": "2027-02-16T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Voss, Eidfjord, Ulvik",
+      "url": "https://www.ukm.no/arrangement/2027-eidfjord-ulvik-vvosseidfjordulvik"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": "2027-02-17T20:30:00+01:00",
+      "id": "10001",
+      "location": "Granvin Kulturhus, Seljord, Kviteseid",
+      "start": "2027-02-17T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Kviteseid og Seljord",
+      "url": "https://www.ukm.no/arrangement/2027-kviteseid-seljorkviteseidogseljord"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-18T22:00:00+01:00",
+      "id": "9985",
+      "location": "Støren Kulturhus, Midtre Gauldal",
+      "start": "2027-02-18T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Midtre Gauldal",
+      "url": "https://www.ukm.no/arrangement/2027-midtregauldal-midtregauldal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-20T21:00:00+01:00",
+      "id": "9815",
+      "location": "Alles Kulturhus, Hole, Modum, Ringerike",
+      "start": "2027-02-20T10:30:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Hole, Modum og Ringerike",
+      "url": "https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerike"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": "2027-02-20T18:00:00+01:00",
+      "id": "10134",
+      "location": "Terråk skole, Bindal",
+      "start": "2027-02-20T11:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Bindal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bindal-ukmbindal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "finnmark"
+      ],
+      "end": "2027-02-20T14:00:00+01:00",
+      "id": "10016",
+      "location": "Alta Kultursal",
+      "start": "2027-02-20T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Alta",
+      "url": "https://www.ukm.no/arrangement/2027-alta-alta"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-20T16:00:00+01:00",
+      "id": "9982",
+      "location": "Hokksund ungdomsskole (HUS), Øvre Eiker",
+      "start": "2027-02-20T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Øvre Eiker festival 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ovreeiker-ovreeikersukmfestival2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-20T18:00:00+01:00",
+      "id": "10032",
+      "location": "Oshaugen 2, Bjørnafjorden",
+      "start": "2027-02-20T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Bjørnafjorden 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bjornafjorden-bjornafjorden"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-02-20T17:00:00+01:00",
+      "id": "9851",
+      "location": "Østre Toten Kulturhus, Søndre Land, Gjøvik, Vestre Toten",
+      "start": "2027-02-20T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Gjøvikregionen",
+      "url": "https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": "2027-02-20T20:00:00+01:00",
+      "id": "10033",
+      "location": "Ibestad Kulturhus",
+      "start": "2027-02-20T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Ibestad UKM 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ibestad-ibestadukm2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": "2027-02-20T19:00:00+01:00",
+      "id": "10066",
+      "location": "Bardu skole - og kulturarena",
+      "start": "2027-02-20T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Bardu 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bardu-ukmbardu2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": "2027-02-21T21:00:00+01:00",
+      "id": "10099",
+      "location": "Parken kulturhus, Ålesund",
+      "start": "2027-02-20T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Ålesund 2027 - Parken Kulturhus",
+      "url": "https://www.ukm.no/arrangement/2027-alesund-alesund"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-02-20T21:00:00+01:00",
+      "id": "9931",
+      "location": ", Tvedestrand",
+      "start": "2027-02-20T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Tvedestrand",
+      "url": "https://www.ukm.no/arrangement/2027-tvedestrand-tvedestrandukm"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-21T21:00:00+01:00",
+      "id": "10046",
+      "location": "Sogndal Kulturhus, Luster",
+      "start": "2027-02-21T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Sogndal & Luster 2027",
+      "url": "https://www.ukm.no/arrangement/2027-luster-sogndal-lusterogsogndalukm2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-22T20:00:00+01:00",
+      "id": "10105",
+      "location": "Sitronpressa/Gamle Kongsberg Kino",
+      "start": "2027-02-22T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Kreativ Møteplass",
+      "url": "https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass4"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-02-25T22:00:00+01:00",
+      "id": "10129",
+      "location": "Hovet, Holtålen",
+      "start": "2027-02-25T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Holtålen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-holtalen-ukmholtalen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-02-26T20:30:00+01:00",
+      "id": "10117",
+      "location": "Ølen Kulturhus, Vindafjord",
+      "start": "2027-02-26T17:30:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Vindafjord og Etne - Påmelding frå Vindafjord",
+      "url": "https://www.ukm.no/arrangement/2027-vindafjord-ukmetneogvindafjord-pameldingfravindafjo"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-02-27T16:00:00+01:00",
+      "id": "9875",
+      "location": "Skoleveien 2, Sokndal",
+      "start": "2027-02-27T10:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Workshop Sokndal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sokndal-workshopsokndal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-02-27T18:00:00+01:00",
+      "id": "9828",
+      "location": "Karmøy kulturhus",
+      "start": "2027-02-27T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Karmøy 2027",
+      "url": "https://www.ukm.no/arrangement/2027-karmoy-ukmkarmoy"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-02-27T20:00:00+01:00",
+      "id": "10009",
+      "location": "Metropolis Stavanger",
+      "start": "2027-02-27T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Stavanger",
+      "url": "https://www.ukm.no/arrangement/2027-stavanger-stavanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-02-27T18:30:00+01:00",
+      "id": "9913",
+      "location": "Kongsberg Musikkteater",
+      "start": "2027-02-27T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Show Kongsberg",
+      "url": "https://www.ukm.no/arrangement/2026-kongsberg-kongsberg"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": "2027-02-27T20:00:00+01:00",
+      "id": "10146",
+      "location": "Kulturfabrikken Sortland",
+      "start": "2027-02-27T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Vesterålen - Kulturfabrikken Sortland",
+      "url": "https://www.ukm.no/arrangement/2027-sortland-ukmvesteralen-kulturfabrikkensortland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-03-03T22:00:00+01:00",
+      "id": "10013",
+      "location": ", Høyanger",
+      "start": "2027-03-03T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Høyanger",
+      "url": "https://www.ukm.no/arrangement/2027-hoyanger-hoyanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": "2027-03-03T22:00:00+01:00",
+      "id": "9954",
+      "location": "Park 22, Rana",
+      "start": "2027-03-03T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Mo i Rana 2027",
+      "url": "https://www.ukm.no/arrangement/2027-rana-ukmmoirana2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-06T19:00:00+01:00",
+      "id": "9732",
+      "location": "Badet Kulturtun, Eidsvoll",
+      "start": "2027-03-04T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Lokalfestival i Eidsvoll 2027",
+      "url": "https://www.ukm.no/arrangement/2027-eidsvoll-lokalfestivalieidsvoll2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-03-05T21:00:00+01:00",
+      "id": "9969",
+      "location": "Førdehuset, Sunnfjord",
+      "start": "2027-03-05T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Lokalmønstring Sunnfjord 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sunnfjord-lokalmonstringsunnfjord2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-03-06T18:00:00+01:00",
+      "id": "10038",
+      "location": "Samsen kulturhus, Kristiansand",
+      "start": "2027-03-05T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Kristiansand 2027",
+      "url": "https://www.ukm.no/arrangement/2027-kristiansand-ukmkristiansand2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-05T19:30:00+01:00",
+      "id": "9718",
+      "location": ", Osen",
+      "start": "2027-03-05T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Osen",
+      "url": "https://www.ukm.no/arrangement/2027-osen-osen"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-03-05T22:00:00+01:00",
+      "id": "9708",
+      "location": "Birkeneshallen",
+      "start": "2027-03-05T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Birkenes 2027",
+      "url": "https://www.ukm.no/arrangement/2027-birkenes-ukmbirkenes2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-03-06T22:00:00+01:00",
+      "id": "9932",
+      "location": "Risørhuset kulturhus",
+      "start": "2027-03-05T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Risør ( Gjerstad og Vegårshei er også velkomne)",
+      "url": "https://www.ukm.no/arrangement/2027-risor-risor"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": "2027-03-05T20:00:00+01:00",
+      "id": "9958",
+      "location": "Våler Ungdomsskole, Våler (Østfold)",
+      "start": "2027-03-05T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Våler (Østfold) 2027",
+      "url": "https://www.ukm.no/arrangement/2027-valerostfold-ukmvalerostfold2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-06T15:30:00+01:00",
+      "id": "10007",
+      "location": ", Ås",
+      "start": "2027-03-06T09:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM ÅS",
+      "url": "https://www.ukm.no/arrangement/2027-as-ukmas"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-06T13:00:00+01:00",
+      "id": "10022",
+      "location": "Namdalseid samfunnshus, Namsos",
+      "start": "2027-03-06T11:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Namdalseid 2027",
+      "url": "https://www.ukm.no/arrangement/2027-namsos-ukmvipaeide"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-03-06T15:00:00+01:00",
+      "id": "9957",
+      "location": "Egersund kino, Eigersund",
+      "start": "2027-03-06T13:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Eigersund 2027",
+      "url": "https://www.ukm.no/arrangement/2027-eigersund-eigersund"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "finnmark"
+      ],
+      "end": "2027-03-06T17:00:00+01:00",
+      "id": "10125",
+      "location": ", Hammerfest - Hámmerfeasta",
+      "start": "2027-03-06T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Lokalfestivalen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-hammerfest-hmmerfeasta-lokalfestivalen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-03-06T18:00:00+01:00",
+      "id": "9986",
+      "location": "Hovden grendehus og bibliotek, Bykle, Valle",
+      "start": "2027-03-06T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Bykle og Valle",
+      "url": "https://www.ukm.no/arrangement/2027-bykle-valle-bykleogvalle"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-06T17:00:00+01:00",
+      "id": "10023",
+      "location": "Kulturhuset i Namsos",
+      "start": "2027-03-06T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Namsos Lokalfestival 2027",
+      "url": "https://www.ukm.no/arrangement/2027-namsos-namsoslokalfestival2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-06T18:00:00+01:00",
+      "id": "10140",
+      "location": "Steinkjer Samfunnshus",
+      "start": "2027-03-06T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Steinkjer",
+      "url": "https://www.ukm.no/arrangement/2027-steinkjer-ukmsteinkjer"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-06T22:00:00+01:00",
+      "id": "10073",
+      "location": "Østsidevegen 11, Hurdal",
+      "start": "2027-03-06T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Hurdal",
+      "url": "https://www.ukm.no/arrangement/2027-hurdal-hurdal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-03-06T18:00:00+01:00",
+      "id": "10096",
+      "location": "Kulturhuset i Suldal, Sauda",
+      "start": "2027-03-06T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Sauda og Suldal",
+      "url": "https://www.ukm.no/arrangement/2027-sauda-suldal-saudaogsuldal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-06T18:00:00+01:00",
+      "id": "10141",
+      "location": "Ravinen, Rælingen",
+      "start": "2027-03-06T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Rælingen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ralingen-ukmralingen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-06T19:00:00+01:00",
+      "id": "9891",
+      "location": "Nærøysund kulturhus",
+      "start": "2027-03-06T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Nærøysund 2027",
+      "url": "https://www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-03-06T20:00:00+01:00",
+      "id": "9814",
+      "location": "Bjerkreim Sammfunnshus",
+      "start": "2027-03-06T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Bjerkreim Lokalmønstring 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bjerkreim-ukmbjerkreimlokalmonstring2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-03-06T18:30:00+01:00",
+      "id": "9874",
+      "location": "Gamleveien 20, Sokndal",
+      "start": "2027-03-06T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Sokndal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sokndal-sokndal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-06T22:00:00+01:00",
+      "id": "10083",
+      "location": ", Lierne, Namsskogan, Raarvihke - Røyrvik",
+      "start": "2027-03-06T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Lierne, Namsskogan og Raarvihke - Røyrvik",
+      "url": "https://www.ukm.no/arrangement/2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": "2027-03-06T21:00:00+01:00",
+      "id": "10100",
+      "location": "Gomerhuset, Ålesund",
+      "start": "2027-03-06T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Ålesund 2027 - Gomerhuset",
+      "url": "https://www.ukm.no/arrangement/2027-alesund-ukmalesund2027-gomerhuset"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": "2027-03-06T21:00:00+01:00",
+      "id": "9893",
+      "location": "Bamble Ungdomsskole",
+      "start": "2027-03-06T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM BAMBLE",
+      "url": "https://www.ukm.no/arrangement/2027-bamble-ukmbamble"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-03-06T22:00:00+01:00",
+      "id": "9998",
+      "location": ", Nord-Aurdal, Etnedal, Sør-Aurdal, Vang, Vestre Slidre, Øystre Slidre",
+      "start": "2027-03-06T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Valdres 2027",
+      "url": "https://www.ukm.no/arrangement/2027-etnedal-nord-aurukmvaldres"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": "2027-03-07T15:00:00+01:00",
+      "id": "9897",
+      "location": "Kulturbadet Sandnessjøen, Alstahaug",
+      "start": "2027-03-07T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Alstahaug",
+      "url": "https://www.ukm.no/arrangement/2027-alstahaug-alstahaug"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-07T16:00:00+01:00",
+      "id": "10021",
+      "location": "Dunavegen 550, Namsos",
+      "start": "2027-03-07T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Jøa 2027",
+      "url": "https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-07T17:00:00+01:00",
+      "id": "10126",
+      "location": "Ullensaker kulturhus",
+      "start": "2027-03-07T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Ullensaker",
+      "url": "https://www.ukm.no/arrangement/2027-ullensaker-ukmullensaker"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-07T19:00:00+01:00",
+      "id": "10097",
+      "location": "Kolben Kulturhus, Nordre Follo",
+      "start": "2027-03-07T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Nordre Follo UKM",
+      "url": "https://www.ukm.no/arrangement/2027-nordrefollo-nordrefollo"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-03-07T21:00:00+01:00",
+      "id": "10034",
+      "location": "Davik oppvekst Davik skule, Bremanger",
+      "start": "2027-03-07T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Bremanger 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": "2027-03-07T18:00:00+01:00",
+      "id": "10047",
+      "location": "Bamble Ungdomsskole",
+      "start": "2027-03-07T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM BAMBLE JUNIOR",
+      "url": "https://www.ukm.no/arrangement/2027-bamble-ukmjunior"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": "2027-03-07T19:00:00+01:00",
+      "id": "10037",
+      "location": "Svømmehallen Scene, Bodø",
+      "start": "2027-03-07T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Bodø",
+      "url": "https://www.ukm.no/arrangement/2027-bodo-bodo"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-12T22:00:00+01:00",
+      "id": "10145",
+      "location": "Melhus Rådhus",
+      "start": "2027-03-10T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Melhus 2027",
+      "url": "https://www.ukm.no/arrangement/2027-melhus-ukmmelhus2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "9910",
+      "location": "Kultursenteret ISAK, Trondheim - Tråante",
+      "start": "2027-03-11T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Trondheim - Tråante",
+      "url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-03-11T21:00:00+01:00",
+      "id": "9934",
+      "location": "Flekkefjord Kultursenter Spira, Kvinesdal",
+      "start": "2027-03-11T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Flekkefjord og Kvinesdal",
+      "url": "https://www.ukm.no/arrangement/2027-flekkefjord-kvinflekkefjordogkvinesdal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "10144",
+      "location": "Åsane Kulturhus, Bergen",
+      "start": "2027-03-12T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Bergen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bergen-ukmbergen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "9819",
+      "location": "Lier Kulturscene",
+      "start": "2027-03-12T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Lier 2027",
+      "url": "https://www.ukm.no/arrangement/2027-lier-ukmlier2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "10008",
+      "location": "Herøyahuset - ungdomshus, Porsgrunn, Skien",
+      "start": "2027-03-12T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Porsgrunn og Skien",
+      "url": "https://www.ukm.no/arrangement/2027-porsgrunn-skien-ukmporsgrunnogskien"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-03-12T20:00:00+01:00",
+      "id": "10080",
+      "location": "Huset på Haugen, St.Hanshaugen, Frogner",
+      "start": "2027-03-12T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Frogner og St.Hanshaugen",
+      "url": "https://www.ukm.no/arrangement/2027-frogner-sthanshafrognerogsthanshaugen"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-03-12T20:00:00+01:00",
+      "id": "10004",
+      "location": "Lillesand Kino",
+      "start": "2027-03-12T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM LILLESAND",
+      "url": "https://www.ukm.no/arrangement/2027-lillesand-ukmlillesand"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "10051",
+      "location": "Evjemoen Kino & Scene, Evje og Hornnes",
+      "start": "2027-03-12T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Lokalfestival Evje og Hornnes 2027",
+      "url": "https://www.ukm.no/arrangement/2027-evjeoghornnes-evjeoghornnes"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-12T22:00:00+01:00",
+      "id": "10071",
+      "location": ", Leka",
+      "start": "2027-03-12T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Leka",
+      "url": "https://www.ukm.no/arrangement/2027-leka-leka"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-03-12T22:00:00+01:00",
+      "id": "10079",
+      "location": "Otta Kulturhus, Skjåk, Dovre, Lesja, Nord-Fron, Lom, Sel, Sør-Fron, Vågå",
+      "start": "2027-03-12T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Gudbrandsdalen",
+      "url": "https://www.ukm.no/arrangement/2027-dovre-lesja-lom-ukmgudbrandsdalen"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland",
+        "troms"
+      ],
+      "end": "2027-03-14T19:00:00+01:00",
+      "id": "10119",
+      "location": "Eveneshallen, Dielddanuorri - Tjeldsund, Evenes - Evenášši",
+      "start": "2027-03-12T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Tjeldsund og Evenes",
+      "url": "https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundogevenes"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-03-12T22:00:00+01:00",
+      "id": "9879",
+      "location": "Attic Danseskole - Kulturskolen og ung kultur Drammen Kommune",
+      "start": "2027-03-12T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Drammen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-drammen-ukmdrammen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": "2027-03-12T22:00:00+01:00",
+      "id": "9956",
+      "location": "Samfunnshuset, Moss",
+      "start": "2027-03-12T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "SHOW MOSS",
+      "url": "https://www.ukm.no/arrangement/2027-moss-showmoss"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": "2027-03-13T20:00:00+01:00",
+      "id": "10130",
+      "location": "Skibotn, Storfjord - Omasvuotna - Omasvuono",
+      "start": "2027-03-13T10:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Storfjord - Omasvuotna - Omasvuono",
+      "url": "https://www.ukm.no/arrangement/2027-storfjord-omasvuotna-omasvuono-storfjord-omasvuotna-omasvuono"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-14T20:00:00+01:00",
+      "id": "9959",
+      "location": "Aktivitetshuset VOLT, Lørenskog",
+      "start": "2027-03-13T10:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Lørenskog 2027",
+      "url": "https://www.ukm.no/arrangement/2027-lorenskog-ukmlorenskog2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": "2027-03-14T22:00:00+01:00",
+      "id": "10115",
+      "location": "Sážža Naturhus og Museum, Senja",
+      "start": "2027-03-13T11:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Senja 2027",
+      "url": "https://www.ukm.no/arrangement/2027-senja-senja"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": "2027-03-13T19:00:00+01:00",
+      "id": "10133",
+      "location": "Inndyr Ungdomshus, Gildeskål, Meløy, Rødøy",
+      "start": "2027-03-13T11:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Gildeskål, Meløy og Rødøy",
+      "url": "https://www.ukm.no/arrangement/2027-gildeskal-meloy-gildeskalmeloyogrodoy"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-13T15:00:00+01:00",
+      "id": "10024",
+      "location": "Enebakk Kultursal",
+      "start": "2027-03-13T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Enebakk",
+      "url": "https://www.ukm.no/arrangement/2027-enebakk-enebakk"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "10078",
+      "location": "Stoppestedet, Ullern",
+      "start": "2027-03-13T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Ullern 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ullern-ullern2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-03-14T16:00:00+01:00",
+      "id": "10116",
+      "location": "Lindeberg skole, Alna",
+      "start": "2027-03-13T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Alna",
+      "url": "https://www.ukm.no/arrangement/2027-alna-alna"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-13T17:00:00+01:00",
+      "id": "10155",
+      "location": "Fillan skole, Hitra, Frøya",
+      "start": "2027-03-13T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Frøya/Hitra lokalfestival 2027",
+      "url": "https://www.ukm.no/arrangement/2027-froya-hitra-froya-hitra"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": "2027-03-13T20:00:00+01:00",
+      "id": "9858",
+      "location": "Vinjehuset, Tokke",
+      "start": "2027-03-13T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Tokke og Vinje",
+      "url": "https://www.ukm.no/arrangement/2027-tokke-vinje-tokkeogvinje"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-13T17:00:00+01:00",
+      "id": "10118",
+      "location": "KulturArena Aurskog-Høland",
+      "start": "2027-03-13T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Aurskog-Høland",
+      "url": "https://www.ukm.no/arrangement/2027-aurskog-holand-aurskog-holand"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": "2027-03-13T20:00:00+01:00",
+      "id": "9804",
+      "location": "Storsteinnes skole, Balsfjord",
+      "start": "2027-03-13T15:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Balsfjord 2027!",
+      "url": "https://www.ukm.no/arrangement/2027-balsfjord-ukmbalsfjord2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-03-13T20:00:00+01:00",
+      "id": "9937",
+      "location": "Stoppestedet, Vestre Aker",
+      "start": "2027-03-13T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Vestre Aker 2027",
+      "url": "https://www.ukm.no/arrangement/2027-vestreaker-lokalmonstringvestreaker2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": "2027-03-13T18:00:00+01:00",
+      "id": "9939",
+      "location": ", Fauske",
+      "start": "2027-03-13T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Fauske",
+      "url": "https://www.ukm.no/arrangement/2027-fauske-fauske"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-03-13T19:00:00+01:00",
+      "id": "10018",
+      "location": "Ottestad Ungdomshuset, Stange",
+      "start": "2027-03-13T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Stange 2027",
+      "url": "https://www.ukm.no/arrangement/2027-stange-ukmstange2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-03-13T20:00:00+01:00",
+      "id": "9926",
+      "location": ", Hemsedal, Gol, Nesbyen",
+      "start": "2027-03-13T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Hemsedal / Gol / Nesbyen UKM 2027 show!",
+      "url": "https://www.ukm.no/arrangement/2027-gol-hemsedal-neshemsedalgolnesbyenukmshow"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "10048",
+      "location": "Sinsen Kulturhus, Grünerløkka",
+      "start": "2027-03-13T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Grünerløkka",
+      "url": "https://www.ukm.no/arrangement/2027-grunerlokka-grunerlokka"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-03-13T20:00:00+01:00",
+      "id": "10081",
+      "location": "Farsund Kino KinoSør A/S",
+      "start": "2027-03-13T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Farsund 2027",
+      "url": "https://www.ukm.no/arrangement/2027-farsund-farsund2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "9715",
+      "location": "CUE, Målselv",
+      "start": "2027-03-13T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Målselv 2027",
+      "url": "https://www.ukm.no/arrangement/2027-malselv-ukmmalselv2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "9793",
+      "location": ", Hadsel",
+      "start": "2027-03-13T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Hadsel",
+      "url": "https://www.ukm.no/arrangement/2027-hadsel-ukmhadsel"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus",
+        "innlandet"
+      ],
+      "end": "2027-03-13T21:00:00+01:00",
+      "id": "9802",
+      "location": "Hadeland kultursal, Gran, Lunner, Jevnaker",
+      "start": "2027-03-13T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Hadeland 2027",
+      "url": "https://www.ukm.no/arrangement/2027-lunner-gran-ukmhadeland2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-03-13T20:00:00+01:00",
+      "id": "9892",
+      "location": "Vågen videregående skole, Sandnes",
+      "start": "2027-03-13T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Sandnes 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sandnes-sandnes"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "9923",
+      "location": "Molde Kulturskole",
+      "start": "2027-03-13T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Festival Molde - 2027",
+      "url": "https://www.ukm.no/arrangement/2027-molde-ukmfestivalmolde-2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": "2027-03-13T21:00:00+01:00",
+      "id": "9999",
+      "location": "Rjukanhuset, Tinn",
+      "start": "2027-03-13T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM TINN 2027",
+      "url": "https://www.ukm.no/arrangement/2027-tinn-ukmtinn2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-28T22:00:00+02:00",
+      "id": "10014",
+      "location": "Nitja senter for samtidskunst, Lillestrøm",
+      "start": "2027-03-14T11:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Kunstutstilling, Lillestrøm",
+      "url": "https://www.ukm.no/arrangement/2027-lillestrom-scenemonstringlillestrom"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": "2027-03-14T22:00:00+01:00",
+      "id": "10156",
+      "location": "Notodden Teater, Hjartdal",
+      "start": "2027-03-14T11:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Hjartdal og Notodden",
+      "url": "https://www.ukm.no/arrangement/2027-hjartdal-notoddehjartdalognotodden"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-03-14T16:00:00+01:00",
+      "id": "9889",
+      "location": "Allfarveien 5, Orkland",
+      "start": "2027-03-14T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Orkland 2027",
+      "url": "https://www.ukm.no/arrangement/2027-orkland-ukmorkland2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-14T18:00:00+01:00",
+      "id": "10011",
+      "location": "Lillestrøm Kultursenter",
+      "start": "2027-03-14T13:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Scenemønstring Lillestrøm",
+      "url": "https://www.ukm.no/arrangement/2027-lillestrom-lillestrom"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-03-14T19:00:00+01:00",
+      "id": "10054",
+      "location": "Holmlia Kulturhavn, Søndre Nordstrand",
+      "start": "2027-03-14T14:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Søndre Nordstrand",
+      "url": "https://www.ukm.no/arrangement/2027-sondrenordstrand-ukmsondrenordstrand"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-03-14T19:00:00+01:00",
+      "id": "9821",
+      "location": "Kulturhuset Hagelund, Trysil",
+      "start": "2027-03-14T16:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM 2027 TRYSIL",
+      "url": "https://www.ukm.no/arrangement/2027-trysil-trysil"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-03-14T22:00:00+01:00",
+      "id": "10064",
+      "location": "Gjerdrum Kulturhus",
+      "start": "2027-03-14T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Gjerdrum 2027",
+      "url": "https://www.ukm.no/arrangement/2027-gjerdrum-ukmgjerdrum2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-03-14T20:00:00+01:00",
+      "id": "9805",
+      "location": "Lyngdal kulturhus",
+      "start": "2027-03-14T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Lyngdal",
+      "url": "https://www.ukm.no/arrangement/2027-lyngdal-lyngdal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-03-16T21:00:00+01:00",
+      "id": "10052",
+      "location": "Cosmopolite Scene, Sagene, Nordre Aker",
+      "start": "2027-03-16T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Sagene og Nordre Aker",
+      "url": "https://www.ukm.no/arrangement/2027-nordreaker-sagennordreakerogsagene"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-03-17T21:00:00+01:00",
+      "id": "10074",
+      "location": "Rommen Scene, Stovner",
+      "start": "2027-03-17T17:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Warm up - Stovner 2027",
+      "url": "https://www.ukm.no/arrangement/2027-stovner-warmup-stovner2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-03-18T21:00:00+01:00",
+      "id": "9951",
+      "location": "Rommen Scene, Stovner",
+      "start": "2027-03-18T18:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM på Stovner 2027",
+      "url": "https://www.ukm.no/arrangement/2027-stovner-ukmpastovner2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-03-19T21:00:00+01:00",
+      "id": "9942",
+      "location": "Grimstad Kulturhus og kino",
+      "start": "2027-03-19T17:30:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Grimstad",
+      "url": "https://www.ukm.no/arrangement/2027-grimstad-grimstad"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "finnmark"
+      ],
+      "end": "2027-04-01T22:00:00+02:00",
+      "id": "9794",
+      "location": "Deanu birasvisti / Tana miljøbygg, Deatnu - Tana",
+      "start": "2027-04-01T18:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Deatnu - Tana",
+      "url": "https://www.ukm.no/arrangement/2027-deatnu-tana-deatnu-tana"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-04-02T22:00:00+02:00",
+      "id": "10077",
+      "location": "Ammerudklubben, Grorud",
+      "start": "2027-04-02T19:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Grorud",
+      "url": "https://www.ukm.no/arrangement/2027-grorud-grorud"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": "2027-04-03T17:00:00+02:00",
+      "id": "9941",
+      "location": "Harstad kulturhus AS, Harstad - Hárstták",
+      "start": "2027-04-03T14:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM Harstad 2027",
+      "url": "https://www.ukm.no/arrangement/2027-harstad-hrsttk-ukmharstad2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": "2027-04-03T19:00:00+02:00",
+      "id": "9981",
+      "location": "Festiviteten Kino Mysen, Indre Østfold",
+      "start": "2027-04-03T17:30:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM Indre Østfold 2027",
+      "url": "https://www.ukm.no/arrangement/2027-indreostfold-indreostfold"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-04-04T16:00:00+02:00",
+      "id": "9906",
+      "location": "Elverum kulturhus",
+      "start": "2027-04-04T13:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM Elverum 2027",
+      "url": "https://www.ukm.no/arrangement/2027-elverum-ukmelverum2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": "2027-04-11T18:00:00+02:00",
+      "id": "9945",
+      "location": "Notodden Teater",
+      "start": "2027-04-09T15:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM-festivalen i Telemark 2027",
+      "url": "https://www.ukm.no/arrangement/2027-telemark-ukm-festivalenitelemark2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-04-11T16:00:00+02:00",
+      "id": "9971",
+      "location": "Bjugn Kulturhus",
+      "start": "2027-04-09T15:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM Regionfestival Trøndelag 2027 - Ørland",
+      "url": "https://www.ukm.no/arrangement/2027-trondelag-trndelage-ukmregionfestivaltrondelag2026-orland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": "2027-04-11T16:00:00+02:00",
+      "id": "10036",
+      "location": "Plogen kulturhus",
+      "start": "2027-04-09T16:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM festivalen i Rogaland 2027",
+      "url": "https://www.ukm.no/arrangement/2027-rogaland-ukm-festivalenirogaland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": "2027-04-11T15:00:00+02:00",
+      "id": "10005",
+      "location": "Kulturfabrikken Sortland",
+      "start": "2027-04-09T18:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM-festivalen i Nordland - Nordlánnda 2027",
+      "url": "https://www.ukm.no/arrangement/2027-nordland-nordlnnda-ukm-festivaleninordland-nordlnnda2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "finnmark"
+      ],
+      "end": "2027-04-11T11:00:00+02:00",
+      "id": "10040",
+      "location": "",
+      "start": "2027-04-09T18:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM-festivalen i Finnmark - Finnmárku - Finmarkku",
+      "url": "https://www.ukm.no/arrangement/2027-finnmark-finnmrku-finmarkku-ukm-festivalenifinnmark-finnmrku-finmark"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": "2027-04-11T16:00:00+02:00",
+      "id": "9918",
+      "location": "Teateret",
+      "start": "2027-04-09T18:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM festivalen i Agder 2027",
+      "url": "https://www.ukm.no/arrangement/2026-agder-ukm-festivaleniagder2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": "2027-04-18T16:00:00+02:00",
+      "id": "9867",
+      "location": "",
+      "start": "2027-04-16T15:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM fylkesfestival Buskerud 2027",
+      "url": "https://www.ukm.no/arrangement/2027-buskerud-ukm-festivalenibuskerud2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": "2027-04-18T15:00:00+02:00",
+      "id": "9976",
+      "location": "Steinkjer Kulturhus",
+      "start": "2027-04-16T15:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM Regionfestival Trøndelag 2027 - Steinkjer",
+      "url": "https://www.ukm.no/arrangement/2027-trondelag-trndelage-ukmregionfestivaltrondelag2027-steinkjer"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": "2027-04-16T21:00:00+02:00",
+      "id": "10091",
+      "location": "Langevåg skule, Sula",
+      "start": "2027-04-16T18:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM Sula 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sula-sula"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": "2027-04-16T20:00:00+02:00",
+      "id": "9974",
+      "location": "Allaktivitetshuset, Råde",
+      "start": "2027-04-16T19:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM Råde",
+      "url": "https://www.ukm.no/arrangement/2027-rade-ukm"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": "2027-04-18T13:00:00+02:00",
+      "id": "9938",
+      "location": "Kulturhuset Finnsnes",
+      "start": "2027-04-16T20:30:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Fylkesfestivalen i Troms 2027",
+      "url": "https://www.ukm.no/arrangement/2027-troms-romsa-tromssa-ukm-festivalenitroms2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": "2027-04-17T16:00:00+02:00",
+      "id": "10109",
+      "location": "Fiskå Ungdomshus, Vanylven",
+      "start": "2027-04-17T14:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM - Vanylven",
+      "url": "https://www.ukm.no/arrangement/2027-vanylven-vanylven"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": "2027-04-17T22:00:00+02:00",
+      "id": "9952",
+      "location": "St.Croix-huset, Fredrikstad",
+      "start": "2027-04-17T18:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM Fredrikstad-    festivalen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-fredrikstad-ukmfredrikstadfestivalen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": "2027-04-18T19:00:00+02:00",
+      "id": "9978",
+      "location": "Brygga Kultursal Halden",
+      "start": "2027-04-18T15:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM-Halden 2027",
+      "url": "https://www.ukm.no/arrangement/2027-halden-ukmhalden2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": "2027-04-25T17:00:00+02:00",
+      "id": "10070",
+      "location": "Marikollen Kultursal",
+      "start": "2027-04-23T15:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM-festivalen i Akershus",
+      "url": "https://www.ukm.no/arrangement/2027-akershus-ukm-festivaleniakershus"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-04-25T16:00:00+02:00",
+      "id": "10093",
+      "location": "Flisa",
+      "start": "2027-04-23T16:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM-festivalen i Innlandet 2027",
+      "url": "https://www.ukm.no/arrangement/2027-innlandet-ukm-festivaleniinnlandet2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-04-25T17:00:00+02:00",
+      "id": "9899",
+      "location": "KIPO Kultursal Askøy VGS",
+      "start": "2027-04-23T17:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM-festivalen i Vestland 2027",
+      "url": "https://www.ukm.no/arrangement/2027-vestland-ukm-festivalenivestland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": "2027-04-25T21:00:00+02:00",
+      "id": "9883",
+      "location": "Sentralen",
+      "start": "2027-04-24T10:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM-festivalen i Oslo 2027",
+      "url": "https://www.ukm.no/arrangement/2027-oslo-ukm-festivalenioslo2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": "2027-04-28T20:30:00+02:00",
+      "id": "9975",
+      "location": "Aremark kulturscene",
+      "start": "2027-04-28T18:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Aremark UKM 2027",
+      "url": "https://www.ukm.no/arrangement/2027-aremark-aremarkukmforestillingogutstilling"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": "2027-05-23T20:00:00+02:00",
+      "id": "9972",
+      "location": "Sarpsborg scene",
+      "start": "2027-05-23T15:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM Sarpsborg 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sarpsborg-ukmsarpsborg2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nasjonalt"
+      ],
+      "end": "2027-06-23T00:00:00+02:00",
+      "id": "9983",
+      "location": "Kristiansand",
+      "start": "2027-06-19T00:00:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM-Festivalen 2027",
+      "url": "https://www.ukm.no/arrangement/festivalen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": "2027-10-16T20:00:00+02:00",
+      "id": "9894",
+      "location": "Moss",
+      "start": "2027-10-16T11:30:00+02:00",
+      "status": "CONFIRMED",
+      "title": "UKM-festivalen i Østfold 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ostfold-festival"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "9890-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Vinje, Tokke",
+      "start": "2026-12-25T11:51:54+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – CREW - Tokke og Vinje",
+      "url": "https://www.ukm.no/arrangement/2026-tokke-vinje-crew-tokkeogvinje"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestfold"
+      ],
+      "end": null,
+      "id": "10161-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Hjertnes kino og kulturhus, Færder",
+      "start": "2026-12-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Færder/Vestfold",
+      "url": "https://www.ukm.no/arrangement/2027-farder-farderjanuar"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": null,
+      "id": "9977-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Aure Arena, Smøla",
+      "start": "2027-01-10T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Aure og Smøla 2027",
+      "url": "https://www.ukm.no/arrangement/2027-aure-smola-ukmaureogsmola2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "9901-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kaupanger Ringebu",
+      "start": "2027-01-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Ringebu",
+      "url": "https://www.ukm.no/arrangement/2027-ringebu-ringebu"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9960-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Oppdal kulturhus",
+      "start": "2027-01-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Oppdal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "9868-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Asker Kulturhus",
+      "start": "2027-01-17T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Asker 2027",
+      "url": "https://www.ukm.no/arrangement/2027-asker-asker"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "9900-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Leknes barneskule, Alver, Austrheim, Masfjorden, Gulen",
+      "start": "2027-01-12T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Nordhordland lokalfestival",
+      "url": "https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "9980-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Varen Randaberg kulturscene, Kvitsøy",
+      "start": "2027-01-20T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Kvitsøy og Randaberg",
+      "url": "https://www.ukm.no/arrangement/2027-kvitsoy-randaberkvitsoyograndaberg"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10087-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Stjørdal",
+      "start": "2027-01-25T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Stjørdal 2027 // Biblioteket/Carbon",
+      "url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027biblioteketcarbon"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9855-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Bjugn Kulturhus, Ørland",
+      "start": "2027-01-22T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Ørland kunstutstilling",
+      "url": "https://www.ukm.no/arrangement/2027-orland-orlandkunst"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10086-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Stjørdal",
+      "start": "2027-01-25T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Stjørdal 2027 // Vektersalen",
+      "url": "https://www.ukm.no/arrangement/2027-stjordal-ukmstjordal2027vektersalen"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9853-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Bjugn Kulturhus, Ørland",
+      "start": "2027-01-22T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Ørland forestilling",
+      "url": "https://www.ukm.no/arrangement/2027-orland-orland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "9940-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Storstova, Hå, Gjesdal, Klepp, Time",
+      "start": "2027-01-24T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Jæren 2027",
+      "url": "https://www.ukm.no/arrangement/2027-gjesdal-ha-kleppukmjaren2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "10124-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Veggli skole, Nore og Uvdal, Rollag",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Numedal",
+      "url": "https://www.ukm.no/arrangement/2027-noreoguvdal-rollukmnumedal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "9880-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Lambertseter fritidsklubb, Nordstrand",
+      "start": "2026-12-21T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Nordstrand",
+      "url": "https://www.ukm.no/arrangement/2027-nordstrand-nordstrand"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "9887-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Sirdal Kulturhus",
+      "start": "2026-12-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Sirdal UKM 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sirdal-ukmsirdal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "finnmark"
+      ],
+      "end": null,
+      "id": "10002-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Samfundshuset SA, Sør-Varanger",
+      "start": "2027-01-27T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Sør-Varanger",
+      "url": "https://www.ukm.no/arrangement/2027-sor-varanger-sor-varanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": null,
+      "id": "10110-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Rauma Kulturhus",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Rauma 2027",
+      "url": "https://www.ukm.no/arrangement/2027-rauma-ukmrauma2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "9992-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Sitronpressa/Gamle Kongsberg Kino",
+      "start": "2027-01-29T19:46:23+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Workshop i Improvisasjonsteater",
+      "url": "https://www.ukm.no/arrangement/2026-kongsberg-workshopiimprovisasjonsteater"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "10010-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Ullensvang",
+      "start": "2027-01-11T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Ullensvang",
+      "url": "https://www.ukm.no/arrangement/2027-ullensvang-ullensvang"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "9973-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kongshaugvegen 32, Sola",
+      "start": "2027-02-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Sola 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sola-ukmsola2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "10069-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Stryn",
+      "start": "2027-01-24T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Stryn 2027",
+      "url": "https://www.ukm.no/arrangement/2027-stryn-ukmstryn2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "9820-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Årdal Kulturhus",
+      "start": "2027-02-05T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Årdal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ardal-ukmardal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "9987-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Samnanger barneskule",
+      "start": "2027-01-29T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Samnanger 2027",
+      "url": "https://www.ukm.no/arrangement/2027-samnanger-ukmsamnanger2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9706-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Vikhammer ungdomsskole, Malvik",
+      "start": "2026-11-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Malvik 2027",
+      "url": "https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "10112-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Norheimsund idrettshall, Kvam",
+      "start": "2027-01-29T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Kvam 2027",
+      "url": "https://www.ukm.no/arrangement/2027-kvam-kvam2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "9911-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Gausdal Kulturhus, Øyer",
+      "start": "2027-01-17T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Gausdal & Øyer 2027",
+      "url": "https://www.ukm.no/arrangement/2027-gausdal-oyer-oyer"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "10122-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Oshallen",
+      "start": "2027-02-02T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Os",
+      "url": "https://www.ukm.no/arrangement/2027-os-ukmos"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": null,
+      "id": "9830-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Svalbard",
+      "start": "2026-11-27T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Svalbard",
+      "url": "https://www.ukm.no/arrangement/2027-svalbard-svalbard"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9854-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Alf Nebbs gate 1, Ørland",
+      "start": "2027-02-08T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Ørland Gaming",
+      "url": "https://www.ukm.no/arrangement/2027-orland-orlandgaming"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "10028-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Hokksund ungdomsskole (HUS), Øvre Eiker",
+      "start": "2027-02-10T18:57:38+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Jazzimpro for blåsere med Petter Anton Næss",
+      "url": "https://www.ukm.no/arrangement/2027-ovreeiker-jazzimpro2forblaseremedpetterantonnass"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "10000-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Geilo Kulturhus, Hol",
+      "start": "2027-02-05T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Hol 2027",
+      "url": "https://www.ukm.no/arrangement/2027-hol-ukmhol2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10094-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Inderøy kulturhus AS",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Inderøy 2027",
+      "url": "https://www.ukm.no/arrangement/2027-inderoy-ukminderoy2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "9909-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Askøy, Øygarden",
+      "start": "2027-01-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Askøy og Øygarden",
+      "url": "https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": null,
+      "id": "9953-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Surnadal kulturhus",
+      "start": "2027-01-13T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Surnadal",
+      "url": "https://www.ukm.no/arrangement/2027-surnadal-surnadal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "10043-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Gate 1 121, Kinn",
+      "start": "2027-02-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Kinn 2027",
+      "url": "https://www.ukm.no/arrangement/2027-kinn-ukmkinn2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "9884-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Gullbring Kulturhus, Midt-Telemark",
+      "start": "2027-02-04T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Midt-Telemark",
+      "url": "https://www.ukm.no/arrangement/2026-midt-telemark-ukmmidt-telemark2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9943-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Festiviteten kulturhus – Levanger",
+      "start": "2027-02-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Lokalmønstring Levanger",
+      "url": "https://www.ukm.no/arrangement/2027-levanger-lokalmonstringlevanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "10082-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Vennesla Kulturhus, Iveland",
+      "start": "2027-01-04T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Vennesla og Iveland",
+      "url": "https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9838-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kulturhuset Kuben - Grong",
+      "start": "2027-02-10T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Grong",
+      "url": "https://www.ukm.no/arrangement/2027-grong-grong"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "9919-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kulturverket Flammen, Nittedal",
+      "start": "2027-01-24T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Nittedal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-nittedal-ukmnittedal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "9885-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Voss kulturhus, Eidfjord, Ulvik",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Voss, Eidfjord, Ulvik",
+      "url": "https://www.ukm.no/arrangement/2027-eidfjord-ulvik-vvosseidfjordulvik"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "10001-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Granvin Kulturhus, Seljord, Kviteseid",
+      "start": "2027-02-02T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Kviteseid og Seljord",
+      "url": "https://www.ukm.no/arrangement/2027-kviteseid-seljorkviteseidogseljord"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9985-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Støren Kulturhus, Midtre Gauldal",
+      "start": "2027-01-28T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Midtre Gauldal",
+      "url": "https://www.ukm.no/arrangement/2027-midtregauldal-midtregauldal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "9815-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Alles Kulturhus, Hole, Modum, Ringerike",
+      "start": "2027-02-07T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Hole, Modum og Ringerike",
+      "url": "https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerike"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "finnmark"
+      ],
+      "end": null,
+      "id": "10016-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Alta Kultursal",
+      "start": "2027-02-06T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Alta",
+      "url": "https://www.ukm.no/arrangement/2027-alta-alta"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "9982-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Hokksund ungdomsskole (HUS), Øvre Eiker",
+      "start": "2027-01-17T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Øvre Eiker festival 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ovreeiker-ovreeikersukmfestival2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "10032-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Oshaugen 2, Bjørnafjorden",
+      "start": "2027-02-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Bjørnafjorden 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bjornafjorden-bjornafjorden"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "9851-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Østre Toten Kulturhus, Søndre Land, Gjøvik, Vestre Toten",
+      "start": "2027-01-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Gjøvikregionen",
+      "url": "https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": null,
+      "id": "10033-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Ibestad Kulturhus",
+      "start": "2027-02-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Ibestad UKM 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ibestad-ibestadukm2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": null,
+      "id": "10066-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Bardu skole - og kulturarena",
+      "start": "2027-02-05T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Bardu 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bardu-ukmbardu2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": null,
+      "id": "10099-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Parken kulturhus, Ålesund",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Ålesund 2027 - Parken Kulturhus",
+      "url": "https://www.ukm.no/arrangement/2027-alesund-alesund"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "9931-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Tvedestrand",
+      "start": "2027-02-07T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Tvedestrand",
+      "url": "https://www.ukm.no/arrangement/2027-tvedestrand-tvedestrandukm"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "10046-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Sogndal Kulturhus, Luster",
+      "start": "2027-02-16T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Sogndal & Luster 2027",
+      "url": "https://www.ukm.no/arrangement/2027-luster-sogndal-lusterogsogndalukm2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10129-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Hovet, Holtålen",
+      "start": "2027-02-21T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Holtålen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-holtalen-ukmholtalen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "10117-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Ølen Kulturhus, Vindafjord",
+      "start": "2027-02-05T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Vindafjord og Etne - Påmelding frå Vindafjord",
+      "url": "https://www.ukm.no/arrangement/2027-vindafjord-ukmetneogvindafjord-pameldingfravindafjo"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "9875-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Skoleveien 2, Sokndal",
+      "start": "2026-12-20T11:48:54+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Workshop Sokndal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sokndal-workshopsokndal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "9828-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Karmøy kulturhus",
+      "start": "2027-01-30T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Karmøy 2027",
+      "url": "https://www.ukm.no/arrangement/2027-karmoy-ukmkarmoy"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "10009-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Metropolis Stavanger",
+      "start": "2027-02-14T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Stavanger",
+      "url": "https://www.ukm.no/arrangement/2027-stavanger-stavanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "9913-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kongsberg Musikkteater",
+      "start": "2027-02-20T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Show Kongsberg",
+      "url": "https://www.ukm.no/arrangement/2026-kongsberg-kongsberg"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": null,
+      "id": "10146-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kulturfabrikken Sortland",
+      "start": "2027-02-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Vesterålen - Kulturfabrikken Sortland",
+      "url": "https://www.ukm.no/arrangement/2027-sortland-ukmvesteralen-kulturfabrikkensortland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "10013-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Høyanger",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Høyanger",
+      "url": "https://www.ukm.no/arrangement/2027-hoyanger-hoyanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": null,
+      "id": "9954-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Park 22, Rana",
+      "start": "2027-02-25T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Mo i Rana 2027",
+      "url": "https://www.ukm.no/arrangement/2027-rana-ukmmoirana2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "9732-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Badet Kulturtun, Eidsvoll",
+      "start": "2026-09-01T23:59:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Lokalfestival i Eidsvoll 2027",
+      "url": "https://www.ukm.no/arrangement/2027-eidsvoll-lokalfestivalieidsvoll2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "9969-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Førdehuset, Sunnfjord",
+      "start": "2027-02-21T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Lokalmønstring Sunnfjord 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sunnfjord-lokalmonstringsunnfjord2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "10038-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Samsen kulturhus, Kristiansand",
+      "start": "2027-02-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Kristiansand 2027",
+      "url": "https://www.ukm.no/arrangement/2027-kristiansand-ukmkristiansand2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9718-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Osen",
+      "start": "2027-02-12T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Osen",
+      "url": "https://www.ukm.no/arrangement/2027-osen-osen"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "9932-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Risørhuset kulturhus",
+      "start": "2027-01-30T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Risør ( Gjerstad og Vegårshei er også velkomne)",
+      "url": "https://www.ukm.no/arrangement/2027-risor-risor"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": null,
+      "id": "9958-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Våler Ungdomsskole, Våler (Østfold)",
+      "start": "2027-01-22T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Våler (Østfold) 2027",
+      "url": "https://www.ukm.no/arrangement/2027-valerostfold-ukmvalerostfold2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10007-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Ås",
+      "start": "2027-02-14T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM ÅS",
+      "url": "https://www.ukm.no/arrangement/2027-as-ukmas"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10022-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Namdalseid samfunnshus, Namsos",
+      "start": "2027-02-26T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Namdalseid 2027",
+      "url": "https://www.ukm.no/arrangement/2027-namsos-ukmvipaeide"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "9957-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Egersund kino, Eigersund",
+      "start": "2027-02-21T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Eigersund 2027",
+      "url": "https://www.ukm.no/arrangement/2027-eigersund-eigersund"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "finnmark"
+      ],
+      "end": null,
+      "id": "10125-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Hammerfest - Hámmerfeasta",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Lokalfestivalen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-hammerfest-hmmerfeasta-lokalfestivalen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "9986-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Hovden grendehus og bibliotek, Bykle, Valle",
+      "start": "2026-11-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Bykle og Valle",
+      "url": "https://www.ukm.no/arrangement/2027-bykle-valle-bykleogvalle"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10023-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kulturhuset i Namsos",
+      "start": "2027-02-12T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Namsos Lokalfestival 2027",
+      "url": "https://www.ukm.no/arrangement/2027-namsos-namsoslokalfestival2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10140-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Steinkjer Samfunnshus",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Steinkjer",
+      "url": "https://www.ukm.no/arrangement/2027-steinkjer-ukmsteinkjer"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10073-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Østsidevegen 11, Hurdal",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Hurdal",
+      "url": "https://www.ukm.no/arrangement/2027-hurdal-hurdal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "10096-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kulturhuset i Suldal, Sauda",
+      "start": "2027-03-04T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Sauda og Suldal",
+      "url": "https://www.ukm.no/arrangement/2027-sauda-suldal-saudaogsuldal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10141-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Ravinen, Rælingen",
+      "start": "2027-02-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Rælingen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ralingen-ukmralingen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9891-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Nærøysund kulturhus",
+      "start": "2027-02-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Nærøysund 2027",
+      "url": "https://www.ukm.no/arrangement/2027-naroysund-ukmnaroysund2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "9814-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Bjerkreim Sammfunnshus",
+      "start": "2027-02-19T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Bjerkreim Lokalmønstring 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bjerkreim-ukmbjerkreimlokalmonstring2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "9874-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Gamleveien 20, Sokndal",
+      "start": "2027-02-25T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Sokndal 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sokndal-sokndal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10083-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Lierne, Namsskogan, Raarvihke - Røyrvik",
+      "start": "2027-03-02T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Lierne, Namsskogan og Raarvihke - Røyrvik",
+      "url": "https://www.ukm.no/arrangement/2027-lierne-namsskogaliernenamsskoganograarvihke-royrvik"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": null,
+      "id": "10100-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Gomerhuset, Ålesund",
+      "start": "2027-02-14T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Ålesund 2027 - Gomerhuset",
+      "url": "https://www.ukm.no/arrangement/2027-alesund-ukmalesund2027-gomerhuset"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "9893-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Bamble Ungdomsskole",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM BAMBLE",
+      "url": "https://www.ukm.no/arrangement/2027-bamble-ukmbamble"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "9998-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Nord-Aurdal, Etnedal, Sør-Aurdal, Vang, Vestre Slidre, Øystre Slidre",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Valdres 2027",
+      "url": "https://www.ukm.no/arrangement/2027-etnedal-nord-aurukmvaldres"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": null,
+      "id": "9897-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kulturbadet Sandnessjøen, Alstahaug",
+      "start": "2027-02-07T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Alstahaug",
+      "url": "https://www.ukm.no/arrangement/2027-alstahaug-alstahaug"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10021-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Dunavegen 550, Namsos",
+      "start": "2027-03-02T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Jøa 2027",
+      "url": "https://www.ukm.no/arrangement/2027-namsos-ukmjoalokalfestival2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10126-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Ullensaker kulturhus",
+      "start": "2027-02-26T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Ullensaker",
+      "url": "https://www.ukm.no/arrangement/2027-ullensaker-ukmullensaker"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10097-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kolben Kulturhus, Nordre Follo",
+      "start": "2027-02-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Nordre Follo UKM",
+      "url": "https://www.ukm.no/arrangement/2027-nordrefollo-nordrefollo"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "10034-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Davik oppvekst Davik skule, Bremanger",
+      "start": "2027-02-26T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Bremanger 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bremanger-ukmbremanger"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "10047-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Bamble Ungdomsskole",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM BAMBLE JUNIOR",
+      "url": "https://www.ukm.no/arrangement/2027-bamble-ukmjunior"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": null,
+      "id": "10037-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Svømmehallen Scene, Bodø",
+      "start": "2027-01-22T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Bodø",
+      "url": "https://www.ukm.no/arrangement/2027-bodo-bodo"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9910-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kultursenteret ISAK, Trondheim - Tråante",
+      "start": "2027-01-02T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Trondheim - Tråante",
+      "url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "9934-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Flekkefjord Kultursenter Spira, Kvinesdal",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Flekkefjord og Kvinesdal",
+      "url": "https://www.ukm.no/arrangement/2027-flekkefjord-kvinflekkefjordogkvinesdal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "10144-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Åsane Kulturhus, Bergen",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Bergen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-bergen-ukmbergen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "9819-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Lier Kulturscene",
+      "start": "2027-02-28T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Lier 2027",
+      "url": "https://www.ukm.no/arrangement/2027-lier-ukmlier2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "10008-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Herøyahuset - ungdomshus, Porsgrunn, Skien",
+      "start": "2027-02-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Porsgrunn og Skien",
+      "url": "https://www.ukm.no/arrangement/2027-porsgrunn-skien-ukmporsgrunnogskien"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "10080-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Huset på Haugen, St.Hanshaugen, Frogner",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Frogner og St.Hanshaugen",
+      "url": "https://www.ukm.no/arrangement/2027-frogner-sthanshafrognerogsthanshaugen"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "10004-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Lillesand Kino",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM LILLESAND",
+      "url": "https://www.ukm.no/arrangement/2027-lillesand-ukmlillesand"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "10051-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Evjemoen Kino & Scene, Evje og Hornnes",
+      "start": "2027-03-05T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Lokalfestival Evje og Hornnes 2027",
+      "url": "https://www.ukm.no/arrangement/2027-evjeoghornnes-evjeoghornnes"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10071-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Leka",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Leka",
+      "url": "https://www.ukm.no/arrangement/2027-leka-leka"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "10079-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Otta Kulturhus, Skjåk, Dovre, Lesja, Nord-Fron, Lom, Sel, Sør-Fron, Vågå",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Gudbrandsdalen",
+      "url": "https://www.ukm.no/arrangement/2027-dovre-lesja-lom-ukmgudbrandsdalen"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland",
+        "troms"
+      ],
+      "end": null,
+      "id": "10119-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Eveneshallen, Dielddanuorri - Tjeldsund, Evenes - Evenášši",
+      "start": "2027-01-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Tjeldsund og Evenes",
+      "url": "https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundogevenes"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "9879-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Attic Danseskole - Kulturskolen og ung kultur Drammen Kommune",
+      "start": "2027-03-08T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Drammen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-drammen-ukmdrammen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": null,
+      "id": "9956-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Samfunnshuset, Moss",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – SHOW MOSS",
+      "url": "https://www.ukm.no/arrangement/2027-moss-showmoss"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": null,
+      "id": "10130-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Skibotn, Storfjord - Omasvuotna - Omasvuono",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Storfjord - Omasvuotna - Omasvuono",
+      "url": "https://www.ukm.no/arrangement/2027-storfjord-omasvuotna-omasvuono-storfjord-omasvuotna-omasvuono"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "9959-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Aktivitetshuset VOLT, Lørenskog",
+      "start": "2027-01-22T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Lørenskog 2027",
+      "url": "https://www.ukm.no/arrangement/2027-lorenskog-ukmlorenskog2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": null,
+      "id": "10115-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Sážža Naturhus og Museum, Senja",
+      "start": "2027-01-17T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Senja 2027",
+      "url": "https://www.ukm.no/arrangement/2027-senja-senja"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10024-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Enebakk Kultursal",
+      "start": "2027-03-05T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Enebakk",
+      "url": "https://www.ukm.no/arrangement/2027-enebakk-enebakk"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "10078-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Stoppestedet, Ullern",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Ullern 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ullern-ullern2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "10116-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Lindeberg skole, Alna",
+      "start": "2027-02-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Alna",
+      "url": "https://www.ukm.no/arrangement/2027-alna-alna"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "10155-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Fillan skole, Hitra, Frøya",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Frøya/Hitra lokalfestival 2027",
+      "url": "https://www.ukm.no/arrangement/2027-froya-hitra-froya-hitra"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "9858-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Vinjehuset, Tokke",
+      "start": "2027-03-08T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Tokke og Vinje",
+      "url": "https://www.ukm.no/arrangement/2027-tokke-vinje-tokkeogvinje"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10118-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "KulturArena Aurskog-Høland",
+      "start": "2027-02-28T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Aurskog-Høland",
+      "url": "https://www.ukm.no/arrangement/2027-aurskog-holand-aurskog-holand"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": null,
+      "id": "9804-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Storsteinnes skole, Balsfjord",
+      "start": "2027-02-28T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Balsfjord 2027!",
+      "url": "https://www.ukm.no/arrangement/2027-balsfjord-ukmbalsfjord2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "9937-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Stoppestedet, Vestre Aker",
+      "start": "2027-02-17T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Vestre Aker 2027",
+      "url": "https://www.ukm.no/arrangement/2027-vestreaker-lokalmonstringvestreaker2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": null,
+      "id": "9939-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Fauske",
+      "start": "2027-02-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Fauske",
+      "url": "https://www.ukm.no/arrangement/2027-fauske-fauske"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "10018-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Ottestad Ungdomshuset, Stange",
+      "start": "2027-02-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Stange 2027",
+      "url": "https://www.ukm.no/arrangement/2027-stange-ukmstange2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "9926-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Hemsedal, Gol, Nesbyen",
+      "start": "2027-03-06T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Hemsedal / Gol / Nesbyen UKM 2027 show!",
+      "url": "https://www.ukm.no/arrangement/2027-gol-hemsedal-neshemsedalgolnesbyenukmshow"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "10048-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Sinsen Kulturhus, Grünerløkka",
+      "start": "2027-02-17T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Grünerløkka",
+      "url": "https://www.ukm.no/arrangement/2027-grunerlokka-grunerlokka"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "10081-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Farsund Kino KinoSør A/S",
+      "start": "2027-02-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Farsund 2027",
+      "url": "https://www.ukm.no/arrangement/2027-farsund-farsund2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": null,
+      "id": "9715-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "CUE, Målselv",
+      "start": "2027-02-28T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Målselv 2027",
+      "url": "https://www.ukm.no/arrangement/2027-malselv-ukmmalselv2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": null,
+      "id": "9793-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Hadsel",
+      "start": "2026-08-03T20:12:29+02:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Hadsel",
+      "url": "https://www.ukm.no/arrangement/2027-hadsel-ukmhadsel"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus",
+        "innlandet"
+      ],
+      "end": null,
+      "id": "9802-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Hadeland kultursal, Gran, Lunner, Jevnaker",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Hadeland 2027",
+      "url": "https://www.ukm.no/arrangement/2027-lunner-gran-ukmhadeland2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "9892-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Vågen videregående skole, Sandnes",
+      "start": "2027-02-28T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Sandnes 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sandnes-sandnes"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": null,
+      "id": "9923-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Molde Kulturskole",
+      "start": "2027-03-06T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Festival Molde - 2027",
+      "url": "https://www.ukm.no/arrangement/2027-molde-ukmfestivalmolde-2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "9999-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Rjukanhuset, Tinn",
+      "start": "2027-01-31T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM TINN 2027",
+      "url": "https://www.ukm.no/arrangement/2027-tinn-ukmtinn2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10014-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Nitja senter for samtidskunst, Lillestrøm",
+      "start": "2027-02-12T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Kunstutstilling, Lillestrøm",
+      "url": "https://www.ukm.no/arrangement/2027-lillestrom-scenemonstringlillestrom"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "10156-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Notodden Teater, Hjartdal",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Hjartdal og Notodden",
+      "url": "https://www.ukm.no/arrangement/2027-hjartdal-notoddehjartdalognotodden"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9889-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Allfarveien 5, Orkland",
+      "start": "2026-12-24T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Orkland 2027",
+      "url": "https://www.ukm.no/arrangement/2027-orkland-ukmorkland2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10011-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Lillestrøm Kultursenter",
+      "start": "2027-02-26T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Scenemønstring Lillestrøm",
+      "url": "https://www.ukm.no/arrangement/2027-lillestrom-lillestrom"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "10054-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Holmlia Kulturhavn, Søndre Nordstrand",
+      "start": "2027-02-19T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Søndre Nordstrand",
+      "url": "https://www.ukm.no/arrangement/2027-sondrenordstrand-ukmsondrenordstrand"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "9821-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kulturhuset Hagelund, Trysil",
+      "start": "2026-11-17T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM 2027 TRYSIL",
+      "url": "https://www.ukm.no/arrangement/2027-trysil-trysil"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10064-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Gjerdrum Kulturhus",
+      "start": "2027-03-07T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Gjerdrum 2027",
+      "url": "https://www.ukm.no/arrangement/2027-gjerdrum-ukmgjerdrum2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "9805-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Lyngdal kulturhus",
+      "start": "2027-03-07T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Lyngdal",
+      "url": "https://www.ukm.no/arrangement/2027-lyngdal-lyngdal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "10052-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Cosmopolite Scene, Sagene, Nordre Aker",
+      "start": "2027-03-09T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Sagene og Nordre Aker",
+      "url": "https://www.ukm.no/arrangement/2027-nordreaker-sagennordreakerogsagene"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "10074-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Rommen Scene, Stovner",
+      "start": "2027-03-02T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Warm up - Stovner 2027",
+      "url": "https://www.ukm.no/arrangement/2027-stovner-warmup-stovner2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "9951-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Rommen Scene, Stovner",
+      "start": "2027-01-20T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM på Stovner 2027",
+      "url": "https://www.ukm.no/arrangement/2027-stovner-ukmpastovner2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "9942-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Grimstad Kulturhus og kino",
+      "start": "2027-01-16T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Grimstad",
+      "url": "https://www.ukm.no/arrangement/2027-grimstad-grimstad"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "finnmark"
+      ],
+      "end": null,
+      "id": "9794-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Deanu birasvisti / Tana miljøbygg, Deatnu - Tana",
+      "start": "2027-03-18T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Deatnu - Tana",
+      "url": "https://www.ukm.no/arrangement/2027-deatnu-tana-deatnu-tana"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "10077-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Ammerudklubben, Grorud",
+      "start": "2027-03-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Grorud",
+      "url": "https://www.ukm.no/arrangement/2027-grorud-grorud"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": null,
+      "id": "9941-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Harstad kulturhus AS, Harstad - Hárstták",
+      "start": "2027-03-07T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Harstad 2027",
+      "url": "https://www.ukm.no/arrangement/2027-harstad-hrsttk-ukmharstad2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": null,
+      "id": "9981-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Festiviteten Kino Mysen, Indre Østfold",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Indre Østfold 2027",
+      "url": "https://www.ukm.no/arrangement/2027-indreostfold-indreostfold"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "9906-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Elverum kulturhus",
+      "start": "2027-02-28T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Elverum 2027",
+      "url": "https://www.ukm.no/arrangement/2027-elverum-ukmelverum2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "9945-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Notodden Teater",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM-festivalen i Telemark 2027",
+      "url": "https://www.ukm.no/arrangement/2027-telemark-ukm-festivalenitelemark2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9971-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Bjugn Kulturhus",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Regionfestival Trøndelag 2027 - Ørland",
+      "url": "https://www.ukm.no/arrangement/2027-trondelag-trndelage-ukmregionfestivaltrondelag2026-orland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "rogaland"
+      ],
+      "end": null,
+      "id": "10036-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Plogen kulturhus",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM festivalen i Rogaland 2027",
+      "url": "https://www.ukm.no/arrangement/2027-rogaland-ukm-festivalenirogaland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nordland"
+      ],
+      "end": null,
+      "id": "10005-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kulturfabrikken Sortland",
+      "start": "2027-03-21T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM-festivalen i Nordland - Nordlánnda 2027",
+      "url": "https://www.ukm.no/arrangement/2027-nordland-nordlnnda-ukm-festivaleninordland-nordlnnda2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "finnmark"
+      ],
+      "end": null,
+      "id": "10040-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM-festivalen i Finnmark - Finnmárku - Finmarkku",
+      "url": "https://www.ukm.no/arrangement/2027-finnmark-finnmrku-finmarkku-ukm-festivalenifinnmark-finnmrku-finmark"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "agder"
+      ],
+      "end": null,
+      "id": "9918-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Teateret",
+      "start": "2027-03-19T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM festivalen i Agder 2027",
+      "url": "https://www.ukm.no/arrangement/2026-agder-ukm-festivaleniagder2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "buskerud"
+      ],
+      "end": null,
+      "id": "9867-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "",
+      "start": "2027-04-02T23:59:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM fylkesfestival Buskerud 2027",
+      "url": "https://www.ukm.no/arrangement/2027-buskerud-ukm-festivalenibuskerud2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "trondelag"
+      ],
+      "end": null,
+      "id": "9976-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Steinkjer Kulturhus",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Regionfestival Trøndelag 2027 - Steinkjer",
+      "url": "https://www.ukm.no/arrangement/2027-trondelag-trndelage-ukmregionfestivaltrondelag2027-steinkjer"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": null,
+      "id": "10091-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Langevåg skule, Sula",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Sula 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sula-sula"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": null,
+      "id": "9974-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Allaktivitetshuset, Råde",
+      "start": "2027-01-26T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Råde",
+      "url": "https://www.ukm.no/arrangement/2027-rade-ukm"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "troms"
+      ],
+      "end": null,
+      "id": "9938-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kulturhuset Finnsnes",
+      "start": "2027-03-18T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Fylkesfestivalen i Troms 2027",
+      "url": "https://www.ukm.no/arrangement/2027-troms-romsa-tromssa-ukm-festivalenitroms2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "moreogromsdal"
+      ],
+      "end": null,
+      "id": "10109-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Fiskå Ungdomshus, Vanylven",
+      "start": "2027-01-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM - Vanylven",
+      "url": "https://www.ukm.no/arrangement/2027-vanylven-vanylven"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": null,
+      "id": "9952-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "St.Croix-huset, Fredrikstad",
+      "start": "2027-04-11T23:59:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Fredrikstad-    festivalen 2027",
+      "url": "https://www.ukm.no/arrangement/2027-fredrikstad-ukmfredrikstadfestivalen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": null,
+      "id": "9978-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Brygga Kultursal Halden",
+      "start": "2027-04-01T23:59:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM-Halden 2027",
+      "url": "https://www.ukm.no/arrangement/2027-halden-ukmhalden2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "akershus"
+      ],
+      "end": null,
+      "id": "10070-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Marikollen Kultursal",
+      "start": "2027-03-01T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM-festivalen i Akershus",
+      "url": "https://www.ukm.no/arrangement/2027-akershus-ukm-festivaleniakershus"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "10093-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Flisa",
+      "start": "2027-04-09T23:59:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM-festivalen i Innlandet 2027",
+      "url": "https://www.ukm.no/arrangement/2027-innlandet-ukm-festivaleniinnlandet2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "9899-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "KIPO Kultursal Askøy VGS",
+      "start": "2027-03-15T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM-festivalen i Vestland 2027",
+      "url": "https://www.ukm.no/arrangement/2027-vestland-ukm-festivalenivestland"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "oslo"
+      ],
+      "end": null,
+      "id": "9883-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Sentralen",
+      "start": "2027-03-19T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM-festivalen i Oslo 2027",
+      "url": "https://www.ukm.no/arrangement/2027-oslo-ukm-festivalenioslo2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": null,
+      "id": "9975-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Aremark kulturscene",
+      "start": "2027-03-29T23:59:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – Aremark UKM 2027",
+      "url": "https://www.ukm.no/arrangement/2027-aremark-aremarkukmforestillingogutstilling"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": null,
+      "id": "9972-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Sarpsborg scene",
+      "start": "2027-05-16T23:59:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Sarpsborg 2027",
+      "url": "https://www.ukm.no/arrangement/2027-sarpsborg-ukmsarpsborg2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "nasjonalt"
+      ],
+      "end": null,
+      "id": "9983-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Kristiansand",
+      "start": "2027-01-01T23:59:59+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM-Festivalen 2027",
+      "url": "https://www.ukm.no/arrangement/festivalen2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "ostfold"
+      ],
+      "end": null,
+      "id": "9894-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Moss",
+      "start": "2027-09-16T23:59:00+02:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM-festivalen i Østfold 2027",
+      "url": "https://www.ukm.no/arrangement/2027-ostfold-festival"
+    }
+  ],
+  "version": 1
+}
