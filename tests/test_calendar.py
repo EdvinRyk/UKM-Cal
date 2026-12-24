@@ -362,6 +362,29 @@ class BackstageDeadlineTests(unittest.TestCase):
             self.assertEqual(len(remaining), 1)
             self.assertEqual(str(remaining[0]["UID"]), first["event"]["uid"])
 
+    def test_build_publishes_compact_interactive_calendar_data(self):
+        record = self.record()
+        meta = {"search": {"hits": 1, "complete": True}}
+        with tempfile.TemporaryDirectory() as tmp:
+            output = Path(tmp) / "generated"
+            build(output, COUNTIES, [record], meta, NOW)
+            payload = json.loads((output / "site/calendar.json").read_text())
+            self.assertEqual(payload["version"], 1)
+            self.assertEqual([calendar["slug"] for calendar in payload["calendars"]],
+                             ["nasjonalt", "vestland", "oslo", "buskerud"])
+            self.assertEqual(len(payload["events"]), 2)
+            self.assertEqual({event.get("kind") for event in payload["events"]}, {"backstage_deadline", None})
+            for item in payload["events"]:
+                self.assertEqual(item["calendars"], ["vestland"])
+                self.assertNotIn("description", item)
+                self.assertNotIn("registrations", item)
+                self.assertIn("title", item)
+                self.assertIn("start", item)
+            page = (output / "site/index.html").read_text()
+            self.assertIn("Utforsk arrangementskalenderen", page)
+            self.assertIn('id="filter-all"', page)
+            self.assertIn('id="filter-none"', page)
+
 
 class AtomicBuildTests(unittest.TestCase):
     def records(self):

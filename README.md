@@ -37,6 +37,8 @@ Kjøring av workflow fra en fork kan måtte aktiveres under Actions først. GitH
 
 ## Bruke kalenderne
 
+Nettsiden har også en månedskalender for å utforske arrangementene uten å abonnere. Slå fylker og nasjonale arrangementer av eller på, velg en dag for å se oppføringene, og gå mellom måneder. Valget huskes i nettleseren. Et arrangement som gjelder flere fylker vises bare én gang når flere av dem er valgt. Denne visningen er separat fra abonnementene: den endrer ikke iCalendar-filene eller kalenderne du allerede har lagt til.
+
 Åpne det publiserte nettstedet og velg **Legg til i Google Kalender**. Knappen viser riktig HTTPS-lenke og åpner en veiledning: kopier lenken, åpne Googles **Fra nettadresse**, lim inn lenken og velg **Legg til kalender**. Dette bruker [Googles dokumenterte abonnementsflyt](https://support.google.com/calendar/answer/37100?hl=no), og unngår snarveier med `cid` som Google kan avvise. Du kan også bruke **Kopier lenke** på kalenderkortet.
 
 Legg til et nytt abonnement i en nettleser på en datamaskin. Google Kalender-appen kan vise abonnementet etterpå, men støtter ikke selve opprettelsen via nettadresse.
@@ -108,6 +110,7 @@ Testene bruker lagrede, offentlige eksempler fra UKM og trenger ikke nettverk. D
 ## Genererte filer
 
 - `generated/site/index.html`: abonnementsoversikt.
+- `generated/site/calendar.json`: versjonert, lettvekts data for den interaktive kalenderen. Inneholder bare offentlige arrangementsfelt som tittel, dato, lenke, sted og fylkestilhørighet; full beskrivelse og påmeldingsdata sendes ikke til denne visningen.
 - `generated/site/kalendere/*.ics`: 16 kalenderfiler.
 - `generated/site/status.json`: siste vellykkede generering, kildeomfang og antall arrangementer.
 - `generated/data/latest.json`: siste vellykkede offentlige kilde- og arrangementsdata.
