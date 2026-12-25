@@ -1,7 +1,7 @@
 {
   "antall_arrangementer": 196,
-  "antall_deltakernavn_i_innslag": 265,
-  "antall_innslag": 746,
+  "antall_deltakernavn_i_innslag": 269,
+  "antall_innslag": 751,
   "arrangementer": [
     {
       "antall_innslag": 10,
@@ -1007,7 +1007,7 @@
       "navn": "DX LAB - January Game Jam"
     },
     {
-      "antall_innslag": 32,
+      "antall_innslag": 33,
       "arrangement_id": "9960",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027",
       "innslag": [
@@ -1177,6 +1177,12 @@
           "beskrivelse": "Sangfugler som gleder seg mye til ukm. Har vert kjempe spent på å få kunne synge sammen siden dette blir våres første gang!",
           "deltakernavn": [],
           "id": "263217",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Tre søstre som er engasjert i musikk og liker å synge sangen. Første gang alle tre synger sammen på ukm og vi alle er tunfisker🐟",
+          "deltakernavn": [],
+          "id": "263400",
           "navn": "Musikk innslag"
         },
         {
@@ -2628,7 +2634,7 @@
       "navn": "Kvam 2027"
     },
     {
-      "antall_innslag": 18,
+      "antall_innslag": 19,
       "arrangement_id": "9911",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gausdal-oyer-oyer",
       "innslag": [
@@ -2735,6 +2741,12 @@
           "navn": "Musikk innslag"
         },
         {
+          "beskrivelse": "Kjører fransk ballade, selvom jeg ikke kan fransk",
+          "deltakernavn": [],
+          "id": "263403",
+          "navn": "Musikk innslag"
+        },
+        {
           "beskrivelse": "En kreativ og rar person?",
           "deltakernavn": [],
           "id": "263314",
@@ -2837,7 +2849,7 @@
       "navn": "UKM Inderøy 2027"
     },
     {
-      "antall_innslag": 7,
+      "antall_innslag": 8,
       "arrangement_id": "9909",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden",
       "innslag": [
@@ -2881,6 +2893,12 @@
           "beskrivelse": "Jeg liker å synge solo til sanger jeg liker. Jeg er veldig energisk og drømmer om å stå på scene!",
           "deltakernavn": [],
           "id": "262932",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Dette bandet består av en gjeng svette ungdommer som sitter og skriver norsk autentisk svett metal. Gitaristen har svette fingre, vokalisten har et svett skalla hode, og trommisen er bare svett fra tupp til tå. De mangler en svett bassist, så om noen kjenner en svett bassist, ta gjerne kontakt!\nForbred dere for å bli svett damer og herrer, for de er HELLRAGE.",
+          "deltakernavn": [],
+          "id": "263402",
           "navn": "Musikk innslag"
         }
       ],
@@ -4804,7 +4822,7 @@
       "navn": "UKM Melhus 2027"
     },
     {
-      "antall_innslag": 25,
+      "antall_innslag": 26,
       "arrangement_id": "9910",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante",
       "innslag": [
@@ -4836,6 +4854,12 @@
           "beskrivelse": "Vi er Starlit – en vennegjeng født i 2014 som har kjent hverandre ganske lenge! Selv om vi kommer fra forskjellige land og har ulike hobbyer, elsker vi alle å danse og vi ser veldig opp til mange K-pop-grupper. I mai begynte hele gjengen vår å komme hit til ISAK sammen, og nå gleder vi oss skikkelig til å vise hva vi har øvd på!",
           "deltakernavn": [],
           "id": "262780",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Vi er Starlit – en vennegjeng født i 2014 som har kjent hverandre lenge! Vi kommer fra forskjellige land og har ulike hobbyer, men vi elsker alle å danse og ser opp til mange K-pop-grupper. Siden mai har gjengen vår holdt sammen på ISAK. Vanligvis er vi fem, men til Supernova stiller vi fire på scenen – og vi gleder oss skikkelig til å vise hva vi har øvd på!",
+          "deltakernavn": [],
+          "id": "262949",
           "navn": "Dans innslag"
         },
         {
@@ -5423,7 +5447,7 @@
       "arrangement_url": "https://www.ukm.no/arrangement/2027-froya-hitra-froya-hitra",
       "innslag": [
         {
-          "beskrivelse": "Enmanns svartmetallprojekt fra Frøya som lager en blanding av atmosfærisk svart metall og black 'n' roll",
+          "beskrivelse": "Enmanns svartmetall projekt fra frøya som lager en blanding av atmosfærisk svart metall og black 'n' roll",
           "deltakernavn": [],
           "id": "263353",
           "navn": "Musikk innslag"
@@ -6472,7 +6496,7 @@
       "navn": "UKM - Vanylven"
     },
     {
-      "antall_innslag": 5,
+      "antall_innslag": 6,
       "arrangement_id": "9952",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-fredrikstad-ukmfredrikstadfestivalen2027",
       "innslag": [
@@ -6499,6 +6523,17 @@
           ],
           "id": "263224",
           "navn": "Masha Aishi"
+        },
+        {
+          "beskrivelse": "Jenteband fra Fredrikstad som spiller alt mulig rart, men har startet å lage litt egen musikk som går i punk.",
+          "deltakernavn": [
+            "Eira Raing Engdahl",
+            "Elise Bothe",
+            "Iris Pavlic Sørlie",
+            "Tuva Navestad Haugland"
+          ],
+          "id": "262772",
+          "navn": "MUGG"
         },
         {
           "beskrivelse": "Jeg vokst opp med å synge karaoke på familiefester. Jeg har også sunget på andre festivaler fra før. Nå gjør jeg det som side quests.",
@@ -6611,5 +6646,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-24T15:08:05.508796+00:00"
+  "oppdatert": "2026-12-25T11:37:45.784696+00:00"
 }
