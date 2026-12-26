@@ -6,7 +6,7 @@
     "akershus": 33,
     "buskerud": 30,
     "finnmark": 10,
-    "innlandet": 25,
+    "innlandet": 24,
     "moreogromsdal": 17,
     "nasjonalt": 2,
     "nordland": 18,
@@ -38,14 +38,14 @@
     "vestland": 16
   },
   "deadline_count": 167,
-  "entry_count": 363,
-  "event_count": 196,
-  "last_success": "2026-12-25T11:37:45.784696+00:00",
+  "entry_count": 362,
+  "event_count": 195,
+  "last_success": "2026-12-26T11:04:08.380148+00:00",
   "sources": {
-    "checked_detail_pages": 198,
+    "checked_detail_pages": 197,
     "search": {
       "complete": true,
-      "hits": 717,
+      "hits": 716,
       "index": "events_prod",
       "pages": 8
     },
@@ -75,6 +75,6 @@
         "reason": "Arrangement 10108 slutter før det starter"
       }
     ],
-    "upcoming_api_count": 202
+    "upcoming_api_count": 201
   }
 }

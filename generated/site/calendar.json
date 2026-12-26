@@ -69,19 +69,6 @@
     {
       "all_day": false,
       "calendars": [
-        "telemark"
-      ],
-      "end": "2027-03-13T22:00:00+01:00",
-      "id": "9890",
-      "location": ", Vinje, Tokke",
-      "start": "2026-12-19T12:00:00+01:00",
-      "status": "CONFIRMED",
-      "title": "CREW - Tokke og Vinje",
-      "url": "https://www.ukm.no/arrangement/2026-tokke-vinje-crew-tokkeogvinje"
-    },
-    {
-      "all_day": false,
-      "calendars": [
         "agder"
       ],
       "end": "2027-01-08T17:00:00+01:00",
@@ -342,6 +329,19 @@
     {
       "all_day": false,
       "calendars": [
+        "telemark"
+      ],
+      "end": "2027-03-13T22:00:00+01:00",
+      "id": "9890",
+      "location": ", Vinje, Tokke",
+      "start": "2027-01-30T12:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "CREW - Tokke og Vinje",
+      "url": "https://www.ukm.no/arrangement/2026-tokke-vinje-crew-tokkeogvinje"
+    },
+    {
+      "all_day": false,
+      "calendars": [
         "vestland"
       ],
       "end": "2027-01-30T19:00:00+01:00",
@@ -416,19 +416,6 @@
       "status": "CONFIRMED",
       "title": "UKM Ørland forestilling",
       "url": "https://www.ukm.no/arrangement/2027-orland-orland"
-    },
-    {
-      "all_day": false,
-      "calendars": [
-        "innlandet"
-      ],
-      "end": "2027-02-03T21:00:00+01:00",
-      "id": "10089",
-      "location": "Ottestad Ungdomshuset, Stange",
-      "start": "2027-02-03T15:00:00+01:00",
-      "status": "CONFIRMED",
-      "title": "Juleverksted på Ungdomshuset",
-      "url": "https://www.ukm.no/arrangement/2027-stange-juleverkstedpaungdomshuset"
     },
     {
       "all_day": false,
@@ -2619,20 +2606,6 @@
     {
       "all_day": false,
       "calendars": [
-        "telemark"
-      ],
-      "end": null,
-      "id": "9890-bak-scenen-frist",
-      "kind": "backstage_deadline",
-      "location": ", Vinje, Tokke",
-      "start": "2026-12-25T11:51:54+01:00",
-      "status": "CONFIRMED",
-      "title": "Påmeldingsfrist bak scenen – CREW - Tokke og Vinje",
-      "url": "https://www.ukm.no/arrangement/2026-tokke-vinje-crew-tokkeogvinje"
-    },
-    {
-      "all_day": false,
-      "calendars": [
         "vestfold"
       ],
       "end": null,
@@ -2699,6 +2672,20 @@
       "status": "CONFIRMED",
       "title": "Påmeldingsfrist bak scenen – UKM Asker 2027",
       "url": "https://www.ukm.no/arrangement/2027-asker-asker"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "telemark"
+      ],
+      "end": null,
+      "id": "9890-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Vinje, Tokke",
+      "start": "2026-12-25T11:51:54+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – CREW - Tokke og Vinje",
+      "url": "https://www.ukm.no/arrangement/2026-tokke-vinje-crew-tokkeogvinje"
     },
     {
       "all_day": false,

@@ -1,77 +1,8 @@
 {
-  "antall_arrangementer": 196,
+  "antall_arrangementer": 195,
   "antall_deltakernavn_i_innslag": 269,
-  "antall_innslag": 751,
+  "antall_innslag": 755,
   "arrangementer": [
-    {
-      "antall_innslag": 10,
-      "arrangement_id": "9890",
-      "arrangement_url": "https://www.ukm.no/arrangement/2026-tokke-vinje-crew-tokkeogvinje",
-      "innslag": [
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261695",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261724",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261727",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261744",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261745",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261748",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261755",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261784",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261785",
-          "navn": "Person innslag"
-        },
-        {
-          "beskrivelse": "",
-          "deltakernavn": [],
-          "id": "261786",
-          "navn": "Person innslag"
-        }
-      ],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9890",
-      "navn": "CREW - Tokke og Vinje"
-    },
     {
       "antall_innslag": 0,
       "arrangement_id": "10113",
@@ -1557,6 +1488,75 @@
       "navn": "Workshop i hennamaling på Holmlia Kulturhavn"
     },
     {
+      "antall_innslag": 10,
+      "arrangement_id": "9890",
+      "arrangement_url": "https://www.ukm.no/arrangement/2026-tokke-vinje-crew-tokkeogvinje",
+      "innslag": [
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "261695",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "261724",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "261727",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "261744",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "261745",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "261748",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "261755",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "261784",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "261785",
+          "navn": "Person innslag"
+        },
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "261786",
+          "navn": "Person innslag"
+        }
+      ],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9890",
+      "navn": "CREW - Tokke og Vinje"
+    },
+    {
       "antall_innslag": 30,
       "arrangement_id": "9900",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland",
@@ -1957,14 +1957,6 @@
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9853",
       "navn": "UKM Ørland forestilling"
-    },
-    {
-      "antall_innslag": 0,
-      "arrangement_id": "10089",
-      "arrangement_url": "https://www.ukm.no/arrangement/2027-stange-juleverkstedpaungdomshuset",
-      "innslag": [],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10089",
-      "navn": "Juleverksted på Ungdomshuset"
     },
     {
       "antall_innslag": 0,
@@ -3068,7 +3060,7 @@
       "navn": "Lokalmønstring Levanger"
     },
     {
-      "antall_innslag": 13,
+      "antall_innslag": 14,
       "arrangement_id": "10082",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-iveland-venneslaukmivelandogvennesla",
       "innslag": [
@@ -3148,6 +3140,12 @@
           "beskrivelse": "Lagde tegningen på kunstkurs med Olga.",
           "deltakernavn": [],
           "id": "263116",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Jeg syntes det er en gøy hobby å tegne og male.",
+          "deltakernavn": [],
+          "id": "263407",
           "navn": "Utstilling innslag"
         }
       ],
@@ -3769,10 +3767,17 @@
       "navn": "UKM Vesterålen - Kulturfabrikken Sortland"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "10013",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-hoyanger-hoyanger",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Synger og går musikk linja nå i sandane og liker og framføre ting. Glad i musikk",
+          "deltakernavn": [],
+          "id": "263420",
+          "navn": "Musikk innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10013",
       "navn": "Høyanger"
     },
@@ -4459,7 +4464,7 @@
       "navn": "Namsos Lokalfestival 2027"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10140",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-steinkjer-ukmsteinkjer",
       "innslag": [
@@ -4468,6 +4473,12 @@
           "deltakernavn": [],
           "id": "263212",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Vi er begge 15 og har likt sang og musikk hele livet. Vi syns at musikk speiler noe større her i livet.",
+          "deltakernavn": [],
+          "id": "263417",
+          "navn": "Musikk innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10140",
@@ -4822,7 +4833,7 @@
       "navn": "UKM Melhus 2027"
     },
     {
-      "antall_innslag": 26,
+      "antall_innslag": 27,
       "arrangement_id": "9910",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante",
       "innslag": [
@@ -4980,6 +4991,12 @@
           "beskrivelse": "Jeg er en 20 år gammel rapper, som skriver hip hop rap sanger og har lyst til å jobbe mot å få ut musikken min og lage enda mere. Elsker old school rap! Artistnavnet mitt er Margo! Har laget flere sanger, men på UKM har jeg lyst til å synge en av mine favoritter. Jeg har brukt beaten til \"you got me\" av The Roots, og laget flere stemmer og effekter oppå den. Sjangren er Neo soul på den sangen.",
           "deltakernavn": [],
           "id": "262785",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Hei! Vi er et rocke band med medlemmer fra musikklinja Heimdal og katta. Flere av oss faktisk spilt sammen helt siden skole forestilling i SJUENDE på Ila skole! Etter det laget vi band ordentlig når alle medlemmene gikk sammen på Sverresborg ungdomsskole.",
+          "deltakernavn": [],
+          "id": "263414",
           "navn": "Musikk innslag"
         }
       ],
@@ -5272,7 +5289,7 @@
       "navn": "UKM Gudbrandsdalen"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 3,
       "arrangement_id": "10119",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundogevenes",
       "innslag": [
@@ -5283,6 +5300,14 @@
           ],
           "id": "263209",
           "navn": "Holley Raum Myrland"
+        },
+        {
+          "beskrivelse": "Dette er mitt 3 år som arrangør på ukm",
+          "deltakernavn": [
+            "Mina H. Nyborg"
+          ],
+          "id": "263418",
+          "navn": "Mina H. Nyborg"
         },
         {
           "beskrivelse": "Hei",
@@ -5746,7 +5771,7 @@
       "navn": "Farsund 2027"
     },
     {
-      "antall_innslag": 8,
+      "antall_innslag": 7,
       "arrangement_id": "9715",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-malselv-ukmmalselv2027",
       "innslag": [
@@ -5789,14 +5814,6 @@
           ],
           "id": "261741",
           "navn": "Inger Hansine Skorge Dalvik"
-        },
-        {
-          "beskrivelse": "Det kjem etter kvart.",
-          "deltakernavn": [
-            "Marius Myrvoll"
-          ],
-          "id": "261718",
-          "navn": "Marius"
         },
         {
           "beskrivelse": "Tekst kjem",
@@ -6646,5 +6663,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-25T11:37:45.784696+00:00"
+  "oppdatert": "2026-12-26T11:04:08.380148+00:00"
 }
