@@ -1,7 +1,7 @@
 {
   "antall_arrangementer": 195,
-  "antall_deltakernavn_i_innslag": 269,
-  "antall_innslag": 755,
+  "antall_deltakernavn_i_innslag": 271,
+  "antall_innslag": 761,
   "arrangementer": [
     {
       "antall_innslag": 0,
@@ -318,7 +318,7 @@
           "navn": "Musikk innslag"
         },
         {
-          "beskrivelse": "Executor er et ungt Thrash metal band, fra Larvik, som er inspirert av gamle band, som Sodom, Metallica, og motorhead. Vi startet å spille i april 2025 og holder på å spille inn vår debut ep.",
+          "beskrivelse": "Executor er et ungt Thrash metal band, fra Larvik, som er inspirert av gamle band, som Sodom, Metallica, og motorhead. Vi startet å spille i april 2025 og holder på å spille inn ny musikk",
           "deltakernavn": [],
           "id": "261593",
           "navn": "Musikk innslag"
@@ -511,7 +511,7 @@
       "navn": "UKM Færder/Vestfold"
     },
     {
-      "antall_innslag": 40,
+      "antall_innslag": 41,
       "arrangement_id": "9977",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-aure-smola-ukmaureogsmola2027",
       "innslag": [
@@ -872,6 +872,15 @@
           ],
           "id": "263234",
           "navn": "Ylva"
+        },
+        {
+          "beskrivelse": "To jenter fra Smøla som er glad i å synge",
+          "deltakernavn": [
+            "Ida Strandhein",
+            "Ylva Stensø"
+          ],
+          "id": "263432",
+          "navn": "Ylva og Ida"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9977",
@@ -2459,7 +2468,7 @@
       "navn": "UKM Samnanger 2027"
     },
     {
-      "antall_innslag": 25,
+      "antall_innslag": 26,
       "arrangement_id": "9706",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-malvik-ukmmalvik2027",
       "innslag": [
@@ -2593,6 +2602,12 @@
           "beskrivelse": "Vi ville bare brenn en biff til medium brent",
           "deltakernavn": [],
           "id": "262787",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg Hilma har gått i kulturskolen i mange år og har nettopp begynt med sang på kulturskolen. Jeg har også gått i operaskolen for ikke lenge siden. Jeg har vært med som arrangør i UKM i flere år og som danser 1 år, men dette er min første gang som sanger.\n\nJeg Thea har gått på sang i kulturskolen i 4 år og har vært med i kulturskolen med andre ting før. Jeg har aldri vært med på UKM før, men har sunget på flere andre scener.\n\nVi begynte å øve sammen i romjulen fordi vi ville gjøre noe vi begge liker sammen nemlig sang.",
+          "deltakernavn": [],
+          "id": "263425",
           "navn": "Musikk innslag"
         },
         {
@@ -2804,14 +2819,26 @@
       "navn": "UKM-LAB"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 4,
       "arrangement_id": "10000",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-hol-ukmhol2027",
       "innslag": [
         {
+          "beskrivelse": "Jobbet med lys under skoleforestilling i 5 klasse. Dette syns jeg var gøy. Men det jeg har mest lyst til er å jobbe med kamera.",
+          "deltakernavn": [],
+          "id": "263430",
+          "navn": "Arrangør innslag"
+        },
+        {
           "beskrivelse": "Jeg heter Mathias Eikrehagen. 13 år og går i 8kl. Jeg har en del erfaring med kamera siden jeg har vært med på UKM tidligere og jeg har vært med på noen andre greier med Ducktape",
           "deltakernavn": [],
           "id": "262794",
+          "navn": "Media innslag"
+        },
+        {
+          "beskrivelse": "Jeg har ingen erfaring med kamera, men har lyst til å være med å lære mer om dette. Liker å lære nye ting.",
+          "deltakernavn": [],
+          "id": "263429",
           "navn": "Media innslag"
         },
         {
@@ -4833,7 +4860,7 @@
       "navn": "UKM Melhus 2027"
     },
     {
-      "antall_innslag": 27,
+      "antall_innslag": 28,
       "arrangement_id": "9910",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante",
       "innslag": [
@@ -4883,6 +4910,12 @@
           "beskrivelse": "Hei! Jeg heter Dilay, er 12 år gammel og har danset K-pop siden 2023. Jeg begynte faktisk å like K-pop på ordentlig i 2025!",
           "deltakernavn": [],
           "id": "263219",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Vi er to dansere fra gruppa Starlit som er født i 2014, og vi skal fremføre en dans vi har gledet oss masse til å vise dere. Håper dere liker det!",
+          "deltakernavn": [],
+          "id": "263421",
           "navn": "Dans innslag"
         },
         {
@@ -5676,7 +5709,7 @@
       "navn": "UKM Balsfjord 2027!"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "9937",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-vestreaker-lokalmonstringvestreaker2027",
       "innslag": [
@@ -5684,6 +5717,12 @@
           "beskrivelse": "Vi er et nyoppstartet band fra Oslo som ser fram til å lage musikk og ha konserter med masse andre kule folk!",
           "deltakernavn": [],
           "id": "262032",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg er glad i å lage sanger og synge",
+          "deltakernavn": [],
+          "id": "263423",
           "navn": "Musikk innslag"
         }
       ],
@@ -6663,5 +6702,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-26T11:04:08.380148+00:00"
+  "oppdatert": "2026-12-27T11:14:40.706025+00:00"
 }
