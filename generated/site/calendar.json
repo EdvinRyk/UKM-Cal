@@ -251,6 +251,19 @@
     {
       "all_day": false,
       "calendars": [
+        "innlandet"
+      ],
+      "end": "2027-01-23T19:00:00+01:00",
+      "id": "10163",
+      "location": ", Åmot",
+      "start": "2027-01-23T17:30:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Scene og konferansier workshop",
+      "url": "https://www.ukm.no/arrangement/2027-amot-sceneogkonferansierworkshop"
+    },
+    {
+      "all_day": false,
+      "calendars": [
         "buskerud"
       ],
       "end": "2027-01-25T20:00:00+01:00",

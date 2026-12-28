@@ -1,7 +1,7 @@
 {
-  "antall_arrangementer": 195,
+  "antall_arrangementer": 196,
   "antall_deltakernavn_i_innslag": 271,
-  "antall_innslag": 761,
+  "antall_innslag": 768,
   "arrangementer": [
     {
       "antall_innslag": 0,
@@ -929,6 +929,14 @@
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10098",
       "navn": "Workshop om stemmebruk"
+    },
+    {
+      "antall_innslag": 0,
+      "arrangement_id": "10163",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-amot-sceneogkonferansierworkshop",
+      "innslag": [],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10163",
+      "navn": "Scene og konferansier workshop"
     },
     {
       "antall_innslag": 0,
@@ -2167,7 +2175,7 @@
       "navn": "Ullensvang"
     },
     {
-      "antall_innslag": 30,
+      "antall_innslag": 31,
       "arrangement_id": "9973",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sola-ukmsola2027",
       "innslag": [
@@ -2211,6 +2219,12 @@
           "beskrivelse": "Vi er et dance crew med tre forskjellige lag:\nLunar er et lag med en mer hip hop og rap type dance. Inspirert av månen, de har en kule og mørkere vibe.\nSolar er det andre laget med en stykke solskinn i opptreden, med sanger on kjærlighet og viljen til og fortsette framover, inspirert av solen, de har en lysere og letter vide!\nEclipse er en blanding av begge lagene! ( eclipse skal ikke opptre i år) med en blanding av all sjangeren er de klare til å vise seg fram som et lag!",
           "deltakernavn": [],
           "id": "262093",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Vi er en ny danse gruppe som ble forma på skolen vår og vi er veldig aransjert på å dansa og er veldig energifull.",
+          "deltakernavn": [],
+          "id": "263251",
           "navn": "Dans innslag"
         },
         {
@@ -2356,10 +2370,16 @@
       "navn": "Sola 2027"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10069",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-stryn-ukmstryn2027",
       "innslag": [
+        {
+          "beskrivelse": "To tvililga og en lille søster. Vi er the M’s",
+          "deltakernavn": [],
+          "id": "262997",
+          "navn": "Dans innslag"
+        },
         {
           "beskrivelse": "Vi liker å synge danse osv\nVi liker fotball handball turn",
           "deltakernavn": [],
@@ -3313,7 +3333,7 @@
       "navn": "Midtre Gauldal"
     },
     {
-      "antall_innslag": 11,
+      "antall_innslag": 12,
       "arrangement_id": "9815",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-hole-modum-ringeholemodumogringerike",
       "innslag": [
@@ -3381,6 +3401,12 @@
           "beskrivelse": "Har spilt piano i mange år",
           "deltakernavn": [],
           "id": "263319",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg er en 17 år gammel jente som liker å synge og opptre på scenen\nLager også egne sanger (en ligger ute på Spotify)",
+          "deltakernavn": [],
+          "id": "263440",
           "navn": "Musikk innslag"
         }
       ],
@@ -3452,7 +3478,7 @@
       "navn": "UKM Bjørnafjorden 2027"
     },
     {
-      "antall_innslag": 12,
+      "antall_innslag": 13,
       "arrangement_id": "9851",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten",
       "innslag": [
@@ -3527,6 +3553,12 @@
           "deltakernavn": [],
           "id": "263306",
           "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg heter Torbjørn Coda og jeg har funnet interesse i å uttrykke megselv via kunst og mer. Jeg er ganske ny på kunst og er nok ikke den mest dyktige teknisk men mye av det jeg lager har gjerne en dypere betydning bak. Jeg er 16 år og går drama linja på Gjøvik vgs og jeg har mange andre interesser også så kankje ser du meg også på scena",
+          "deltakernavn": [],
+          "id": "263452",
+          "navn": "Utstilling innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9851",
@@ -3757,10 +3789,17 @@
       "navn": "UKM Karmøy 2027"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "10009",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-stavanger-stavanger",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Vi er to sjekke ungdommer med mye energi og vi elsker og synge. Vi møttes på en av forestillingene til Showakademiet som begge to var med på! Vi har begge lyst å leve av musikken når vi blir eldre og virkelig vise hvem vi er! Vi er to sangfugler som synger på inn og utpust og de fleste som er med oss sliter med hodepine wops. Vi har lyst til å prise publikum med 2 fine sangstemmer som synger fantastisk 2 stemt. Vi håper dere har lyst til å ha oss med❤️",
+          "deltakernavn": [],
+          "id": "263449",
+          "navn": "Musikk innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10009",
       "navn": "Stavanger"
     },
@@ -4120,7 +4159,7 @@
       "navn": "Lokalmønstring Sunnfjord 2027"
     },
     {
-      "antall_innslag": 7,
+      "antall_innslag": 8,
       "arrangement_id": "10038",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-kristiansand-ukmkristiansand2027",
       "innslag": [
@@ -4147,6 +4186,12 @@
           "deltakernavn": [],
           "id": "263084",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Bare 2 folk som spontant bestemte seg for at det var en god idé å kutte en koreografi fra 8 dansere, ned til 2",
+          "deltakernavn": [],
+          "id": "263378",
+          "navn": "Dans innslag"
         },
         {
           "beskrivelse": "Vert med på UKM i en del år nå, og blir mitt 3 år som konferansier, har ledet på de fleste lokal mønstringene i Grimstad og på Fylkes festivaler. I 2026 var jeg også konferasnier i Trondheim på landsfestivalen.",
@@ -5355,10 +5400,17 @@
       "navn": "Tjeldsund og Evenes"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "9879",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-drammen-ukmdrammen2027",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "Jeg liker 90s R&B og dette er min første gang å være på stor scene. Jeg valgte sangen In My Bed av Dru Hill fordi jeg liker sangen og den passer viben min.",
+          "deltakernavn": [],
+          "id": "263448",
+          "navn": "Musikk innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9879",
       "navn": "UKM Drammen 2027"
     },
@@ -6702,5 +6754,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-27T11:14:40.706025+00:00"
+  "oppdatert": "2026-12-28T13:19:57.384533+00:00"
 }

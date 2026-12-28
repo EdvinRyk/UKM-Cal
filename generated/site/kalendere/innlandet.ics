@@ -185,6 +185,37 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-9911@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-arrangement-10163@ukm-kalendere
+DTSTAMP:20261228T131957Z
+CREATED:20261228T131957Z
+LAST-MODIFIED:20261228T131957Z
+SEQUENCE:0
+DTSTART:20270123T163000Z
+DTEND:20270123T180000Z
+SUMMARY:Scene og konferansier workshop
+DESCRIPTION:Scene og konferansier workshop\n\nlørdag 23. januar kl. 17:30 
+ - 19:00\n\nÅmot\n\nØnsker du å bli programleder? Styre et show? være k
+ onferansier? Eller lære hvordan du kan drive din egen kanal på sosiale m
+ edier som programleder der? Hvordan lager man egentlig en viral video?\n\n
+ Erlend Arnesen kommer for å lære deg. Han legger ukentlig ut videoer på
+  TikTok og Instagram og har nettopp laget en serie som kommer på TV til p
+ åske hvor han er programleder. Grunnen til at han ble programleder er for
+ di han lagde videoer på sosiale medier og ble oppdaga der.\n\nUansett om 
+ du synes det høres litt skummelt ut eller om du elsker tanken på det her
+ \, så er det bare å møte opp på workshopen «Bli en programlederstjern
+ e!» her skal vi se på triks som vil gjøre deg tryggere på å prate for
+ an folk og vi skal gå gjennom hva som er lurt å gjøre som en programled
+ er. Enten det er på en scene eller på sosiale medier.\n\nhttps://delta.u
+ km.no/ukmid/pamelding/3422-10163/\n\nKontaktpersoner\nSarah Vold Johnston\
+ nTelefon: 40232347\nE-post: sarah.agnes.johnston@amot.kommune.no\n\nPåmel
+ dingsfrist – delta: 18.01.2027 kl. 23:59\nArrangementsside: https://www.
+ ukm.no/arrangement/2027-amot-sceneogkonferansierworkshop
+LOCATION:\, Åmot
+URL:https://www.ukm.no/arrangement/2027-amot-sceneogkonferansierworkshop
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9998@ukm-kalendere
 DTSTAMP:20261106T051654Z
 CREATED:20261101T050556Z

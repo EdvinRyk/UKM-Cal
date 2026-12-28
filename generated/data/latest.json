@@ -4398,6 +4398,94 @@
       "event": {
         "all_day": false,
         "calendars": [
+          "innlandet"
+        ],
+        "description": "Scene og konferansier workshop\n\nlørdag 23. januar kl. 17:30 - 19:00\n\nÅmot\n\nØnsker du å bli programleder? Styre et show? være konferansier? Eller lære hvordan du kan drive din egen kanal på sosiale medier som programleder der? Hvordan lager man egentlig en viral video?\n\nErlend Arnesen kommer for å lære deg. Han legger ukentlig ut videoer på TikTok og Instagram og har nettopp laget en serie som kommer på TV til påske hvor han er programleder. Grunnen til at han ble programleder er fordi han lagde videoer på sosiale medier og ble oppdaga der.\n\nUansett om du synes det høres litt skummelt ut eller om du elsker tanken på det her, så er det bare å møte opp på workshopen «Bli en programlederstjerne!» her skal vi se på triks som vil gjøre deg tryggere på å prate foran folk og vi skal gå gjennom hva som er lurt å gjøre som en programleder. Enten det er på en scene eller på sosiale medier.\n\nhttps://delta.ukm.no/ukmid/pamelding/3422-10163/\n\nKontaktpersoner\nSarah Vold Johnston\nTelefon: 40232347\nE-post: sarah.agnes.johnston@amot.kommune.no\n\nPåmeldingsfrist – delta: 18.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-amot-sceneogkonferansierworkshop",
+        "end": "2027-01-23T19:00:00+01:00",
+        "expires": "2027-01-23T19:00:00+01:00",
+        "id": "10163",
+        "location": ", Åmot",
+        "start": "2027-01-23T17:30:00+01:00",
+        "status": "CONFIRMED",
+        "title": "Scene og konferansier workshop",
+        "uid": "ukm-arrangement-10163@ukm-kalendere",
+        "url": "https://www.ukm.no/arrangement/2027-amot-sceneogkonferansierworkshop"
+      },
+      "page": {
+        "displayed_times": [
+          "17:30",
+          "19:00"
+        ],
+        "text": "Scene og konferansier workshop\n\nlørdag 23. januar kl. 17:30 - 19:00\n\nÅmot\n\nØnsker du å bli programleder? Styre et show? være konferansier? Eller lære hvordan du kan drive din egen kanal på sosiale medier som programleder der? Hvordan lager man egentlig en viral video?\n\nErlend Arnesen kommer for å lære deg. Han legger ukentlig ut videoer på TikTok og Instagram og har nettopp laget en serie som kommer på TV til påske hvor han er programleder. Grunnen til at han ble programleder er fordi han lagde videoer på sosiale medier og ble oppdaga der.\n\nUansett om du synes det høres litt skummelt ut eller om du elsker tanken på det her, så er det bare å møte opp på workshopen «Bli en programlederstjerne!» her skal vi se på triks som vil gjøre deg tryggere på å prate foran folk og vi skal gå gjennom hva som er lurt å gjøre som en programleder. Enten det er på en scene eller på sosiale medier.\n\nhttps://delta.ukm.no/ukmid/pamelding/3422-10163/\n\nKontaktpersoner\nSarah Vold Johnston\nTelefon: 40232347\nE-post: sarah.agnes.johnston@amot.kommune.no",
+        "title": "Scene og konferansier workshop"
+      },
+      "raw": {
+        "beskrivelse": "Ønsker du å bli programleder? Styre et show? være konferansier? Eller lære hvordan du kan drive din egen kanal på sosiale medier som programleder der? Hvordan lager man egentlig en viral video?\r\n\r\nErlend Arnesen kommer for å lære deg. Han legger ukentlig ut videoer på TikTok og Instagram og har nettopp laget en serie som kommer på TV til påske hvor han er programleder. Grunnen til at han ble programleder er fordi han lagde videoer på sosiale medier og ble oppdaga der. \r\n\r\nUansett om du synes det høres litt skummelt ut eller om du elsker tanken på det her, så er det bare å møte opp på workshopen «Bli en programlederstjerne!» her skal vi se på triks som vil gjøre deg tryggere på å prate foran folk og vi skal gå gjennom hva som er lurt å gjøre som en programleder. Enten det er på en scene eller på sosiale medier.",
+        "fylke": {
+          "active": true,
+          "attributes": null,
+          "fake": false,
+          "id": 34,
+          "kommuner": {
+            "id": null
+          },
+          "link": "innlandet",
+          "navn": "Innlandet",
+          "nettverk_omrade": null
+        },
+        "id": 10163,
+        "kommuner": [
+          {
+            "fylke_id": 34,
+            "fylke_navn": "Innlandet",
+            "id": 3422,
+            "navn": "Åmot",
+            "path": "/amot/"
+          }
+        ],
+        "navn": "Scene og konferansier workshop",
+        "paamelding_lenker": [
+          {
+            "id": 3422,
+            "lenke": "https://delta.ukm.no/ukmid/pamelding/3422-10163/",
+            "type": "kommune"
+          }
+        ],
+        "paameldingsfrist_1": 1800316740,
+        "paameldingsfrist_1_date": {
+          "date": "2027-01-18 23:59:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "paameldingsfrist_2": 1806238887,
+        "paameldingsfrist_2_date": {
+          "date": "2027-03-28 13:01:27.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "path": "2027-amot-sceneogkonferansierworkshop",
+        "start": 1800725400,
+        "start_date": {
+          "date": "2027-01-23 17:30:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "sted": "",
+        "stop": 1800730800,
+        "stop_date": {
+          "date": "2027-01-23 19:00:00.000000",
+          "timezone": "UTC",
+          "timezone_type": 3
+        },
+        "type": "kommune",
+        "url": "https://sys.ukm.no/2027-amot-sceneogkonferansierworkshop/",
+        "utvidet_gui": false
+      }
+    },
+    {
+      "event": {
+        "all_day": false,
+        "calendars": [
           "buskerud"
         ],
         "description": "Kreativ Møteplass\n\nmandag 25. januar kl. 17:00 - 20:00\n\nSitronpressa/Gamle Kongsberg Kino\n\nKongsberg\n\nHar du lyst til å tegne, male og være kreativ sammen med andre? Vi inviterer til et hyggelig og sosialt verksted hvor du kan utforske kreativiteten din og bli kjent med andre som deler din interesse. Kanskje det du lager ender opp som et bidrag til UKM?\n\nVerkstedet passer både for deg som har erfaring, og for deg som bare har lyst til å prøve noe nytt. Vi stiller med tegne- og maleutstyr, musikk, snacks og drikke.\n\nVerkstedet ledes av ungdommer:\n\nAna Elise Kjos – UKM-deltaker med erfaring innen illustrasjon, illustrasjonskreditering i «Gatenær» og noe bestillingsarbeid.\n\nVictoria Ostergaard – har drevet med maling i tre år og har stor interesse for kreativt arbeid.\n\nHer er det sosiale og skapergleden som står i fokus. Du kan hente inspirasjon fra andre, dele ideer og utvikle dine egne kreative uttrykk.\n\nKom som du er, og bli med på noen hyggelige og kreative samlinger. Dette er samling 2 av 4, men du trenger ikke å delta på alle. Du blir med når det passer for deg. Husk påmelding!\n\nKreativ Møteplass: https://sys.ukm.no/2027-kongsberg-kreativmoteplass2/files/2026/12/pexels-jonathanborba-6834794-800x1200.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/3303-10103/\n\nKontaktpersoner\nRobert Omholt Opsahl\nTelefon: 99102606\nE-post: robert.opsahl@kongsberg.kommune.no\n\nArrangementsside: https://www.ukm.no/arrangement/2027-kongsberg-kreativmoteplass2",
@@ -20683,5 +20771,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-27T11:14:40.706025+00:00"
+  "generated_at": "2026-12-28T13:19:57.384533+00:00"
 }
