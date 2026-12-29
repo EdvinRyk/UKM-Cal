@@ -1,7 +1,7 @@
 {
   "antall_arrangementer": 196,
-  "antall_deltakernavn_i_innslag": 271,
-  "antall_innslag": 768,
+  "antall_deltakernavn_i_innslag": 274,
+  "antall_innslag": 776,
   "arrangementer": [
     {
       "antall_innslag": 0,
@@ -511,7 +511,7 @@
       "navn": "UKM Færder/Vestfold"
     },
     {
-      "antall_innslag": 41,
+      "antall_innslag": 42,
       "arrangement_id": "9977",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-aure-smola-ukmaureogsmola2027",
       "innslag": [
@@ -546,6 +546,15 @@
           ],
           "id": "263064",
           "navn": "Augusta Ryen Helland"
+        },
+        {
+          "beskrivelse": "Har spilt sammen som en duo i litt over to år",
+          "deltakernavn": [
+            "Edel Malene Torset Roksvåg",
+            "Linnea Boot"
+          ],
+          "id": "263385",
+          "navn": "Bluebird"
         },
         {
           "beskrivelse": "Jeg var arrangør i fjor og da tok jeg imot de som hadde meldt seg på og jeg var fotograf. Jeg ble skuffet i fjor da jeg ikke gikk videre. I år håper jeg det.",
@@ -955,7 +964,7 @@
       "navn": "DX LAB - January Game Jam"
     },
     {
-      "antall_innslag": 33,
+      "antall_innslag": 34,
       "arrangement_id": "9960",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-oppdal-ukmoppdal2027",
       "innslag": [
@@ -1023,6 +1032,12 @@
           "beskrivelse": "Vi liker å danse og stå på ski",
           "deltakernavn": [],
           "id": "263242",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Danser",
+          "deltakernavn": [],
+          "id": "263459",
           "navn": "Dans innslag"
         },
         {
@@ -1170,7 +1185,7 @@
       "navn": "BOKN - KICK OFF 2027"
     },
     {
-      "antall_innslag": 53,
+      "antall_innslag": 54,
       "arrangement_id": "9868",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-asker-asker",
       "innslag": [
@@ -1451,6 +1466,12 @@
           "navn": "Musikk innslag"
         },
         {
+          "beskrivelse": "Vi er to drit kule sangere som dere garantert vil høre på!!🥳 WoHOo",
+          "deltakernavn": [],
+          "id": "263462",
+          "navn": "Musikk innslag"
+        },
+        {
           "beskrivelse": "Heisann! Jeg heter Eline (18år) og har sterk lidenskap for visuell kunst! :)\n\nTegning og maling er noe jeg alltid har vært glad i— går på billedkunst (Asker kulturskole), 3 år med kunst fordypning, i tillegg til å gå siste år med KDA på Rosenvilde akkurat nå— og kunst er noe jeg har veldig lyst til å gå videre med i livet også!",
           "deltakernavn": [],
           "id": "261913",
@@ -1497,10 +1518,17 @@
       "navn": "UKM Asker 2027"
     },
     {
-      "antall_innslag": 0,
+      "antall_innslag": 1,
       "arrangement_id": "10055",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-sondrenordstrand-kunstkulturverkstedpaholmliakulturhavn",
-      "innslag": [],
+      "innslag": [
+        {
+          "beskrivelse": "",
+          "deltakernavn": [],
+          "id": "263464",
+          "navn": "Person innslag"
+        }
+      ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10055",
       "navn": "Workshop i hennamaling på Holmlia Kulturhavn"
     },
@@ -1999,7 +2027,7 @@
       "navn": "UKM Stjørdal 2027 // Stjørdal kirke"
     },
     {
-      "antall_innslag": 5,
+      "antall_innslag": 6,
       "arrangement_id": "9940",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gjesdal-ha-kleppukmjaren2027",
       "innslag": [
@@ -2025,6 +2053,12 @@
           "beskrivelse": "Litt forsiktig, men me mye energi som elsker å synge",
           "deltakernavn": [],
           "id": "263218",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jente i 10. klasse som altid har likt å synge. 5. gang på UKM. Sangen er det Kristof synger til Anna i Frozen når han er usikker på forholdet deres.",
+          "deltakernavn": [],
+          "id": "263397",
           "navn": "Musikk innslag"
         },
         {
@@ -2370,7 +2404,7 @@
       "navn": "Sola 2027"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 3,
       "arrangement_id": "10069",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-stryn-ukmstryn2027",
       "innslag": [
@@ -2378,6 +2412,12 @@
           "beskrivelse": "To tvililga og en lille søster. Vi er the M’s",
           "deltakernavn": [],
           "id": "262997",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "To bestevenner som likar å danse på fritida",
+          "deltakernavn": [],
+          "id": "263456",
           "navn": "Dans innslag"
         },
         {
@@ -2888,6 +2928,51 @@
       "navn": "UKM Inderøy 2027"
     },
     {
+      "antall_innslag": 6,
+      "arrangement_id": "9953",
+      "arrangement_url": "https://www.ukm.no/arrangement/2027-surnadal-surnadal",
+      "innslag": [
+        {
+          "beskrivelse": "Jeg jobbet litt på Stavern-festivalen backstage i baren. Ellers har jeg ikke så mye erfaring annet enn det jeg har lært på Nordmøre Folkehøgskole hvor jeg er praktikant i år som gjør at jeg jobber mye med forskjellige folk og det sosiale samholdet på skolen. Jeg hjelper mest til med musikk klassen så jeg har jobbet mye med show og scene.",
+          "deltakernavn": [],
+          "id": "262381",
+          "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Vi e Tore og Emilie. Vi e 15 og 16 år.",
+          "deltakernavn": [],
+          "id": "262411",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Rapper fra Surnadal. Lager musikk på fritida",
+          "deltakernavn": [],
+          "id": "262655",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "16 år. Spiller musikk.",
+          "deltakernavn": [],
+          "id": "262741",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Spiller piano for meg selv",
+          "deltakernavn": [],
+          "id": "262778",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Spiller piano for meg selv",
+          "deltakernavn": [],
+          "id": "262779",
+          "navn": "Musikk innslag"
+        }
+      ],
+      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9953",
+      "navn": "Surnadal"
+    },
+    {
       "antall_innslag": 8,
       "arrangement_id": "9909",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden",
@@ -2942,52 +3027,7 @@
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9909",
-      "navn": "Askøy og Øygarden"
-    },
-    {
-      "antall_innslag": 6,
-      "arrangement_id": "9953",
-      "arrangement_url": "https://www.ukm.no/arrangement/2027-surnadal-surnadal",
-      "innslag": [
-        {
-          "beskrivelse": "Jeg jobbet litt på Stavern-festivalen backstage i baren. Ellers har jeg ikke så mye erfaring annet enn det jeg har lært på Nordmøre Folkehøgskole hvor jeg er praktikant i år som gjør at jeg jobber mye med forskjellige folk og det sosiale samholdet på skolen. Jeg hjelper mest til med musikk klassen så jeg har jobbet mye med show og scene.",
-          "deltakernavn": [],
-          "id": "262381",
-          "navn": "Arrangør innslag"
-        },
-        {
-          "beskrivelse": "Vi e Tore og Emilie. Vi e 15 og 16 år.",
-          "deltakernavn": [],
-          "id": "262411",
-          "navn": "Musikk innslag"
-        },
-        {
-          "beskrivelse": "Rapper fra Surnadal. Lager musikk på fritida",
-          "deltakernavn": [],
-          "id": "262655",
-          "navn": "Musikk innslag"
-        },
-        {
-          "beskrivelse": "16 år. Spiller musikk.",
-          "deltakernavn": [],
-          "id": "262741",
-          "navn": "Musikk innslag"
-        },
-        {
-          "beskrivelse": "Spiller piano for meg selv",
-          "deltakernavn": [],
-          "id": "262778",
-          "navn": "Musikk innslag"
-        },
-        {
-          "beskrivelse": "Spiller piano for meg selv",
-          "deltakernavn": [],
-          "id": "262779",
-          "navn": "Musikk innslag"
-        }
-      ],
-      "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9953",
-      "navn": "Surnadal"
+      "navn": "UKM Askøy og Øygarden 2027"
     },
     {
       "antall_innslag": 0,
@@ -3478,7 +3518,7 @@
       "navn": "UKM Bjørnafjorden 2027"
     },
     {
-      "antall_innslag": 13,
+      "antall_innslag": 12,
       "arrangement_id": "9851",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten",
       "innslag": [
@@ -3522,12 +3562,6 @@
           "beskrivelse": "Jeg er en rapper fra Biri som produserer og skriver egen musikk. Jeg har holdt på i underkant av 4 år, og har gitt ut musikk på alle platformer. Du finner meg også på sosiale medier. Dette er 4. Gangen jeg har vært med på UKM.",
           "deltakernavn": [],
           "id": "261876",
-          "navn": "Musikk innslag"
-        },
-        {
-          "beskrivelse": "Jeg heter Isabel, jeg kommer fra portugal. Jeg liker å drive mye med musikk, Ballet, cosplay og mye mer. Jeg er stod på scene flere ganger så jeg er ganske komfortabel der.",
-          "deltakernavn": [],
-          "id": "261955",
           "navn": "Musikk innslag"
         },
         {
@@ -3581,10 +3615,16 @@
       "navn": "UKM Bardu 2027"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10099",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-alesund-alesund",
       "innslag": [
+        {
+          "beskrivelse": "Jeg var konferansier i fjord",
+          "deltakernavn": [],
+          "id": "263469",
+          "navn": "Konferansier innslag"
+        },
         {
           "beskrivelse": "Eg har vært konsert fotograf for 3 år no. Eg har masse erfaring i konsertfotografi. Noe oppdrag eg har tatt bilde av er Spire-arrangementer, Jugendfestival, Lokale UKM, 2x UKM Fylkesfestival og 2x UKM Landsfestival.",
           "deltakernavn": [],
@@ -4536,7 +4576,7 @@
       "navn": "Namsos Lokalfestival 2027"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 3,
       "arrangement_id": "10140",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-steinkjer-ukmsteinkjer",
       "innslag": [
@@ -4545,6 +4585,12 @@
           "deltakernavn": [],
           "id": "263212",
           "navn": "Arrangør innslag"
+        },
+        {
+          "beskrivelse": "Vi er to jenter som er glade i å danse og har gått på kulturskolen i 10 år og blir 15 neste år. Vi har vært med på ulike kompanier innenfor kulturskolen.",
+          "deltakernavn": [],
+          "id": "263461",
+          "navn": "Dans innslag"
         },
         {
           "beskrivelse": "Vi er begge 15 og har likt sang og musikk hele livet. Vi syns at musikk speiler noe større her i livet.",
@@ -5862,7 +5908,7 @@
       "navn": "Farsund 2027"
     },
     {
-      "antall_innslag": 7,
+      "antall_innslag": 8,
       "arrangement_id": "9715",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-malselv-ukmmalselv2027",
       "innslag": [
@@ -5921,6 +5967,14 @@
           ],
           "id": "262750",
           "navn": "Marius Myrvoll"
+        },
+        {
+          "beskrivelse": "Jeg har vært transformers fan lenge og har brukt 2 år på å lage kostymen min.",
+          "deltakernavn": [
+            "Elle Risten Paulsen Skum"
+          ],
+          "id": "263465",
+          "navn": "Transformers Optimus prime"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9715",
@@ -6754,5 +6808,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-28T13:19:57.384533+00:00"
+  "oppdatert": "2026-12-29T12:44:51.945802+00:00"
 }

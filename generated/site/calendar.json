@@ -797,19 +797,6 @@
     {
       "all_day": false,
       "calendars": [
-        "vestland"
-      ],
-      "end": "2027-02-13T13:00:00+01:00",
-      "id": "9909",
-      "location": ", Askøy, Øygarden",
-      "start": "2027-02-13T12:00:00+01:00",
-      "status": "CONFIRMED",
-      "title": "Askøy og Øygarden",
-      "url": "https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden"
-    },
-    {
-      "all_day": false,
-      "calendars": [
         "moreogromsdal"
       ],
       "end": "2027-02-13T21:00:00+01:00",
@@ -819,6 +806,19 @@
       "status": "CONFIRMED",
       "title": "Surnadal",
       "url": "https://www.ukm.no/arrangement/2027-surnadal-surnadal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": "2027-02-13T17:00:00+01:00",
+      "id": "9909",
+      "location": "Thon Senter Sartor, Askøy, Øygarden",
+      "start": "2027-02-13T13:00:00+01:00",
+      "status": "CONFIRMED",
+      "title": "UKM Askøy og Øygarden 2027",
+      "url": "https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden"
     },
     {
       "all_day": false,
@@ -3081,20 +3081,6 @@
     {
       "all_day": false,
       "calendars": [
-        "vestland"
-      ],
-      "end": null,
-      "id": "9909-bak-scenen-frist",
-      "kind": "backstage_deadline",
-      "location": ", Askøy, Øygarden",
-      "start": "2027-01-01T23:59:00+01:00",
-      "status": "CONFIRMED",
-      "title": "Påmeldingsfrist bak scenen – Askøy og Øygarden",
-      "url": "https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden"
-    },
-    {
-      "all_day": false,
-      "calendars": [
         "moreogromsdal"
       ],
       "end": null,
@@ -3105,6 +3091,20 @@
       "status": "CONFIRMED",
       "title": "Påmeldingsfrist bak scenen – Surnadal",
       "url": "https://www.ukm.no/arrangement/2027-surnadal-surnadal"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "vestland"
+      ],
+      "end": null,
+      "id": "9909-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": "Thon Senter Sartor, Askøy, Øygarden",
+      "start": "2027-01-10T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Askøy og Øygarden 2027",
+      "url": "https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden"
     },
     {
       "all_day": false,

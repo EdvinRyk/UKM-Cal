@@ -9,26 +9,28 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 X-PUBLISHED-TTL:P1D
 BEGIN:VEVENT
 UID:ukm-bak-scenen-frist-9909@ukm-kalendere
-DTSTAMP:20261205T132753Z
+DTSTAMP:20261229T124451Z
 CREATED:20261025T121149Z
-LAST-MODIFIED:20261205T132753Z
-SEQUENCE:1
-DTSTART:20270101T225900Z
-SUMMARY:Påmeldingsfrist bak scenen – Askøy og Øygarden
-DESCRIPTION:Frist for å melde seg på bak scenen til Askøy og Øygarden.\
- nPåmeldingsfrist: 01.01.2027 kl. 23:59 (norsk tid).\n\nAskøy og Øygarde
- n\n\nlørdag 13. februar kl. 12:00 - 13:00\n\nAskøy\, Øygarden\n\nAskøy
-  og Øygarden: https://sys.ukm.no/2027-askoy-oygarden-askoyogoygarden/file
- s/2026/10/pexels-audio-1851517_1920-1200x800.jpg\n\nhttps://delta.ukm.no/u
- kmid/pamelding/4627-9909/\n\nKontaktpersoner\nBjørn Andersen\nTelefon: 90
- 656836\nE-post: bjorn.andersen@oygarden.kommune.no\n\nHilde Kristin Egelan
- d\nTelefon: 97585142\nE-post: hilde.egeland@oygarden.kommune.no\n\nNina Ma
- thisen\nTelefon: 90538791\nE-post: nina.mathisen@askoy.kommune.no\n\nPåme
- lding – Øygarden: https://delta.ukm.no/ukmid/pamelding/4626-9909/\nPåm
- eldingsfrist – delta: 17.01.2027 kl. 23:59\nPåmeldingsfrist – bidra b
- ak scenen: 01.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arra
- ngement/2027-askoy-oygarden-askoyogoygarden
-LOCATION:\, Askøy\, Øygarden
+LAST-MODIFIED:20261229T124451Z
+SEQUENCE:2
+DTSTART:20270110T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Askøy og Øygarden 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Askøy og Øygard
+ en 2027.\nPåmeldingsfrist: 10.01.2027 kl. 23:59 (norsk tid).\n\nUKM Askø
+ y og Øygarden 2027\n\nlørdag 13. februar kl. 13:00 - 17:00\n\nThon Sente
+ r Sartor\n\nAskøy\, Øygarden\n\nFramsyningar\, kunstutstilling\, UKM kaf
+ é - det skjer mykje på Thon senter Sartor denne laurdagen!\n\nUKM Askøy
+  og Øygarden 2027: https://sys.ukm.no/2027-askoy-oygarden-askoyogoygarden
+ /files/2026/10/pexels-audio-1851517_1920-1200x800.jpg\n\nhttps://delta.ukm
+ .no/ukmid/pamelding/4627-9909/\n\nKontaktpersoner\nBjørn Andersen\nTelefo
+ n: 90656836\nE-post: bjorn.andersen@oygarden.kommune.no\n\nHilde Kristin E
+ geland\nTelefon: 97585142\nE-post: hilde.egeland@oygarden.kommune.no\n\nNi
+ na Mathisen\nTelefon: 90538791\nE-post: nina.mathisen@askoy.kommune.no\n\n
+ Påmelding – Øygarden: https://delta.ukm.no/ukmid/pamelding/4626-9909/\
+ nPåmeldingsfrist – delta: 17.01.2027 kl. 23:59\nPåmeldingsfrist – bi
+ dra bak scenen: 10.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no
+ /arrangement/2027-askoy-oygarden-askoyogoygarden
+LOCATION:Thon Senter Sartor\, Askøy\, Øygarden
 URL:https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -570,25 +572,27 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-9909@ukm-kalendere
-DTSTAMP:20261205T132753Z
+DTSTAMP:20261229T124451Z
 CREATED:20261025T111128Z
-LAST-MODIFIED:20261205T132753Z
-SEQUENCE:2
-DTSTART:20270213T110000Z
-DTEND:20270213T120000Z
-SUMMARY:Askøy og Øygarden
-DESCRIPTION:Askøy og Øygarden\n\nlørdag 13. februar kl. 12:00 - 13:00\n\
- nAskøy\, Øygarden\n\nAskøy og Øygarden: https://sys.ukm.no/2027-askoy-
- oygarden-askoyogoygarden/files/2026/10/pexels-audio-1851517_1920-1200x800.
- jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4627-9909/\n\nKontaktpersoner\
- nBjørn Andersen\nTelefon: 90656836\nE-post: bjorn.andersen@oygarden.kommu
- ne.no\n\nHilde Kristin Egeland\nTelefon: 97585142\nE-post: hilde.egeland@o
- ygarden.kommune.no\n\nNina Mathisen\nTelefon: 90538791\nE-post: nina.mathi
- sen@askoy.kommune.no\n\nPåmelding – Øygarden: https://delta.ukm.no/ukm
- id/pamelding/4626-9909/\nPåmeldingsfrist – delta: 17.01.2027 kl. 23:59\
- nPåmeldingsfrist – bidra bak scenen: 01.01.2027 kl. 23:59\nArrangements
- side: https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden
-LOCATION:\, Askøy\, Øygarden
+LAST-MODIFIED:20261229T124451Z
+SEQUENCE:3
+DTSTART:20270213T120000Z
+DTEND:20270213T160000Z
+SUMMARY:UKM Askøy og Øygarden 2027
+DESCRIPTION:UKM Askøy og Øygarden 2027\n\nlørdag 13. februar kl. 13:00 -
+  17:00\n\nThon Senter Sartor\n\nAskøy\, Øygarden\n\nFramsyningar\, kunst
+ utstilling\, UKM kafé - det skjer mykje på Thon senter Sartor denne laur
+ dagen!\n\nUKM Askøy og Øygarden 2027: https://sys.ukm.no/2027-askoy-oyga
+ rden-askoyogoygarden/files/2026/10/pexels-audio-1851517_1920-1200x800.jpg\
+ n\nhttps://delta.ukm.no/ukmid/pamelding/4627-9909/\n\nKontaktpersoner\nBj
+ ørn Andersen\nTelefon: 90656836\nE-post: bjorn.andersen@oygarden.kommune.
+ no\n\nHilde Kristin Egeland\nTelefon: 97585142\nE-post: hilde.egeland@oyga
+ rden.kommune.no\n\nNina Mathisen\nTelefon: 90538791\nE-post: nina.mathisen
+ @askoy.kommune.no\n\nPåmelding – Øygarden: https://delta.ukm.no/ukmid/
+ pamelding/4626-9909/\nPåmeldingsfrist – delta: 17.01.2027 kl. 23:59\nP
+ åmeldingsfrist – bidra bak scenen: 10.01.2027 kl. 23:59\nArrangementssi
+ de: https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden
+LOCATION:Thon Senter Sartor\, Askøy\, Øygarden
 URL:https://www.ukm.no/arrangement/2027-askoy-oygarden-askoyogoygarden
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
