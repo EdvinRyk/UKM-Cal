@@ -1,7 +1,7 @@
 {
   "antall_arrangementer": 196,
-  "antall_deltakernavn_i_innslag": 274,
-  "antall_innslag": 776,
+  "antall_deltakernavn_i_innslag": 276,
+  "antall_innslag": 780,
   "arrangementer": [
     {
       "antall_innslag": 0,
@@ -854,15 +854,6 @@
           "navn": "Sofiia"
         },
         {
-          "beskrivelse": "Vi er to søsken som har gått på drill i snart 4 år. Vi har laget en drill dans som vi ønsker å framføre.",
-          "deltakernavn": [
-            "Celine Andrea Farstad",
-            "Thea Elise Betten Farstad"
-          ],
-          "id": "262807",
-          "navn": "Søstrene sisters"
-        },
-        {
           "beskrivelse": "Kulturskoleband",
           "deltakernavn": [
             "Emily Köning",
@@ -873,6 +864,15 @@
           ],
           "id": "263023",
           "navn": "The Green Cold Jalapeños"
+        },
+        {
+          "beskrivelse": "Vi er to søsken som har gått på drill i snart 4 år. Vi har laget en drill dans som vi ønsker å framføre.",
+          "deltakernavn": [
+            "Celine Andrea Farstad",
+            "Thea Elise Betten Farstad"
+          ],
+          "id": "262807",
+          "navn": "Thea og Celine"
         },
         {
           "beskrivelse": "Sanger fra smøla",
@@ -1602,7 +1602,7 @@
       "navn": "CREW - Tokke og Vinje"
     },
     {
-      "antall_innslag": 30,
+      "antall_innslag": 31,
       "arrangement_id": "9900",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland",
       "innslag": [
@@ -1743,6 +1743,14 @@
           ],
           "id": "263273",
           "navn": "Lars Martin Kjemphol Dahl"
+        },
+        {
+          "beskrivelse": "Eg leite ette telefonen rett ette eg har låg den i fra meg og berre for å holde ein samtale i gang snakka eg frivillig om ting eg har null peiling på🤠",
+          "deltakernavn": [
+            "Lene-Sofie Austrheim Olsen"
+          ],
+          "id": "263479",
+          "navn": "Lene-Sofie"
         },
         {
           "beskrivelse": "Mitt 5. år på UKM",
@@ -3358,7 +3366,7 @@
       "navn": "Kviteseid og Seljord"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "9985",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-midtregauldal-midtregauldal",
       "innslag": [
@@ -3366,6 +3374,12 @@
           "beskrivelse": "Vi er en glad og livlig gjeng, som elsker å synge. Vi har veldig lyst å delta, fordi vi tror vi har en stor sjanse til å gå videre. Vi har det mye morsomt sammen, og elsker å vise oss fram.",
           "deltakernavn": [],
           "id": "262540",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Jeg er en kreativ og positiv person som liker å uttrykke meg gjennom musikk og kreativitet. Jeg synes det er gøy å prøve nye ting, utfordre meg selv og dele det jeg lager med andre. Jeg gleder meg til å være med på UKM og få muligheten til å vise fram det jeg liker å gjøre!",
+          "deltakernavn": [],
+          "id": "263477",
           "navn": "Musikk innslag"
         }
       ],
@@ -3462,7 +3476,7 @@
       "navn": "Bindal 2027"
     },
     {
-      "antall_innslag": 2,
+      "antall_innslag": 3,
       "arrangement_id": "10016",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-alta-alta",
       "innslag": [
@@ -3476,6 +3490,12 @@
           "beskrivelse": "Jeg går på visuel kunst, læreren min heter ling Yang og alle mine værk blei lagd der!",
           "deltakernavn": [],
           "id": "263125",
+          "navn": "Utstilling innslag"
+        },
+        {
+          "beskrivelse": "Jeg er 15 og har drevet med kunst siden jeg var liten",
+          "deltakernavn": [],
+          "id": "263401",
           "navn": "Utstilling innslag"
         }
       ],
@@ -4920,15 +4940,15 @@
           "navn": "Musikk innslag"
         },
         {
-          "beskrivelse": "Vi ska syng og spæll gitar. Vi e usikker på om vi skal ta bægge sangan men vi sir ifra i forkant hvis planen endra sæ.",
-          "deltakernavn": [],
-          "id": "262937",
-          "navn": "Musikk innslag"
-        },
-        {
           "beskrivelse": "Vi har tenkt til å synge en duett til sangen «all I want» av Olivia Rodrigo.",
           "deltakernavn": [],
           "id": "263087",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Vi er Linnea kristne og Rita vi er Oreo trioen 2 sprø ytterkanter og en søt kjerne (vi krangler fortsatt om hvem som er hva) sammen har vi tre hjerneceller på deling alt for høy selvtillit og god plan men vi lover og gjøre det underholdende",
+          "deltakernavn": [],
+          "id": "263475",
           "navn": "Musikk innslag"
         }
       ],
@@ -6658,7 +6678,7 @@
       "navn": "UKM - Vanylven"
     },
     {
-      "antall_innslag": 6,
+      "antall_innslag": 7,
       "arrangement_id": "9952",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-fredrikstad-ukmfredrikstadfestivalen2027",
       "innslag": [
@@ -6704,6 +6724,14 @@
           ],
           "id": "262366",
           "navn": "Roglee"
+        },
+        {
+          "beskrivelse": "Jeg spiller gitar og synger egne låter. Jeg elsker å skrive låter og legger følelsene inn i musikken og tekstene.",
+          "deltakernavn": [
+            "Sofia Langdon"
+          ],
+          "id": "262494",
+          "navn": "Sofia Langdon"
         },
         {
           "beskrivelse": "16 år gammel sosial jente som har drevet med piano i over 10 år, har tidligere vært med på ukm østfold.",
@@ -6808,5 +6836,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-29T12:44:51.945802+00:00"
+  "oppdatert": "2026-12-30T11:58:40.403809+00:00"
 }
