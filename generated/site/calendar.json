@@ -908,7 +908,7 @@
       "location": ", Grue, Våler, Åsnes",
       "start": "2027-02-15T18:00:00+01:00",
       "status": "CONFIRMED",
-      "title": "Solør 2027",
+      "title": "UKM Solør 2027",
       "url": "https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027"
     },
     {
@@ -3189,6 +3189,20 @@
       "status": "CONFIRMED",
       "title": "Påmeldingsfrist bak scenen – UKM Nittedal 2027",
       "url": "https://www.ukm.no/arrangement/2027-nittedal-ukmnittedal2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
+        "innlandet"
+      ],
+      "end": null,
+      "id": "10135-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Grue, Våler, Åsnes",
+      "start": "2027-02-05T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Solør 2027",
+      "url": "https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027"
     },
     {
       "all_day": false,

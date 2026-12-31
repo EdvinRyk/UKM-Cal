@@ -266,6 +266,29 @@ TRANSP:TRANSPARENT
 RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10122@ukm-kalendere
 END:VEVENT
 BEGIN:VEVENT
+UID:ukm-bak-scenen-frist-10135@ukm-kalendere
+DTSTAMP:20261231T122718Z
+CREATED:20261214T210614Z
+LAST-MODIFIED:20261231T122718Z
+SEQUENCE:1
+DTSTART:20270205T225900Z
+SUMMARY:Påmeldingsfrist bak scenen – UKM Solør 2027
+DESCRIPTION:Frist for å melde seg på bak scenen til UKM Solør 2027.\nPå
+ meldingsfrist: 05.02.2027 kl. 23:59 (norsk tid).\n\nUKM Solør 2027\n\nman
+ dag 15. februar kl. 18:00 - 22:00\n\nGrue\, Våler\, Åsnes\n\nhttps://del
+ ta.ukm.no/ukmid/pamelding/3417-10135/\n\nKontaktpersoner\nLinn Hege Sagen\
+ nTelefon: 92319722\nE-post: linnhegesagen@gmail.com\n\nPåmelding – Vål
+ er: https://delta.ukm.no/ukmid/pamelding/3419-10135/\nPåmelding – Åsne
+ s: https://delta.ukm.no/ukmid/pamelding/3418-10135/\nPåmeldingsfrist – 
+ bidra bak scenen: 05.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.
+ no/arrangement/2027-grue-valer-asnesukmsolor2027
+LOCATION:\, Grue\, Våler\, Åsnes
+URL:https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+RELATED-TO;RELTYPE=PARENT:ukm-arrangement-10135@ukm-kalendere
+END:VEVENT
+BEGIN:VEVENT
 UID:ukm-arrangement-9911@ukm-kalendere
 DTSTAMP:20261025T111629Z
 CREATED:20261025T111128Z
@@ -334,20 +357,21 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:ukm-arrangement-10135@ukm-kalendere
-DTSTAMP:20261216T002942Z
+DTSTAMP:20261231T122718Z
 CREATED:20261214T210614Z
-LAST-MODIFIED:20261216T002942Z
-SEQUENCE:1
+LAST-MODIFIED:20261231T122718Z
+SEQUENCE:2
 DTSTART:20270215T170000Z
 DTEND:20270215T210000Z
-SUMMARY:Solør 2027
-DESCRIPTION:Solør 2027\n\nmandag 15. februar kl. 18:00 - 22:00\n\nGrue\, V
- åler\, Åsnes\n\nhttps://delta.ukm.no/ukmid/pamelding/3417-10135/\n\nKont
- aktpersoner\nLinn Hege Sagen\nTelefon: 92319722\nE-post: linnhegesagen@gma
- il.com\n\nPåmelding – Våler: https://delta.ukm.no/ukmid/pamelding/3419
- -10135/\nPåmelding – Åsnes: https://delta.ukm.no/ukmid/pamelding/3418-
- 10135/\nArrangementsside: https://www.ukm.no/arrangement/2027-grue-valer-a
- snesukmsolor2027
+SUMMARY:UKM Solør 2027
+DESCRIPTION:UKM Solør 2027\n\nmandag 15. februar kl. 18:00 - 22:00\n\nGrue
+ \, Våler\, Åsnes\n\nhttps://delta.ukm.no/ukmid/pamelding/3417-10135/\n\n
+ Kontaktpersoner\nLinn Hege Sagen\nTelefon: 92319722\nE-post: linnhegesagen
+ @gmail.com\n\nPåmelding – Våler: https://delta.ukm.no/ukmid/pamelding/
+ 3419-10135/\nPåmelding – Åsnes: https://delta.ukm.no/ukmid/pamelding/3
+ 418-10135/\nPåmeldingsfrist – bidra bak scenen: 05.02.2027 kl. 23:59\nA
+ rrangementsside: https://www.ukm.no/arrangement/2027-grue-valer-asnesukmso
+ lor2027
 LOCATION:\, Grue\, Våler\, Åsnes
 URL:https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027
 STATUS:CONFIRMED

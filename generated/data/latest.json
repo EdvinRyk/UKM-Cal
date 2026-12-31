@@ -893,6 +893,24 @@
     {
       "all_day": false,
       "calendars": [
+        "innlandet"
+      ],
+      "description": "Frist for å melde seg på bak scenen til UKM Solør 2027.\nPåmeldingsfrist: 05.02.2027 kl. 23:59 (norsk tid).\n\nUKM Solør 2027\n\nmandag 15. februar kl. 18:00 - 22:00\n\nGrue, Våler, Åsnes\n\nhttps://delta.ukm.no/ukmid/pamelding/3417-10135/\n\nKontaktpersoner\nLinn Hege Sagen\nTelefon: 92319722\nE-post: linnhegesagen@gmail.com\n\nPåmelding – Våler: https://delta.ukm.no/ukmid/pamelding/3419-10135/\nPåmelding – Åsnes: https://delta.ukm.no/ukmid/pamelding/3418-10135/\nPåmeldingsfrist – bidra bak scenen: 05.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027",
+      "end": null,
+      "expires": "2027-02-15T22:00:00+01:00",
+      "id": "10135-bak-scenen-frist",
+      "kind": "backstage_deadline",
+      "location": ", Grue, Våler, Åsnes",
+      "parent_uid": "ukm-arrangement-10135@ukm-kalendere",
+      "start": "2027-02-05T23:59:00+01:00",
+      "status": "CONFIRMED",
+      "title": "Påmeldingsfrist bak scenen – UKM Solør 2027",
+      "uid": "ukm-bak-scenen-frist-10135@ukm-kalendere",
+      "url": "https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027"
+    },
+    {
+      "all_day": false,
+      "calendars": [
         "vestland"
       ],
       "description": "Frist for å melde seg på bak scenen til Voss, Eidfjord, Ulvik.\nPåmeldingsfrist: 31.01.2027 kl. 23:59 (norsk tid).\n\nVoss, Eidfjord, Ulvik\n\ntirsdag 16. februar kl. 18:00 - 22:00\n\nVoss kulturhus\n\nUKM er en mulighet til å uttrykke det du har på hjertet. UKM Voss er en minifestival der ungdommer er med både på, bak og rundt scenen. Du kan delta med musikk, kunst, film, dikt, dans, styling, sjonglering og alt det mellom himmel og jord som ungdom driver med. Hva driver du med? Kom og bli med!\n\nVoss, Eidfjord, Ulvik: https://sys.ukm.no/2027-eidfjord-ulvik-vvosseidfjordulvik/files/2026/11/danser.jpg\n\nhttps://delta.ukm.no/ukmid/pamelding/4621-9885/\n\nKontaktpersoner\nBjørne Møen\nTelefon: 97071399\nE-post: Bjorne.Moen@eidfjord.kommune.no\n\nErlend Styve\nTelefon: 40007156\nE-post: Erlend.Styve@ulvik.kommune.no\n\nKristine Akselberg\nTelefon: 95727224\nE-post: kristine.akselberg@voss.herad.no\n\nInna Kopyl\nVoss\nTelefon: 48664748\nE-post: inna.kopyl@voss.herad.no\n\nTrude Wiese Bang\nVoss\nTelefon: 95165495\nE-post: trude.wiese-hansen@voss.herad.no\n\nPåmelding – Eidfjord: https://delta.ukm.no/ukmid/pamelding/4619-9885/\nPåmelding – Ulvik: https://delta.ukm.no/ukmid/pamelding/4620-9885/\nPåmeldingsfrist – delta: 31.01.2027 kl. 23:59\nPåmeldingsfrist – bidra bak scenen: 31.01.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-eidfjord-ulvik-vvosseidfjordulvik",
@@ -8911,14 +8929,14 @@
         "calendars": [
           "innlandet"
         ],
-        "description": "Solør 2027\n\nmandag 15. februar kl. 18:00 - 22:00\n\nGrue, Våler, Åsnes\n\nhttps://delta.ukm.no/ukmid/pamelding/3417-10135/\n\nKontaktpersoner\nLinn Hege Sagen\nTelefon: 92319722\nE-post: linnhegesagen@gmail.com\n\nPåmelding – Våler: https://delta.ukm.no/ukmid/pamelding/3419-10135/\nPåmelding – Åsnes: https://delta.ukm.no/ukmid/pamelding/3418-10135/\nArrangementsside: https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027",
+        "description": "UKM Solør 2027\n\nmandag 15. februar kl. 18:00 - 22:00\n\nGrue, Våler, Åsnes\n\nhttps://delta.ukm.no/ukmid/pamelding/3417-10135/\n\nKontaktpersoner\nLinn Hege Sagen\nTelefon: 92319722\nE-post: linnhegesagen@gmail.com\n\nPåmelding – Våler: https://delta.ukm.no/ukmid/pamelding/3419-10135/\nPåmelding – Åsnes: https://delta.ukm.no/ukmid/pamelding/3418-10135/\nPåmeldingsfrist – bidra bak scenen: 05.02.2027 kl. 23:59\nArrangementsside: https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027",
         "end": "2027-02-15T22:00:00+01:00",
         "expires": "2027-02-15T22:00:00+01:00",
         "id": "10135",
         "location": ", Grue, Våler, Åsnes",
         "start": "2027-02-15T18:00:00+01:00",
         "status": "CONFIRMED",
-        "title": "Solør 2027",
+        "title": "UKM Solør 2027",
         "uid": "ukm-arrangement-10135@ukm-kalendere",
         "url": "https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027"
       },
@@ -8927,8 +8945,8 @@
           "18:00",
           "22:00"
         ],
-        "text": "Solør 2027\n\nmandag 15. februar kl. 18:00 - 22:00\n\nGrue, Våler, Åsnes\n\nhttps://delta.ukm.no/ukmid/pamelding/3417-10135/\n\nKontaktpersoner\nLinn Hege Sagen\nTelefon: 92319722\nE-post: linnhegesagen@gmail.com",
-        "title": "Solør 2027"
+        "text": "UKM Solør 2027\n\nmandag 15. februar kl. 18:00 - 22:00\n\nGrue, Våler, Åsnes\n\nhttps://delta.ukm.no/ukmid/pamelding/3417-10135/\n\nKontaktpersoner\nLinn Hege Sagen\nTelefon: 92319722\nE-post: linnhegesagen@gmail.com",
+        "title": "UKM Solør 2027"
       },
       "raw": {
         "beskrivelse": "",
@@ -8968,7 +8986,7 @@
             "path": "/asnes/"
           }
         ],
-        "navn": "Solør 2027",
+        "navn": "UKM Solør 2027",
         "paamelding_lenker": [
           {
             "id": 3417,
@@ -8986,15 +9004,15 @@
             "type": "kommune"
           }
         ],
-        "paameldingsfrist_1": 1805126008,
+        "paameldingsfrist_1": 1805155140,
         "paameldingsfrist_1_date": {
-          "date": "2027-03-15 15:53:28.000000",
+          "date": "2027-03-15 23:59:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
-        "paameldingsfrist_2": 1805126008,
+        "paameldingsfrist_2": 1801871940,
         "paameldingsfrist_2_date": {
-          "date": "2027-03-15 15:53:28.000000",
+          "date": "2027-02-05 23:59:00.000000",
           "timezone": "UTC",
           "timezone_type": 3
         },
@@ -20771,5 +20789,5 @@
       }
     }
   ],
-  "generated_at": "2026-12-30T11:58:40.403809+00:00"
+  "generated_at": "2026-12-31T12:27:18.897644+00:00"
 }

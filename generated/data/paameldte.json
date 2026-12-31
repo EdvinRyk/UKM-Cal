@@ -1,7 +1,7 @@
 {
   "antall_arrangementer": 196,
-  "antall_deltakernavn_i_innslag": 276,
-  "antall_innslag": 780,
+  "antall_deltakernavn_i_innslag": 278,
+  "antall_innslag": 792,
   "arrangementer": [
     {
       "antall_innslag": 0,
@@ -511,7 +511,7 @@
       "navn": "UKM Færder/Vestfold"
     },
     {
-      "antall_innslag": 42,
+      "antall_innslag": 41,
       "arrangement_id": "9977",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-aure-smola-ukmaureogsmola2027",
       "innslag": [
@@ -864,15 +864,6 @@
           ],
           "id": "263023",
           "navn": "The Green Cold Jalapeños"
-        },
-        {
-          "beskrivelse": "Vi er to søsken som har gått på drill i snart 4 år. Vi har laget en drill dans som vi ønsker å framføre.",
-          "deltakernavn": [
-            "Celine Andrea Farstad",
-            "Thea Elise Betten Farstad"
-          ],
-          "id": "262807",
-          "navn": "Thea og Celine"
         },
         {
           "beskrivelse": "Sanger fra smøla",
@@ -1602,7 +1593,7 @@
       "navn": "CREW - Tokke og Vinje"
     },
     {
-      "antall_innslag": 31,
+      "antall_innslag": 32,
       "arrangement_id": "9900",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-alver-austrheim-ukmnordhordland",
       "innslag": [
@@ -1750,6 +1741,14 @@
             "Lene-Sofie Austrheim Olsen"
           ],
           "id": "263479",
+          "navn": "Lene-Sofie"
+        },
+        {
+          "beskrivelse": "Besvimer nesten alltid før eg går på scena pga nerver",
+          "deltakernavn": [
+            "Lene-Sofie Austrheim Olsen"
+          ],
+          "id": "263500",
           "navn": "Lene-Sofie"
         },
         {
@@ -3054,7 +3053,7 @@
       "navn": "UKM Midt-Telemark"
     },
     {
-      "antall_innslag": 11,
+      "antall_innslag": 12,
       "arrangement_id": "9943",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-levanger-lokalmonstringlevanger",
       "innslag": [
@@ -3074,6 +3073,14 @@
           ],
           "id": "263184",
           "navn": "Anna Oline"
+        },
+        {
+          "beskrivelse": "Kunst",
+          "deltakernavn": [
+            "Aria Rørvik"
+          ],
+          "id": "263486",
+          "navn": "Aria"
         },
         {
           "beskrivelse": "Jeg har vært konseransier på mange arrangemet inkludert ukm før",
@@ -3310,10 +3317,10 @@
       "arrangement_url": "https://www.ukm.no/arrangement/2027-grue-valer-asnesukmsolor2027",
       "innslag": [],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10135",
-      "navn": "Solør 2027"
+      "navn": "UKM Solør 2027"
     },
     {
-      "antall_innslag": 6,
+      "antall_innslag": 7,
       "arrangement_id": "9885",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-eidfjord-ulvik-vvosseidfjordulvik",
       "innslag": [
@@ -3352,6 +3359,12 @@
           "deltakernavn": [],
           "id": "263046",
           "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Kunst",
+          "deltakernavn": [],
+          "id": "263074",
+          "navn": "Utstilling innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9885",
@@ -3538,7 +3551,7 @@
       "navn": "UKM Bjørnafjorden 2027"
     },
     {
-      "antall_innslag": 12,
+      "antall_innslag": 13,
       "arrangement_id": "9851",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-gjovik-sondrelangjoviksondrelandvestretotenogostretoten",
       "innslag": [
@@ -3558,6 +3571,12 @@
           "beskrivelse": "Vi er et danse crew med få medlemmer som blander hip hop med andre danse stiler for å skape en annerledes type dans en det som er annerledes.",
           "deltakernavn": [],
           "id": "262456",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Vi vil ha sommerferie",
+          "deltakernavn": [],
+          "id": "263497",
           "navn": "Dans innslag"
         },
         {
@@ -4956,7 +4975,7 @@
       "navn": "Bodø"
     },
     {
-      "antall_innslag": 1,
+      "antall_innslag": 2,
       "arrangement_id": "10145",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-melhus-ukmmelhus2027",
       "innslag": [
@@ -4965,13 +4984,19 @@
           "deltakernavn": [],
           "id": "263268",
           "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Vi er en dansegruppe som danser K-pop dance covers. Og fremfører koreografier fra ulike K-pop grupper.",
+          "deltakernavn": [],
+          "id": "263491",
+          "navn": "Dans innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=10145",
       "navn": "UKM Melhus 2027"
     },
     {
-      "antall_innslag": 28,
+      "antall_innslag": 29,
       "arrangement_id": "9910",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-trondheim-traante-trondheim-traante",
       "innslag": [
@@ -5142,6 +5167,12 @@
           "deltakernavn": [],
           "id": "263414",
           "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Silje STAL er ei sanger og låtskriver fra Trondheim. Hun startet å skrive egen musikk for et år siden, og var med på UKM i 2026 med sin første egenskrevne låt. Hun har alltid elsket sang og musikk, og ønsker at det kan bli en karriere en dag. I tillegg til musikken begynte hun i oktober 2026 med sin egen YouTube-kanal med samme navn. På YouTube er det allerede flere videoer ute, og det vil komme musikk både der og på Spotify i 2027. Hun er en kreativ jente og har også interesse for film og foto, så det er planer om musikkvideoer også. Hun gleder seg masse til sitt andre år på UKM!",
+          "deltakernavn": [],
+          "id": "263439",
+          "navn": "Musikk innslag"
         }
       ],
       "kilde": "https://api.ukm.no/nettside:arrangement_innslag?arrangement_id=9910",
@@ -5169,7 +5200,7 @@
       "navn": "Flekkefjord og Kvinesdal"
     },
     {
-      "antall_innslag": 5,
+      "antall_innslag": 10,
       "arrangement_id": "10144",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-bergen-ukmbergen2027",
       "innslag": [
@@ -5186,6 +5217,30 @@
           "navn": "Arrangør innslag"
         },
         {
+          "beskrivelse": "Vi er en dansegruppe som ønser å vise fram talentene våres",
+          "deltakernavn": [],
+          "id": "263484",
+          "navn": "Dans innslag"
+        },
+        {
+          "beskrivelse": "Jobber som automatiker, og holder på med flerkamera og scene produksjon på siden. Er aktiv frivillig i Ung produksjon, Hordalan dataforening, The Gathering",
+          "deltakernavn": [],
+          "id": "263489",
+          "navn": "Media innslag"
+        },
+        {
+          "beskrivelse": "Jeg er med i UP og har vært der i sånn 2 år. Jeg har erfaring fra før med hjelp av UP.",
+          "deltakernavn": [],
+          "id": "263490",
+          "navn": "Media innslag"
+        },
+        {
+          "beskrivelse": "Vi er et lite band fra loddefjord som lager rock musikk. Ikke så veldig mye mer å si enn det😅.",
+          "deltakernavn": [],
+          "id": "263213",
+          "navn": "Musikk innslag"
+        },
+        {
           "beskrivelse": "Eg elsker og synge, jeg synger når jeg føler for det, jeg pleier også og høre på musikk",
           "deltakernavn": [],
           "id": "263225",
@@ -5195,6 +5250,12 @@
           "beskrivelse": "Har drevet med musikalsk teater for en stund, har sunget hele livet",
           "deltakernavn": [],
           "id": "263255",
+          "navn": "Musikk innslag"
+        },
+        {
+          "beskrivelse": "Rock band fra loddefjord, vi liker indie musikk og 2 av våres medlemer spiller i det andre bandet som har meldt seg på «my thoughts alone»",
+          "deltakernavn": [],
+          "id": "263493",
           "navn": "Musikk innslag"
         },
         {
@@ -5433,7 +5494,7 @@
       "navn": "UKM Gudbrandsdalen"
     },
     {
-      "antall_innslag": 3,
+      "antall_innslag": 4,
       "arrangement_id": "10119",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-dielddanuorri-tjeldsund-tjeldsundogevenes",
       "innslag": [
@@ -5452,6 +5513,14 @@
           ],
           "id": "263418",
           "navn": "Mina H. Nyborg"
+        },
+        {
+          "beskrivelse": "Det kom vel som ei bomba at jeg vil fortsette som Ung arrangør",
+          "deltakernavn": [
+            "Regine Irene Berglund Nikolaisen"
+          ],
+          "id": "263499",
+          "navn": "Regine Irene Berglund Nikolaisen"
         },
         {
           "beskrivelse": "Hei",
@@ -5513,7 +5582,7 @@
       "arrangement_url": "https://www.ukm.no/arrangement/2027-storfjord-omasvuotna-omasvuono-storfjord-omasvuotna-omasvuono",
       "innslag": [
         {
-          "beskrivelse": "Jeg har jobbet en gang før som lysoperatør på UKM og har erfaring fra en del skolearrangementer.",
+          "beskrivelse": "Jeg har jobbet en gang før som lysoperatør på UKM og har erfaring fra en del skolearrangementer og er engasjert å lære mer.",
           "deltakernavn": [
             "Mads Andersen"
           ],
@@ -6678,7 +6747,7 @@
       "navn": "UKM - Vanylven"
     },
     {
-      "antall_innslag": 7,
+      "antall_innslag": 8,
       "arrangement_id": "9952",
       "arrangement_url": "https://www.ukm.no/arrangement/2027-fredrikstad-ukmfredrikstadfestivalen2027",
       "innslag": [
@@ -6689,6 +6758,14 @@
           ],
           "id": "262331",
           "navn": "Fiona"
+        },
+        {
+          "beskrivelse": "Jeg er et mennesket som har skirt hardt med å finne seg selv, men gjennom musikken har klatret langt og er på vei til stjernene",
+          "deltakernavn": [
+            "Ravn Norderhaug"
+          ],
+          "id": "263342",
+          "navn": "Hidden gem"
         },
         {
           "beskrivelse": "Jeg er en 17 år gammel musiker fra Fredrikstad som går 1. klasse på musikklinja\nSkriver egne låter\nSpiller flere ulike instrumenter\nSpiller i band",
@@ -6836,5 +6913,5 @@
   ],
   "merknad": "Offentlig påmeldte innslag og publiserte deltakernavn. Ikke en fullstendig liste over alle deltakere eller aktivitetspåmeldinger.",
   "omfang": "Kommende og pågående arrangementer i kalenderen",
-  "oppdatert": "2026-12-30T11:58:40.403809+00:00"
+  "oppdatert": "2026-12-31T12:27:18.897644+00:00"
 }
